@@ -1296,25 +1296,101 @@
       "episode_number": 103,
       "title": "Staffel 2 Folge 3 Die Stimme der Zivilflotte",
       "description": "Senatorin Valeria versucht mit sechs Frachtern die Blockade zu durchbrechen, während Oberst Brenner an Bord der Asträa eine gefährliche Sabotage entdeckt – und Clara eine erschreckende Warnung vom Saturn funkt!",
-      "duration_sec": 153,
-      "duration_text": "02:33",
+      "duration_sec": 3369,
+      "duration_text": "56:09",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge3.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep3.jpg",
       "cover_rel": "img/cover-ep3.jpg",
-      "bytes": 3687473,
+      "bytes": 40432563,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Die Stimme der Zivilflotte",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Sabotage im Maschinenraum & Aufbruch der Frachter",
-          "start_sec": 34
+          "title": "Akt 1 – Szene 1: Der fremde Schatten im Navigationskern",
+          "start_sec": 62
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 127
+          "title": "Akt 1 – Szene 2: Ein altes Gespenst auf der Brücke",
+          "start_sec": 233
+        },
+        {
+          "title": "Akt 1 – Szene 3: Verschwörung auf der Sternenlicht",
+          "start_sec": 429
+        },
+        {
+          "title": "Akt 1 – Szene 4: Ein Kampf um die Wahrheit",
+          "start_sec": 616
+        },
+        {
+          "title": "Akt 2 – Szene 1: Jagd nach dem unsichtbaren Saboteur",
+          "start_sec": 765
+        },
+        {
+          "title": "Akt 2 – Szene 2: Wachsame Augen auf dem Hochgrat",
+          "start_sec": 918
+        },
+        {
+          "title": "Akt 2 – Szene 3: General Falkenbergs Netz",
+          "start_sec": 1111
+        },
+        {
+          "title": "Akt 2 – Szene 4: Der Blockadebruch!",
+          "start_sec": 1281
+        },
+        {
+          "title": "Akt 3 – Szene 1: Die Asträa treibt hilflos!",
+          "start_sec": 1427
+        },
+        {
+          "title": "Akt 3 – Szene 2: Funkenflug im Navigationskern",
+          "start_sec": 1573
+        },
+        {
+          "title": "Akt 3 – Szene 3: Die Goldstaffel schneidet den Weg ab",
+          "start_sec": 1733
+        },
+        {
+          "title": "Akt 3 – Szene 4: Zweifel auf der Brücke der Sternenlicht",
+          "start_sec": 1885
+        },
+        {
+          "title": "Akt 4 – Szene 1: Ein Schild aus Stahl und Gewissen",
+          "start_sec": 2040
+        },
+        {
+          "title": "Akt 4 – Szene 2: Die Stimme der Zivilflotte",
+          "start_sec": 2185
+        },
+        {
+          "title": "Akt 4 – Szene 3: Rückkehr in die Einheit",
+          "start_sec": 2359
+        },
+        {
+          "title": "Akt 4 – Szene 4: Das Geheimnis der verkohlten Platine",
+          "start_sec": 2504
+        },
+        {
+          "title": "Akt 5 – Szene 1: Gewissheit im Granitbunker",
+          "start_sec": 2653
+        },
+        {
+          "title": "Akt 5 – Szene 2: Der Schatten in den Ringen des Saturn",
+          "start_sec": 2807
+        },
+        {
+          "title": "Akt 5 – Szene 3: Warnung von der blauen Welt",
+          "start_sec": 2974
+        },
+        {
+          "title": "Akt 5 – Szene 4: Im kalten Eisnebel des Saturn",
+          "start_sec": 3146
+        },
+        {
+          "title": "Abspann, Ausblick & Hinweise",
+          "start_sec": 3311
         }
       ]
     },
