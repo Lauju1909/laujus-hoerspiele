@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark" data-font="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1629">
+  <title>Laujus Hörspiele – Sternenarche Asträa &amp; Laurins Hotels</title>
+  <meta name="description" content="Laujus Hörspiele: Barrierefreie Hörspiel-Mediathek mit Sternenarche Asträa und Laurins Hotels – Fünf Sterne für alle. Direkt anhören, offline speichern oder als App nutzen.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="alternate" type="application/rss+xml" title="Laujus Hörspiele – Podcast-RSS-Feed" href="feed.xml">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .series-tabs { display:flex; flex-wrap:wrap; gap:0.8rem; margin:1.2rem 0 0.6rem; }
+    .series-tab { padding:0.9rem 1.4rem; font-size:1.08rem; font-weight:700; border-radius:12px; border:2px solid var(--border); background:var(--card-bg, #131f3a); color:var(--text, #f5f7ff); cursor:pointer; }
+    .series-tab[aria-selected="true"] { background:#f5b942; color:#0b1222; border-color:#f5b942; }
+    .series-tab:focus-visible { outline:3px solid #ffffff; outline-offset:3px; }
+  </style>
+</head>
+<body>
+  <nav class="skip-links" aria-label="Sprunglinks">
+    <a href="#serien-reiter">Zu den Hörspiel-Reitern springen</a>
+    <a href="#player">Direkt zum Hörspiel-Player springen</a>
+    <a href="#abonnieren">Zur App &amp; zum Podcast-Feed springen</a>
+  </nav>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="badge">Laujus Hörspiele · 2 Serien (28 Hörspiele) · Barrierefrei</span>
+        <h1>Laujus Hörspiele</h1>
+        <p class="subtitle">Reiter 1: Sternenarche Asträa · Reiter 2: Laurins Hotels – Fünf Sterne für alle</p>
+      </div>
+      <div class="a11y-bar" role="region" aria-label="Darstellungs-Einstellungen">
+        <span class="a11y-label">Schriftgröße:</span>
+        <button type="button" class="btn-small" data-set-font="normal" aria-pressed="true">Normal</button>
+        <button type="button" class="btn-small" data-set-font="large" aria-pressed="false">Groß</button>
+        <button type="button" class="btn-small" data-set-font="xlarge" aria-pressed="false">Sehr groß</button>
+        <button type="button" class="btn-small" id="theme-toggle" aria-pressed="false">Heller Kontrast</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt" class="container">
+    <section id="test-hinweis" class="card notice-box" aria-labelledby="test-heading" role="note" style="margin-top:1.2rem;">
+      <h2 id="test-heading" style="margin-top:0;">Hinweis: Experiment &amp; Technik-Test</h2>
+      <p style="margin-bottom:0;">
+        <strong>Alle Hörspiele auf dieser Webseite und in der App „Laujus Hörspiele“ sind kreative Experimente und Technik-Tests von Lauju</strong> (KI-Stimmen gemäß EU AI Act Art. 50, Musik: Suno Pro &amp; Scott Buckley CC-BY 4.0, Geräusche: ElevenLabs v3, Mixkit Free, Work With Sounds CC BY 4.0 &amp; CC0, 100 % barrierefrei für Screenreader).
+      </p>
+    </section>
+
+    <section id="serien-reiter" class="card" aria-labelledby="reiter-heading" style="margin-top:1.2rem;">
+      <h2 id="reiter-heading" style="margin-top:0;">Hörspiel-Serie auswählen (Reiter 1 &amp; Reiter 2)</h2>
+      <div class="series-tabs" role="tablist" aria-label="Hörspiel-Serien">
+        <button type="button" role="tab" id="tab-sternenarche" class="series-tab" aria-selected="true" aria-controls="panel-sternenarche">
+          Reiter 1: Sternenarche Asträa (18 Folgen)
+        </button>
+        <button type="button" role="tab" id="tab-hotels" class="series-tab" aria-selected="false" aria-controls="panel-hotels">
+          Reiter 2: Laurins Hotels – Fünf Sterne für alle (10 Folgen)
+        </button>
+      </div>
+      <p id="tab-status" class="sr-status" aria-live="polite"></p>
+
+      <div id="panel-sternenarche" role="tabpanel" aria-labelledby="tab-sternenarche" style="margin-top:1rem;">
+        <h3>Sternenarche Asträa</h3>
+        <div class="season-filter" role="group" aria-label="Staffel-Auswahl für Sternenarche Asträa" style="display:flex;flex-wrap:wrap;gap:0.6rem;margin:0.8rem 0 1rem;">
+          <button type="button" class="btn-small season-btn" data-series="sternenarche" data-season="all" aria-pressed="true">Alle Staffeln</button>
+          <button type="button" class="btn-small season-btn" data-series="sternenarche" data-season="1" aria-pressed="false">Staffel 1</button>
+          <button type="button" class="btn-small season-btn" data-series="sternenarche" data-season="2" aria-pressed="false">Staffel 2</button>
+          <button type="button" class="btn-primary btn-play-season" data-series="sternenarche">Ganze Staffel abspielen (fortsetzen)</button>
+        </div>
+        <div class="grid-episodes" id="grid-sternenarche" style="display:grid; gap:1rem;">
+      <article class="mini-card episode-select-card" data-ep-index="0" data-season="1">
+        <img src="img/cover-s1-f1.jpg" alt="Titelbild zu Staffel 1 Folge 1 Sternenarche im Feuer" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 1 Sternenarche im Feuer</h3>
+        <p>Nach tausend Jahren Krieg hoffen die zwölf Welten am Mond Valtar auf Frieden – doch Kanzler Malakor verrät die Flotte an die Chrom-Legion. Kommandant Thorn rettet 222 Zivilschiffe von den brennenden Heimatwelten und setzt Kurs auf die sagenhafte dreizehnte Kolonie: die Erde.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 61:36 Min. · <strong>Größe:</strong> 44.4 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="0">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="0">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="1" data-season="1">
+        <img src="img/cover-s1-f2.jpg" alt="Titelbild zu Staffel 1 Folge 2 Die Straße von Nova und Veridia" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 2 Die Straße von Nova und Veridia</h3>
+        <p>Mit fast leeren Tanks muss die Flotte das tödliche Magnetminenfeld der Straße von Nova im direkten Flug durchbrechen. Dahinter lockt der glitzernde Vergnügungs- und Treibstoffplanet Veridia – doch tief unter den Festsälen lauert eine tödliche Falle von Malakor und der Chrom-Legion.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 57:53 Min. · <strong>Größe:</strong> 41.7 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="1">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="1">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="2" data-season="1">
+        <img src="img/cover-s1-f3.jpg" alt="Titelbild zu Staffel 1 Folge 3 Der lange Schatten des Gefängnisschiffs" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 3 Der lange Schatten des Gefängnisschiffs</h3>
+        <p>Auf dem alten Gefängnis-Transporter Bastion Neun bricht unter Lukas Korvin eine Meuterei aus. Während Dr. Soren und Elena in Gefahr schweben, greift eine neue Tarn-Staffel der Chrom-Legion die wehrlose Zivilflotte an – und zwingt Feinde, Seite an Seite zu kämpfen.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 55:02 Min. · <strong>Größe:</strong> 39.6 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="2">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="2">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="3" data-season="1">
+        <img src="img/cover-s1-f4.jpg" alt="Titelbild zu Staffel 1 Folge 4 Das Geschütz im ewigen Eis" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 4 Das Geschütz im ewigen Eis</h3>
+        <p>Die Flotte steht vor einem engen, tödlichen Eis-Korridor, den die Chrom-Legion mit gigantischen Planeten-Kanonen auf der Frostwelt Cryos versperrt. Kassian, Tarek und Mara wagen im tosenden Schneesturm ein tollkühnes Sabotage-Kommando.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 54:36 Min. · <strong>Größe:</strong> 39.3 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="3">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="3">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="4" data-season="1">
+        <img src="img/cover-s1-f5.jpg" alt="Titelbild zu Staffel 1 Folge 5 Die vergessene Urwelt Eldora" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 5 Die vergessene Urwelt Eldora</h3>
+        <p>Die Flotte erreicht die sagenumwobene Wiege der Menschheit: Eldora. Tief im versunkenen Tempel des dreizehnten Stammes entschlüsseln Kommandant Thorn und Mara uralte Sternenkarten – bis Malakor aus dem Orbit zuschlägt.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 60:05 Min. · <strong>Größe:</strong> 43.3 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="4">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="4">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="5" data-season="1">
+        <img src="img/cover-s1-f6.jpg" alt="Titelbild zu Staffel 1 Folge 6 Fieber zwischen den Sternen" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 6 Fieber zwischen den Sternen</h3>
+        <p>Ein mysteriöses Weltraum-Fieber setzt fast alle Kampfpiloten der Asträa außer Gefecht. Während Dr. Soren fieberhaft ein Heilmittel sucht, müssen Tarek Voss und Mara Lindholm mutige Zivilpiloten im Schnellkurs gegen einen überraschenden Chrom-Angriff führen.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 56:07 Min. · <strong>Größe:</strong> 40.4 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="5">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="5">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="6" data-season="1">
+        <img src="img/cover-s1-f7.jpg" alt="Titelbild zu Staffel 1 Folge 7 Die lebende Legende – Das Schwesterschiff Hyperion" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 7 Die lebende Legende – Das Schwesterschiff Hyperion</h3>
+        <p>Unglaubliche Sensation im tiefen All: Die totgeglaubte zweite Sternenarche Hyperion unter dem brillanten, feurigen Admiral Kaelen taucht aus einem goldenen Nebel auf – doch zwischen Thorn und Kaelen entbrennt ein dramatischer Streit um den Kurs der Flotte.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 56:19 Min. · <strong>Größe:</strong> 40.6 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="6">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="6">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="7" data-season="1">
+        <img src="img/cover-s1-f8.jpg" alt="Titelbild zu Staffel 1 Folge 8 Der Angriff auf die Maschinen-Festung" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 8 Der Angriff auf die Maschinen-Festung</h3>
+        <p>Asträa und Hyperion wagen gemeinsam den kühnsten Schlag des Krieges gegen das riesige Treibstoffdepot Gorgon der Chrom-Legion – ein epischer Kampf gegen drei Basis-Schiffe, der das legendäre Schicksal der Hyperion besiegelt.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 52:35 Min. · <strong>Größe:</strong> 37.9 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="7">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="7">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="8" data-season="2">
+        <img src="img/cover-ep1.jpg" alt="Titelbild zu Staffel 2 Folge 1 Im Schatten des Mondes" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 1 Im Schatten des Mondes</h3>
+        <p>Die 222 Zivilschiffe verstecken sich hinter der dunklen Seite des Mondes. Im Mondkrater Tycho entdecken Kassian, Tarek und Mara ein uraltes Relais des dreizehnten Stammes – dessen Impuls erreicht Dr. Clara Lindner in den Alpen und weckt ein rotes Auge im tiefen All.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 05:42 Min. · <strong>Größe:</strong> 8.2 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="8">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="8">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="9" data-season="2">
+        <img src="img/cover-ep2.jpg" alt="Titelbild zu Staffel 2 Folge 2 Fremde unter Sternen" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 2 Fremde unter Sternen</h3>
+        <p>Kassian und Tarek fliegen mit einer getarnten Fähre heimlich in die verschneiten Alpen zu Dr. Clara Lindner. Doch General Falkenbergs Abfangjäger orten das unbekannte Flugobjekt – es beginnt eine nervenaufreibende Flucht ohne einen einzigen Schuss!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 03:14 Min. · <strong>Größe:</strong> 4.7 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="9">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="9">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="10" data-season="2">
+        <img src="img/cover-ep3.jpg" alt="Titelbild zu Staffel 2 Folge 3 Die Stimme der Zivilflotte" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 3 Die Stimme der Zivilflotte</h3>
+        <p>Senatorin Valeria versucht mit sechs Frachtern die Blockade zu durchbrechen, während Oberst Brenner an Bord der Asträa eine gefährliche Sabotage entdeckt – und Clara eine erschreckende Warnung vom Saturn funkt!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 02:33 Min. · <strong>Größe:</strong> 3.7 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="10">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="10">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="11" data-season="2">
+        <img src="img/cover-ep4.jpg" alt="Titelbild zu Staffel 2 Folge 4 Die Rückkehr des Verräters" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 4 Die Rückkehr des Verräters</h3>
+        <p>In einer gigantischen Maschinen-Werft der Chrom-Legion tritt der überlebende Kanzler Malakor vor den Obersten Architekten Omega – und erhält das Kommando über die lautlose Tarn-Korvette Schattenklinge.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 03:05 Min. · <strong>Größe:</strong> 4.5 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="11">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="11">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="12" data-season="2">
+        <img src="img/cover-ep5.jpg" alt="Titelbild zu Staffel 2 Folge 5 Sturm über dem Saturn" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 5 Sturm über dem Saturn</h3>
+        <p>Mitten in den dichten Eisringen des Saturn greift Hauptmann Brandt den feindlichen Spähposten an. Als Tarek abgeschossen wird, startet Kassian eine waghalsige Rettungsaktion – doch eine Datenboje entkommt ins All!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 02:16 Min. · <strong>Größe:</strong> 3.3 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="12">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="12">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="13" data-season="2">
+        <img src="img/cover-ep1.jpg" alt="Titelbild zu Staffel 2 Folge 6 Das Geheimnis der Antarktis" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 6 Das Geheimnis der Antarktis</h3>
+        <p>Tief unter dem ewigen Eis der Antarktis entdecken Clara, Mara und Kassian einen uralten planetaren Schutzschild-Generator des dreizehnten Stammes – und retten General Falkenbergs Kommando vor uralten Wächter-Sonden.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 02:26 Min. · <strong>Größe:</strong> 3.5 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="13">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="13">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="14" data-season="2">
+        <img src="img/cover-ep2.jpg" alt="Titelbild zu Staffel 2 Folge 7 Waffenstillstand im Nebel" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 7 Waffenstillstand im Nebel</h3>
+        <p>Kommandant Thorn landet persönlich und unbewaffnet auf der Erde, um General Falkenberg vom Bündnis zu überzeugen. Als zwölf feindliche Basisschiffe auf den Monitoren erscheinen, schmieden die dreizehn Welten eine Allianz – doch im Orbit schlägt Malakor zu!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 02:18 Min. · <strong>Größe:</strong> 3.3 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="14">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="14">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="15" data-season="2">
+        <img src="img/cover-ep3.jpg" alt="Titelbild zu Staffel 2 Folge 8 Verrat im Orbit" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 8 Verrat im Orbit</h3>
+        <p>Malakors Tarn-Korvette Schattenklinge nimmt Kapitänin Hanna Bergmann auf der Nordstern als Geisel! Während Brenner die Hauptgeschütze der Asträa repariert, klettern Kassian und Tarek im Raumanzug über die Außenhülle zur Rettung!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 02:02 Min. · <strong>Größe:</strong> 2.9 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="15">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="15">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="16" data-season="2">
+        <img src="img/cover-ep4.jpg" alt="Titelbild zu Staffel 2 Folge 9 Die Nacht vor dem Sturm" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 9 Die Nacht vor dem Sturm</h3>
+        <p>Zwölf Basisschiffe der Chrom-Legion erscheinen am Rand des Erdorbits. Kommandant Thorn spricht über alle Frequenzen zur gesamten Menschheit der Erde – und vereinte Staffeln von Erde und Asträa starten in die Entscheidungsschlacht!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 02:21 Min. · <strong>Größe:</strong> 3.4 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="16">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="16">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="17" data-season="2">
+        <img src="img/cover-ep5.jpg" alt="Titelbild zu Staffel 2 Folge 10 Das Licht der dreizehn Welten" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 2 Folge 10 Das Licht der dreizehn Welten</h3>
+        <p>Das große Staffelfinale! Der antarktische Schutzschild rettet die Erde, Malakors Verrat endet im Feuer, und Kassian, Tarek, Mara und Oberst Brenner schalten im Herzen des Führungsschiffs den Obersten Architekten Omega für immer ab!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 03:43 Min. · <strong>Größe:</strong> 5.4 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="17">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="17">Offline speichern</button>
+        </div>
+      </article>
+        </div>
+      </div>
+
+      <div id="panel-hotels" role="tabpanel" aria-labelledby="tab-hotels" hidden style="margin-top:1rem;">
+        <h3>Laurins Hotels – Fünf Sterne für alle (Staffel 1 · 10 durchgehende Folgen)</h3>
+        <p>Warmherzige &amp; spannende Familien-Hörspielreihe über Laurin Richter (36), seine bezahlbaren 5-Sterne-Hotels in Iserlohn, Dortmund, Viernau, Paris und Varadero auf Kuba, seine Familie (Lisa, Leon, Chefköchin Oma Brigitte Müller, Opa Dieter Müller, Felix, Leonhard, Pedro &amp; Abuela Rosa) und den großen Hochwasserschutz.</p>
+        <div style="margin:0.6rem 0 1rem;">
+          <button type="button" class="btn-primary btn-play-season" data-series="laurins-hotels">Ganze Staffel abspielen (fortsetzen)</button>
+        </div>
+        <div class="grid-episodes" style="display:grid; gap:1rem;">
+      <article class="mini-card episode-select-card" data-ep-index="18" data-season="1">
+        <img src="img/hotels-ep1.jpg" alt="Titelbild zu Staffel 1 Folge 1 Willkommen in Laurins Welt" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 1 Willkommen in Laurins Welt</h3>
+        <p>Die große Vorstellungs-Folge: Lerne Laurin Richter (36), seine Kinder Lisa &amp; Leon, Oma Brigitte Müller als Chefköchin, Opa Dieter Müller im Garten, Stellvertreter Leonard, Patenkind Felix in Paris, Freund Pedro &amp; seine Großeltern in Varadero (Kuba) sowie den großen Hochwasserschutz kennen – bis Investor Viktor Kröger auftaucht.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 26:31 Min. · <strong>Größe:</strong> 31.8 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="18">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="18">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="19" data-season="1">
+        <img src="img/hotels-ep2.jpg" alt="Titelbild zu Staffel 1 Folge 2 Spuren in Dortmund" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 2 Spuren in Dortmund</h3>
+        <p>Im Dortmunder Stadthotel und am eigenen Regional-Flughafen tauchen gefälschte Lieferpapiere auf. Gemeinsam mit Kommissarin Katja Berg entdecken Lisa und Leon eine heiße Spur, die direkt in den Thüringer Wald führt.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 25:30 Min. · <strong>Größe:</strong> 30.6 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="19">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="19">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="20" data-season="1">
+        <img src="img/hotels-ep3.jpg" alt="Titelbild zu Staffel 1 Folge 3 Nacht im Thüringer Wald" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 3 Nacht im Thüringer Wald</h3>
+        <p>Gemütlicher Herbsturlaub im Berghotel Viernau mit Oma und Opa – bis mitten im Regensturm der gesamte Strom ausfällt! Im Technik-Keller finden die Kinder einen geheimnisvollen blauen USB-Stick mit einer Nachricht auf Französisch.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 23:01 Min. · <strong>Größe:</strong> 27.6 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="20">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="20">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="21" data-season="1">
+        <img src="img/hotels-ep4.jpg" alt="Titelbild zu Staffel 1 Folge 4 Wiedersehen in Paris" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 4 Wiedersehen in Paris</h3>
+        <p>Flug in die Stadt der Lichter zu Patenkind Felix! Doch Viktor Kröger streut Lügen bei der Bank, um den Hochwasserschutz in Varadero zu stoppen – und plötzlich wird der Tresor im Pariser Hotelbüro aufgebrochen.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 24:08 Min. · <strong>Größe:</strong> 29.0 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="21">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="21">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="22" data-season="1">
+        <img src="img/hotels-ep5.jpg" alt="Titelbild zu Staffel 1 Folge 5 Die Juniordetektive von Paris" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 5 Die Juniordetektive von Paris</h3>
+        <p>Felix, Lisa und Leon verfolgen den Dieb bis zu einem Eck-Café an der Seine. Mit Mut, Köpfchen und der Pariser Polizei retten sie die Baupläne für Varadero – und Felix darf mit auf die große Reise nach Kuba!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 23:57 Min. · <strong>Größe:</strong> 28.8 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="22">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="22">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="23" data-season="1">
+        <img src="img/hotels-ep6.jpg" alt="Titelbild zu Staffel 1 Folge 6 Abflug nach Kuba" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 6 Abflug nach Kuba</h3>
+        <p>Großer Familientag am eigenen Flughafen: Alle fliegen gemeinsam nach Varadero! Doch hoch über dem Atlantik meldet die Flugkapitänin ein starkes tropisches Sturmtief mit Kurs auf Kuba.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 22:27 Min. · <strong>Größe:</strong> 27.0 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="23">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="23">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="24" data-season="1">
+        <img src="img/hotels-ep7.jpg" alt="Titelbild zu Staffel 1 Folge 7 Freunde in Varadero" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 7 Freunde in Varadero</h3>
+        <p>Sonne, Strand und Wiedersehen mit Pedro und Abuela Rosa! Chefköchin Oma Brigitte kocht gemeinsam mit Pedros Großeltern, und Laurin zeigt stolz den neuen Hochwasserschutz – doch abends legt heimlich ein fremdes Boot am Deich an.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 23:05 Min. · <strong>Größe:</strong> 27.7 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="24">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="24">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="25" data-season="1">
+        <img src="img/hotels-ep8.jpg" alt="Titelbild zu Staffel 1 Folge 8 Sturmwarnung über Kuba" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 8 Sturmwarnung über Kuba</h3>
+        <p>Der Tropensturm rückt näher, Hotel und Nachbarn aus dem Dorf rücken sicher zusammen. Vom Aussichtsfenster aus entdecken Pedro, Felix, Lisa und Leon eine gefährliche Sabotage an Schleuse drei!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 26:40 Min. · <strong>Größe:</strong> 32.0 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="25">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="25">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="26" data-season="1">
+        <img src="img/hotels-ep9.jpg" alt="Titelbild zu Staffel 1 Folge 9 Die Nacht des großen Sturms" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 9 Die Nacht des großen Sturms</h3>
+        <p>Hochdramatischer Einsatz im peitschenden Tropensturm: Laurin und Leonard kämpfen draußen an Schleuse drei um jede Sekunde, während die Kinder sicher aus dem Kontrollraum funken – und die Jahrhundertwelle prallt ab!</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 22:50 Min. · <strong>Größe:</strong> 27.4 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="26">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="26">Offline speichern</button>
+        </div>
+      </article>
+      <article class="mini-card episode-select-card" data-ep-index="27" data-season="1">
+        <img src="img/hotels-ep10.jpg" alt="Titelbild zu Staffel 1 Folge 10 Fünf Sterne für alle" width="1376" height="768" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid var(--border);">
+        <h3>Staffel 1 Folge 10 Fünf Sterne für alle</h3>
+        <p>Sonniger Morgen nach dem Sturm, Gerechtigkeit gegen Viktor Kröger, ein riesiges deutsch-kubanisches Dankesfest am Strand von Varadero und ein glücklicher Rückflug mit Ausblick auf neue Abenteuer.</p>
+        <p class="meta-line"><strong>Laufzeit:</strong> 25:02 Min. · <strong>Größe:</strong> 30.0 MB (-16 LUFS)</p>
+        <div class="cta-row">
+          <button type="button" class="btn-primary btn-select-ep" data-ep-index="27">Abspielen</button>
+          <button type="button" class="btn-secondary btn-offline-ep" data-ep-index="27">Offline speichern</button>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="player" class="card player-card" aria-labelledby="player-heading">
+      <h2 id="player-heading">Hörspiel-Player – Staffel 1 Folge 1 Sternenarche im Feuer</h2>
+      <img id="player-cover" src="img/cover-s1-f1.jpg" alt="Titelbild der aktuell gewählten Folge" width="1376" height="768" style="width:100%;max-width:640px;height:auto;border-radius:10px;border:1px solid var(--border);margin-bottom:0.8rem;">
+      <audio id="audio-player" controls controlsList="nodownload" oncontextmenu="return false" preload="metadata" src="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge1.mp3">
+        Dein Browser unterstützt den HTML5-Audioplayer nicht.
+      </audio>
+      <div class="player-controls" role="group" aria-label="Erweiterte Steuerung">
+        <button type="button" id="btn-play" class="btn-primary">Abspielen</button>
+        <button type="button" id="btn-restart" class="btn-secondary">An den Anfang springen</button>
+        <button type="button" id="btn-back" class="btn-secondary">-15 Sekunden</button>
+        <button type="button" id="btn-fwd" class="btn-secondary">+15 Sekunden</button>
+        <label for="speed-select" class="speed-label">Geschwindigkeit:
+          <select id="speed-select">
+            <option value="0.85">0,85x (Langsamer)</option>
+            <option value="1" selected>1,0x (Normal)</option>
+            <option value="1.25">1,25x (Schneller)</option>
+            <option value="1.5">1,5x (Sehr schnell)</option>
+          </select>
+        </label>
+        <div class="volume-controls" role="group" aria-label="Lautstärke einstellen" style="display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;">
+          <button type="button" id="btn-vol-down" class="btn-small">Leiser (-10 %)</button>
+          <label for="volume-slider" style="display:inline-flex;align-items:center;gap:0.4rem;">Lautstärke:
+            <input type="range" id="volume-slider" min="0" max="100" step="5" value="100" aria-label="Lautstärke in Prozent">
+            <span id="volume-val" aria-live="off">100 %</span>
+          </label>
+          <button type="button" id="btn-vol-up" class="btn-small">Lauter (+10 %)</button>
+          <button type="button" id="btn-mute" class="btn-small" aria-pressed="false">Stumm</button>
+        </div>
+        <button type="button" id="btn-player-offline" class="btn-secondary">Offline speichern</button>
+        <label for="sleep-timer-select" class="speed-label">Einschlaf-Timer:
+          <select id="sleep-timer-select">
+            <option value="0" selected>Aus</option>
+            <option value="15">15 Min.</option>
+            <option value="30">30 Min.</option>
+            <option value="45">45 Min.</option>
+            <option value="60">60 Min.</option>
+          </select>
+        </label>
+        <span id="sleep-timer-status" class="muted" aria-live="polite"></span>
+      </div>
+      <p id="player-status" class="sr-status" aria-live="polite"></p>
+      <h3>Kapitel &amp; Szenen der gewählten Folge (direkt anspringen)</h3>
+      <ol class="chapters" id="chapter-list"></ol>
+    </section>
+
+    <section id="figuren-und-lizenzen" class="card" aria-labelledby="figuren-heading">
+      <h2 id="figuren-heading">Wer ist wer? Figuren, Welten &amp; Lizenzen</h2>
+      <details>
+        <summary><strong>Sternenarche Asträa – Crew, Verbündete &amp; Gegner</strong></summary>
+        <ul>
+          <li><strong>Kommandant Aurelius Thorn &amp; Oberst Hagen Brenner:</strong> Führung der Sternenarche Asträa auf der Suche nach der dreizehnten Welt Erde.</li>
+          <li><strong>Hauptmann Kassian Brandt, Leutnant Tarek Voss &amp; Leutnant Mara Lindholm:</strong> Mutige Piloten der Goldstaffel und Sensor-Offizierin.</li>
+          <li><strong>Kapitänin Hanna Bergmann, Dr. Soren, Dr. Clara Lindner &amp; General Markus Falkenberg:</strong> Zivilflotte, Flottenarzt und die neuen Verbündeten auf der Erde (Staffel 2).</li>
+          <li><strong>Kanzler Malakor, Chrom-Legion &amp; Architekt Omega:</strong> Der Verräter von Valtar und das unerbittliche Maschinen-Imperium.</li>
+        </ul>
+      </details>
+      <details style="margin-top:0.6rem;">
+        <summary><strong>Laurins Hotels – Fünf Sterne für alle: Familie, Freunde &amp; Orte</strong></summary>
+        <ul>
+          <li><strong>Laurin Richter (36):</strong> Chef der bezahlbaren 5-Sterne-Hotels in Iserlohn, Dortmund (inkl. Regionalflughafen), Viernau, Paris und Varadero auf Kuba.</li>
+          <li><strong>Lisa &amp; Leon (beide 10, Zwillinge), Felix (11, Paris) &amp; Pedro (11, Varadero):</strong> Das unschlagbare vierköpfige Juniordetektiv-Team.</li>
+          <li><strong>Chefköchin Oma Brigitte Müller &amp; Gärtner Opa Dieter Müller:</strong> Weltbeste Küche und immer ein herzlicher Witz auf Lager.</li>
+          <li><strong>Leonhard, Abuela Rosa, Kommissarin Katja Berg &amp; Viktor Kröger:</strong> Treuer Stellvertreter, kubanische Großmutter, Polizei-Partnerin und Gegenspieler.</li>
+        </ul>
+      </details>
+      <details style="margin-top:0.6rem;">
+        <summary><strong>Zentrale Lizenz-, Musik- &amp; KI-Übersicht</strong></summary>
+        <ul>
+          <li><strong>KI-Hinweis (EU AI Act Art. 50):</strong> Alle Sprecherstimmen und Titelmelodien wurden mit KI erstellt.</li>
+          <li><strong>Musik:</strong> Suno Pro Plan (Lauju) &amp; Scott Buckley (CC-BY 4.0, www.scottbuckley.com.au).</li>
+          <li><strong>Soundeffekte:</strong> ElevenLabs Sound Effects v3 (Starter Commercial License), Mixkit Free, Work With Sounds (CC BY 4.0) und CC0 / Public Domain.</li>
+          <li><strong>Tastaturkürzel:</strong> Leertaste = Play/Pause · Pfeil links/rechts = ±15 Sek. · Pfeil hoch/runter = Lautstärke · M = Stumm.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="abonnieren" class="card" aria-labelledby="abo-heading">
+      <h2 id="abo-heading">App „Laujus Hörspiele“, F-Droid &amp; Podcast-RSS</h2>
+      <p><strong>Android-App über F-Droid / Neo Store:</strong> <a href="fdroidrepos://lauju1909.github.io/fdroid-repo/fdroid/repo?fingerprint=6CB811B89526A24CE7D41FB3FB4045B9FD0541D2017F96127CA4C407D43FCF0F">Mit 1 Klick in F-Droid / Neo Store hinzufügen</a></p>
+      <p><strong>Podcast-RSS-Feed:</strong> <code id="rss-url">https://lauju1909.github.io/laujus-hoerspiele/feed.xml</code> <button type="button" id="copy-rss" class="btn-small">RSS-Link kopieren</button></p>
+      <button type="button" id="btn-install-pwa" class="btn-secondary" hidden>Als Web-App installieren</button>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>Laujus Hörspiele · Produktion &amp; Technik-Test von Lauju · Musik: Suno Pro &amp; Scott Buckley (CC-BY 4.0) · SFX: ElevenLabs v3, Mixkit Free, Work With Sounds (CC BY 4.0) &amp; CC0.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

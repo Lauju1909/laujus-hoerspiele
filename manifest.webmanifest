@@ -1,0 +1,25 @@
+{
+  "name": "Laujus Hörspiele",
+  "short_name": "Laujus Hörspiele",
+  "description": "Barrierefreie Hörspiel-Mediathek von Lauju: Sternenarche Asträa & Laurins Hotels – Fünf Sterne für alle.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#0d1629",
+  "lang": "de-DE",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
