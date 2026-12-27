@@ -1850,25 +1850,101 @@
       "episode_number": 108,
       "title": "Staffel 2 Folge 8 Verrat im Orbit",
       "description": "Malakors Tarn-Korvette Schattenklinge nimmt Kapitänin Hanna Bergmann auf der Nordstern als Geisel! Während Brenner die Hauptgeschütze der Asträa repariert, klettern Kassian und Tarek im Raumanzug über die Außenhülle zur Rettung!",
-      "duration_sec": 122,
-      "duration_text": "02:02",
+      "duration_sec": 3270,
+      "duration_text": "54:30",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge8.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge8.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep3.jpg",
       "cover_rel": "img/cover-ep3.jpg",
-      "bytes": 2948301,
+      "bytes": 39244503,
       "chapters": [
         {
-          "title": "Prolog & Vorspann – Verrat im Orbit",
+          "title": "Prolog – Sternenarche Asträa",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Geiselnahme & Feuergefecht an Bord der Nordstern",
-          "start_sec": 35
+          "title": "Akt 1 – Szene 1: Zwei Schatten im luftleeren Raum",
+          "start_sec": 104
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 97
+          "title": "Akt 1 – Szene 2: Supraleiter und Schweißbrenner",
+          "start_sec": 255
+        },
+        {
+          "title": "Akt 1 – Szene 3: Malakors vergiftetes Angebot",
+          "start_sec": 391
+        },
+        {
+          "title": "Akt 1 – Szene 4: Im Bauch der gekaperten Nordstern",
+          "start_sec": 569
+        },
+        {
+          "title": "Akt 1 – Szene 5: Das große Ohr am Südpol",
+          "start_sec": 710
+        },
+        {
+          "title": "Akt 2 – Szene 1: Achtundachtzig Sekunden gegen den Tod",
+          "start_sec": 865
+        },
+        {
+          "title": "Akt 2 – Szene 2: Rauschen auf dem Kommandoschirm",
+          "start_sec": 998
+        },
+        {
+          "title": "Akt 2 – Szene 3: Befreiung im Feuerhagel",
+          "start_sec": 1145
+        },
+        {
+          "title": "Akt 2 – Szene 4: Das Manöver der Nordstern",
+          "start_sec": 1281
+        },
+        {
+          "title": "Akt 2 – Szene 5: Der Donner der vereinten Technik",
+          "start_sec": 1414
+        },
+        {
+          "title": "Akt 3 – Szene 1: Tränen, Dank und ein gebrochenes Misstrauen",
+          "start_sec": 1572
+        },
+        {
+          "title": "Akt 3 – Szene 2: Die vergessene Sonde im Trümmerfeld",
+          "start_sec": 1726
+        },
+        {
+          "title": "Akt 3 – Szene 3: Malakor vor dem Thron aus kaltem Licht",
+          "start_sec": 1879
+        },
+        {
+          "title": "Akt 3 – Szene 4: Aufbruch aus dem Mondschatten",
+          "start_sec": 2091
+        },
+        {
+          "title": "Akt 3 – Szene 5: Der Code des dreizehnten Stammes",
+          "start_sec": 2230
+        },
+        {
+          "title": "Akt 4 – Szene 1: Schulter an Schulter im Hangar",
+          "start_sec": 2383
+        },
+        {
+          "title": "Akt 4 – Szene 2: Blick auf die blaue Heimat",
+          "start_sec": 2528
+        },
+        {
+          "title": "Akt 4 – Szene 3: Zwölf Schatten überqueren die Marsbahn",
+          "start_sec": 2682
+        },
+        {
+          "title": "Akt 4 – Szene 4: Die Eiskathedrale erwacht",
+          "start_sec": 2850
+        },
+        {
+          "title": "Akt 4 – Szene 5: Zwölf rote Sterne am Nachthimmel",
+          "start_sec": 3026
+        },
+        {
+          "title": "Abspann & Ausblick auf Folge 9",
+          "start_sec": 3206
         }
       ]
     },
@@ -1990,33 +2066,105 @@
       "episode_number": 110,
       "title": "Staffel 2 Folge 10 Das Licht der dreizehn Welten",
       "description": "Das große Staffelfinale! Der antarktische Schutzschild rettet die Erde, Malakors Verrat endet im Feuer, und Kassian, Tarek, Mara und Oberst Brenner schalten im Herzen des Führungsschiffs den Obersten Architekten Omega für immer ab!",
-      "duration_sec": 223,
-      "duration_text": "03:43",
+      "duration_sec": 3344,
+      "duration_text": "55:44",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge10.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge10.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep5.jpg",
       "cover_rel": "img/cover-ep5.jpg",
-      "bytes": 5364539,
+      "bytes": 40132890,
       "chapters": [
         {
-          "title": "Prolog & Vorspann – Das Licht der dreizehn Welten (Finale)",
+          "title": "Prolog – Sternenarche Asträa (Großes Staffelfinale)",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Der Schild erwacht & das Ende von Malakor",
-          "start_sec": 40
+          "title": "Akt 1 – Szene 1: Zwanzig Sekunden im Feuersturm",
+          "start_sec": 98
         },
         {
-          "title": "Szene 2 – Abschaltung von Architekt Omega & Sieg!",
-          "start_sec": 94
+          "title": "Akt 1 – Szene 2: Der Riese löst seine Ketten",
+          "start_sec": 243
         },
         {
-          "title": "Epilog – Ein neuer Morgen unter einer Sonne",
-          "start_sec": 135
+          "title": "Akt 1 – Szene 3: Die Mauer der Zivilflotte und Malakors Fall",
+          "start_sec": 405
         },
         {
-          "title": "Großer Staffel-2-Abspann, KI-Hinweis & Lizenz-Credits",
-          "start_sec": 180
+          "title": "Akt 1 – Szene 3b: Falken, Adler und das Lazarett der Nordstern",
+          "start_sec": 566
+        },
+        {
+          "title": "Akt 1 – Szene 4: Der rote Korridor des Giganten",
+          "start_sec": 720
+        },
+        {
+          "title": "Akt 1 – Szene 5: Von Angesicht zu Angesicht mit dem Architekten",
+          "start_sec": 852
+        },
+        {
+          "title": "Akt 2 – Szene 1: Elf Giganten gegen die Sternenarche",
+          "start_sec": 1025
+        },
+        {
+          "title": "Akt 2 – Szene 2: Die letzten zehn Sekunden am Zentralkern",
+          "start_sec": 1171
+        },
+        {
+          "title": "Akt 2 – Szene 3: Die ewige Stille der Maschinen",
+          "start_sec": 1310
+        },
+        {
+          "title": "Akt 2 – Szene 4: Der letzte Flug aus dem brennenden Schlund",
+          "start_sec": 1472
+        },
+        {
+          "title": "Akt 2 – Szene 5: Der Himmel wird wieder still",
+          "start_sec": 1616
+        },
+        {
+          "title": "Akt 2 – Szene 6: Tränen der Freude unter dem offenen Himmel",
+          "start_sec": 1773
+        },
+        {
+          "title": "Akt 3 – Szene 1: Helden ohne Rüstung",
+          "start_sec": 1920
+        },
+        {
+          "title": "Akt 3 – Szene 2: Durch das weiße Wolkenmeer",
+          "start_sec": 2052
+        },
+        {
+          "title": "Akt 3 – Szene 3: Willkommen zu Hause",
+          "start_sec": 2195
+        },
+        {
+          "title": "Akt 3 – Szene 4: Ein Versprechen am Meer",
+          "start_sec": 2336
+        },
+        {
+          "title": "Akt 3 – Szene 5: Das Band der dreizehn Stämme",
+          "start_sec": 2469
+        },
+        {
+          "title": "Akt 4 – Szene 1: Nachtwache auf der silbernen Brücke",
+          "start_sec": 2648
+        },
+        {
+          "title": "Akt 4 – Szene 2: Die goldene Stimme aus dem tiefen All",
+          "start_sec": 2786
+        },
+        {
+          "title": "Akt 4 – Szene 2b: Die neue Generation der dreizehn Welten",
+          "start_sec": 2946
+        },
+        {
+          "title": "Akt 4 – Szene 3: Unter tausend friedlichen Sternen",
+          "start_sec": 3109
+        },
+        {
+          "title": "Großer Staffel-2-Abspann & Ausblick auf Staffel 3",
+          "start_sec": 3268
         }
       ]
     },
