@@ -1630,25 +1630,109 @@
       "episode_number": 106,
       "title": "Staffel 2 Folge 6 Das Geheimnis der Antarktis",
       "description": "Tief unter dem ewigen Eis der Antarktis entdecken Clara, Mara und Kassian einen uralten planetaren Schutzschild-Generator des dreizehnten Stammes – und retten General Falkenbergs Kommando vor uralten Wächter-Sonden.",
-      "duration_sec": 146,
-      "duration_text": "02:26",
+      "duration_sec": 3713,
+      "duration_text": "61:53",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge6.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge6.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep1.jpg",
       "cover_rel": "img/cover-ep1.jpg",
-      "bytes": 3510677,
+      "bytes": 44567848,
       "chapters": [
         {
-          "title": "Prolog & Vorspann – Das Geheimnis der Antarktis",
+          "title": "Prolog: Der Ruf unter der gefrorenen Welt",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Die Kristallkathedrale unter dem Südpol",
-          "start_sec": 42
+          "title": "Akt 1 – Szene 1: Abstieg auf den Jupitermond Europa",
+          "start_sec": 83
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 121
+          "title": "Akt 1 – Szene 2: Die erste Begegnung von dreizehn Welten",
+          "start_sec": 232
+        },
+        {
+          "title": "Akt 1 – Szene 3: Lautlose Landung im Eiscanyon",
+          "start_sec": 386
+        },
+        {
+          "title": "Akt 1 – Szene 3b: Zwei Generationen am Rand der Geschichte",
+          "start_sec": 566
+        },
+        {
+          "title": "Akt 1 – Szene 4: Die goldene Kathedrale unter dem Eis",
+          "start_sec": 737
+        },
+        {
+          "title": "Akt 1 – Szene 5: Dunkle Wolken jenseits des Pluto",
+          "start_sec": 880
+        },
+        {
+          "title": "Akt 2 – Szene 1: Der Schlüssel aus Musik und Licht",
+          "start_sec": 1058
+        },
+        {
+          "title": "Akt 2 – Szene 2: Warum die Erde die zwölf Welten vergaß",
+          "start_sec": 1221
+        },
+        {
+          "title": "Akt 2 – Szene 3: Hinterhalt im ewigen Eis",
+          "start_sec": 1414
+        },
+        {
+          "title": "Akt 2 – Szene 4: Feuergefecht zwischen goldenen Säulen",
+          "start_sec": 1567
+        },
+        {
+          "title": "Akt 2 – Szene 5: Tarek allein gegen die Schattenklinge",
+          "start_sec": 1713
+        },
+        {
+          "title": "Akt 2 – Szene 5b: Alarmstart der Sternenarche am Jupiter",
+          "start_sec": 1868
+        },
+        {
+          "title": "Akt 3 – Szene 1: Wettlauf durch den einstürzenden Tunnel",
+          "start_sec": 2083
+        },
+        {
+          "title": "Akt 3 – Szene 2: Über dem Abgrund des Eismeers",
+          "start_sec": 2227
+        },
+        {
+          "title": "Akt 3 – Szene 3: Malakors Zorn an der Oberfläche",
+          "start_sec": 2349
+        },
+        {
+          "title": "Akt 3 – Szene 4: Die Sternenarche über dem Jupiter",
+          "start_sec": 2469
+        },
+        {
+          "title": "Akt 3 – Szene 5: Erste Schritte der Erde auf der Asträa",
+          "start_sec": 2639
+        },
+        {
+          "title": "Akt 4 – Szene 1: Brücke zwischen zwei Welten",
+          "start_sec": 2795
+        },
+        {
+          "title": "Akt 4 – Szene 2: Der schlafende Schild der Erde",
+          "start_sec": 2934
+        },
+        {
+          "title": "Akt 4 – Szene 2b: Der einmütige Beschluss der Zivilflotte",
+          "start_sec": 3090
+        },
+        {
+          "title": "Akt 4 – Szene 3: Architekt Omega ruft die zwölf Giganten",
+          "start_sec": 3301
+        },
+        {
+          "title": "Akt 4 – Szene 4: Ein Blick auf die blaue Heimat",
+          "start_sec": 3482
+        },
+        {
+          "title": "Abspann & Ausblick auf Folge 7",
+          "start_sec": 3637
         }
       ]
     },
