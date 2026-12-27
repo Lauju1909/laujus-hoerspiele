@@ -236,11 +236,57 @@
     refreshOffline();
     document.getElementById("player")?.scrollIntoView({ behavior: "smooth", block: "start" });
     if (autoplay) audio.play().catch(() => {});
+    updateWebMediaSession(ep);
     syncWebPlayButtons();
     announce(resumeNeeded ? ("Setze fort bei " + fmtTime(savedPos) + " Min.: " + ep.title) : ("Geladen: " + ep.title));
     } finally {
       isSelectingEp = false;
     }
+  }
+
+  function updateWebMediaSession(ep) {
+    if (!("mediaSession" in navigator) || !ep) return;
+    try {
+      const coverAbs = new URL(ep.cover_rel || ep.cover_url || "img/cover-ep1.jpg", window.location.href).href;
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: ep.title || "Laujus Hörspiele",
+        artist: "Lauju",
+        album: ep.series || "Laujus Hörspiele",
+        artwork: [
+          { src: coverAbs, sizes: "512x512", type: "image/jpeg" },
+          { src: coverAbs, sizes: "1376x768", type: "image/jpeg" }
+        ]
+      });
+      navigator.mediaSession.setActionHandler("play", () => { if (audio) audio.play().catch(() => {}); });
+      navigator.mediaSession.setActionHandler("pause", () => { if (audio) audio.pause(); });
+      navigator.mediaSession.setActionHandler("stop", () => { if (audio) audio.pause(); });
+      navigator.mediaSession.setActionHandler("seekbackward", (d) => {
+        if (audio) audio.currentTime = Math.max(0, audio.currentTime - (d?.seekOffset || 15));
+      });
+      navigator.mediaSession.setActionHandler("seekforward", (d) => {
+        if (audio) audio.currentTime = Math.min(audio.duration || audio.currentTime + 15, audio.currentTime + (d?.seekOffset || 15));
+      });
+      navigator.mediaSession.setActionHandler("seekto", (d) => {
+        if (audio && typeof d?.seekTime === "number") audio.currentTime = d.seekTime;
+      });
+      navigator.mediaSession.setActionHandler("previoustrack", () => {
+        if (currentEpIdx > 0) selectEpisode(currentEpIdx - 1, true);
+      });
+      navigator.mediaSession.setActionHandler("nexttrack", () => {
+        if (currentEpIdx < catalogEpisodes.length - 1) selectEpisode(currentEpIdx + 1, true);
+      });
+    } catch (_) {}
+  }
+
+  function updateWebPositionState() {
+    if (!("mediaSession" in navigator) || !audio || !audio.duration || !isFinite(audio.duration)) return;
+    try {
+      navigator.mediaSession.setPositionState({
+        duration: audio.duration,
+        playbackRate: audio.playbackRate || 1.0,
+        position: Math.min(audio.duration, Math.max(0, audio.currentTime || 0))
+      });
+    } catch (_) {}
   }
 
   fetch("episodes.json?t=" + Date.now()).then((r) => r.json()).then((d) => {
@@ -292,10 +338,26 @@
   if (audio && btnPlay) {
     let reconnectRetries = 0;
     btnPlay.addEventListener("click", () => { audio.paused ? audio.play().catch(() => {}) : audio.pause(); });
-    audio.addEventListener("play", () => { syncWebPlayButtons(); announce("Wiedergabe gestartet bei " + fmtTime(audio.currentTime)); });
-    audio.addEventListener("playing", () => { reconnectRetries = 0; syncWebPlayButtons(); });
-    audio.addEventListener("pause", () => { syncWebPlayButtons(); savePos(catalogEpisodes[currentEpIdx], true); announce("Pausiert bei " + fmtTime(audio.currentTime)); });
-    audio.addEventListener("timeupdate", () => savePos(catalogEpisodes[currentEpIdx], false));
+    audio.addEventListener("play", () => {
+      syncWebPlayButtons();
+      updateWebMediaSession(catalogEpisodes[currentEpIdx]);
+      if ("mediaSession" in navigator) { try { navigator.mediaSession.playbackState = "playing"; } catch (_) {} }
+      announce("Wiedergabe gestartet bei " + fmtTime(audio.currentTime));
+    });
+    audio.addEventListener("playing", () => {
+      reconnectRetries = 0;
+      syncWebPlayButtons();
+      if ("mediaSession" in navigator) { try { navigator.mediaSession.playbackState = "playing"; } catch (_) {} }
+      updateWebPositionState();
+    });
+    audio.addEventListener("pause", () => {
+      syncWebPlayButtons();
+      if ("mediaSession" in navigator) { try { navigator.mediaSession.playbackState = "paused"; } catch (_) {} }
+      savePos(catalogEpisodes[currentEpIdx], true);
+      announce("Pausiert bei " + fmtTime(audio.currentTime));
+    });
+    audio.addEventListener("loadedmetadata", () => updateWebPositionState());
+    audio.addEventListener("timeupdate", () => { savePos(catalogEpisodes[currentEpIdx], false); updateWebPositionState(); });
     audio.addEventListener("ended", () => {
       const cur = catalogEpisodes[currentEpIdx];
       if (cur && cur.id) { try { localStorage.removeItem("lw_pos_" + cur.id); } catch (_) {} }
