@@ -1084,29 +1084,101 @@
       "episode_number": 102,
       "title": "Staffel 2 Folge 2 Fremde unter Sternen",
       "description": "Kassian und Tarek fliegen mit einer getarnten Fähre heimlich in die verschneiten Alpen zu Dr. Clara Lindner. Doch General Falkenbergs Abfangjäger orten das unbekannte Flugobjekt – es beginnt eine nervenaufreibende Flucht ohne einen einzigen Schuss!",
-      "duration_sec": 194,
-      "duration_text": "03:14",
+      "duration_sec": 3241,
+      "duration_text": "54:01",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge2.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep2.jpg",
       "cover_rel": "img/cover-ep2.jpg",
-      "bytes": 4678030,
+      "bytes": 38894676,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Fremde unter Sternen",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Erste Begegnung in den verschneiten Alpen",
-          "start_sec": 39
+          "title": "Akt 1 – Szene 1: Der Befehl zur leisen Landung",
+          "start_sec": 69
         },
         {
-          "title": "Szene 2 – Abfangjäger im Bergtal!",
-          "start_sec": 126
+          "title": "Akt 1 – Szene 2: Die neue Garderobe im Hangar",
+          "start_sec": 254
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 170
+          "title": "Akt 1 – Szene 3: Sturzflug durch die Wolkenwand",
+          "start_sec": 414
+        },
+        {
+          "title": "Akt 1 – Szene 4: Ein Schatten auf dem Schirm",
+          "start_sec": 573
+        },
+        {
+          "title": "Akt 2 – Szene 1: Erste Schritte auf der Erde",
+          "start_sec": 724
+        },
+        {
+          "title": "Akt 2 – Szene 2: Klopfen im Schneesturm",
+          "start_sec": 873
+        },
+        {
+          "title": "Akt 2 – Szene 3: Echter Kaffee und zwei fremde Welten",
+          "start_sec": 1029
+        },
+        {
+          "title": "Akt 2 – Szene 4: Die Sternenarche im Licht",
+          "start_sec": 1187
+        },
+        {
+          "title": "Akt 2 – Szene 5: Eine zerbrechliche blaue Welt",
+          "start_sec": 1366
+        },
+        {
+          "title": "Akt 3 – Szene 1: Der Kreis schließt sich",
+          "start_sec": 1527
+        },
+        {
+          "title": "Akt 3 – Szene 2: Sturmzeichen im Mondorbit",
+          "start_sec": 1681
+        },
+        {
+          "title": "Akt 3 – Szene 3: Alarm auf dem Hochgrat",
+          "start_sec": 1837
+        },
+        {
+          "title": "Akt 3 – Szene 4: Ein Versprechen im Schnee",
+          "start_sec": 1972
+        },
+        {
+          "title": "Akt 4 – Szene 1: Wettlauf zur Schneemulde",
+          "start_sec": 2100
+        },
+        {
+          "title": "Akt 4 – Szene 2: Abfangjäger im Bergtal!",
+          "start_sec": 2240
+        },
+        {
+          "title": "Akt 4 – Szene 3: Tanz der Flügel ohne einen einzigen Schuss",
+          "start_sec": 2386
+        },
+        {
+          "title": "Akt 4 – Szene 4: Steilflug zurück zu den Sternen",
+          "start_sec": 2526
+        },
+        {
+          "title": "Akt 5 – Szene 1: Der General im Observatorium",
+          "start_sec": 2688
+        },
+        {
+          "title": "Akt 5 – Szene 2: Rückkehr in den Mondschatten",
+          "start_sec": 2878
+        },
+        {
+          "title": "Akt 5 – Szene 3: Die erste Stimme zwischen den Welten",
+          "start_sec": 3035
+        },
+        {
+          "title": "Abspann, Ausblick & Hinweise",
+          "start_sec": 3180
         }
       ]
     },
