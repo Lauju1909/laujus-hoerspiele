@@ -1744,25 +1744,101 @@
       "episode_number": 107,
       "title": "Staffel 2 Folge 7 Waffenstillstand im Nebel",
       "description": "Kommandant Thorn landet persönlich und unbewaffnet auf der Erde, um General Falkenberg vom Bündnis zu überzeugen. Als zwölf feindliche Basisschiffe auf den Monitoren erscheinen, schmieden die dreizehn Welten eine Allianz – doch im Orbit schlägt Malakor zu!",
-      "duration_sec": 138,
-      "duration_text": "02:18",
+      "duration_sec": 3441,
+      "duration_text": "57:21",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge7.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge7.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep2.jpg",
       "cover_rel": "img/cover-ep2.jpg",
-      "bytes": 3319458,
+      "bytes": 41302118,
       "chapters": [
         {
-          "title": "Prolog & Vorspann – Waffenstillstand im Nebel",
+          "title": "Prolog – Sternenarche Asträa",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Das Bündnis der dreizehn Welten & Brenners Notruf",
-          "start_sec": 41
+          "title": "Akt 1 – Szene 1: Sinkflug durch das Alpengewitter",
+          "start_sec": 103
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 112
+          "title": "Akt 1 – Szene 2: Gesicht zu Gesicht im Herzen der Alpen",
+          "start_sec": 256
+        },
+        {
+          "title": "Akt 1 – Szene 3: Murren im Zivilrat über dem Mond",
+          "start_sec": 420
+        },
+        {
+          "title": "Akt 1 – Szene 4: Flüstern am Nachthimmel – Der erste Funkspruch sickert durch",
+          "start_sec": 591
+        },
+        {
+          "title": "Akt 1 – Szene 5: Die Hologramme der gemeinsamen Vergangenheit",
+          "start_sec": 753
+        },
+        {
+          "title": "Akt 2 – Szene 1: Der Jäger im Mondschatten",
+          "start_sec": 935
+        },
+        {
+          "title": "Akt 2 – Szene 2: Die harten Bedingungen des Generals",
+          "start_sec": 1142
+        },
+        {
+          "title": "Akt 2 – Szene 3: Geisterechos über dem Kratermeer",
+          "start_sec": 1316
+        },
+        {
+          "title": "Akt 2 – Szene 4: Die Nachricht geht um die Welt",
+          "start_sec": 1451
+        },
+        {
+          "title": "Akt 2 – Szene 5: Thorns Wort vor den Führern der Erde",
+          "start_sec": 1602
+        },
+        {
+          "title": "Akt 3 – Szene 1: Der lautlose Schlag im Maschinenraum",
+          "start_sec": 1800
+        },
+        {
+          "title": "Akt 3 – Szene 2: Ingenieure zweier Welten",
+          "start_sec": 1943
+        },
+        {
+          "title": "Akt 3 – Szene 3: Die schwarze Klinge über der Nordstern",
+          "start_sec": 2102
+        },
+        {
+          "title": "Akt 3 – Szene 4: Tarek Voss gegen die Schattenklinge",
+          "start_sec": 2248
+        },
+        {
+          "title": "Akt 3 – Szene 5: Wettlauf aus den Wolken",
+          "start_sec": 2403
+        },
+        {
+          "title": "Akt 4 – Szene 1: Chrom-Stiefel auf dem Zivilschiff",
+          "start_sec": 2566
+        },
+        {
+          "title": "Akt 4 – Szene 2: Die Ankunft im belagerten Hangar",
+          "start_sec": 2720
+        },
+        {
+          "title": "Akt 4 – Szene 3: Das höhnische Ultimatum",
+          "start_sec": 2860
+        },
+        {
+          "title": "Akt 4 – Szene 4: Ein Plan aus Stahl und Mut",
+          "start_sec": 3020
+        },
+        {
+          "title": "Akt 4 – Szene 5: Zwei Welten halten den Atem an",
+          "start_sec": 3166
+        },
+        {
+          "title": "Abspann & Ausblick auf Folge 8",
+          "start_sec": 3379
         }
       ]
     },
