@@ -1804,25 +1804,105 @@
       "episode_number": 109,
       "title": "Staffel 2 Folge 9 Die Nacht vor dem Sturm",
       "description": "Zwölf Basisschiffe der Chrom-Legion erscheinen am Rand des Erdorbits. Kommandant Thorn spricht über alle Frequenzen zur gesamten Menschheit der Erde – und vereinte Staffeln von Erde und Asträa starten in die Entscheidungsschlacht!",
-      "duration_sec": 141,
-      "duration_text": "02:21",
+      "duration_sec": 3362,
+      "duration_text": "56:02",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge9.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge9.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep4.jpg",
       "cover_rel": "img/cover-ep4.jpg",
-      "bytes": 3400332,
+      "bytes": 40346982,
       "chapters": [
         {
-          "title": "Prolog & Vorspann – Die Nacht vor dem Sturm",
+          "title": "Prolog – Sternenarche Asträa",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Thorns Ansprache an die Erde & Alarmstart aller Staffeln",
-          "start_sec": 42
+          "title": "Akt 1 – Szene 1: Eine Stimme aus den Sternen für Milliarden",
+          "start_sec": 97
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 115
+          "title": "Akt 1 – Szene 2: Die Antwort der blauen Welt",
+          "start_sec": 286
+        },
+        {
+          "title": "Akt 1 – Szene 3: Der goldene Faden zum Südpol",
+          "start_sec": 438
+        },
+        {
+          "title": "Akt 1 – Szene 4: Die kalte Mathematik der Vernichtung",
+          "start_sec": 592
+        },
+        {
+          "title": "Akt 1 – Szene 5: Letzter Schliff am erbeuteten Chrom-Transporter",
+          "start_sec": 795
+        },
+        {
+          "title": "Akt 2 – Szene 1: Der Schwur der Zivilkapitäne",
+          "start_sec": 945
+        },
+        {
+          "title": "Akt 2 – Szene 2: Ein Versprechen unter dem blauen Mond",
+          "start_sec": 1087
+        },
+        {
+          "title": "Akt 2 – Szene 3: Lachen im Angesicht des Sturms",
+          "start_sec": 1228
+        },
+        {
+          "title": "Akt 2 – Szene 4: Zwei alte Gefährten auf der Brücke",
+          "start_sec": 1356
+        },
+        {
+          "title": "Akt 2 – Szene 5: Die eiskalte Stimme über allen Kontinenten",
+          "start_sec": 1508
+        },
+        {
+          "title": "Akt 3 – Szene 1: Der erste Schatten bricht durch",
+          "start_sec": 1704
+        },
+        {
+          "title": "Akt 3 – Szene 2: Falken und Adler im ersten Gefecht",
+          "start_sec": 1852
+        },
+        {
+          "title": "Akt 3 – Szene 3: Start des trojanischen Pferdes",
+          "start_sec": 2011
+        },
+        {
+          "title": "Akt 3 – Szene 4: Die eiserne Mauer der Zivilflotte",
+          "start_sec": 2147
+        },
+        {
+          "title": "Akt 3 – Szene 5: Zwischen tausend roten Augen",
+          "start_sec": 2304
+        },
+        {
+          "title": "Akt 4 – Szene 1: Der rote Himmel über den Kontinenten",
+          "start_sec": 2454
+        },
+        {
+          "title": "Akt 4 – Szene 2: Der Schatten stürzt herab",
+          "start_sec": 2598
+        },
+        {
+          "title": "Akt 4 – Szene 3: Alle Geschwader der Menschheit im Kampf",
+          "start_sec": 2740
+        },
+        {
+          "title": "Akt 4 – Szene 4: Vier Schatten im Bauch des Giganten",
+          "start_sec": 2889
+        },
+        {
+          "title": "Akt 4 – Szene 4b: Feuerhimmel über der Antarktis",
+          "start_sec": 3011
+        },
+        {
+          "title": "Akt 4 – Szene 5: Das Schicksal der blauen Welt hängt an einem Faden",
+          "start_sec": 3152
+        },
+        {
+          "title": "Abspann & Ausblick auf das große Staffelfinale",
+          "start_sec": 3292
         }
       ]
     },
