@@ -1516,25 +1516,109 @@
       "episode_number": 105,
       "title": "Staffel 2 Folge 5 Sturm über dem Saturn",
       "description": "Mitten in den dichten Eisringen des Saturn greift Hauptmann Brandt den feindlichen Spähposten an. Als Tarek abgeschossen wird, startet Kassian eine waghalsige Rettungsaktion – doch eine Datenboje entkommt ins All!",
-      "duration_sec": 136,
-      "duration_text": "02:16",
+      "duration_sec": 3731,
+      "duration_text": "62:11",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge5.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep5.jpg",
       "cover_rel": "img/cover-ep5.jpg",
-      "bytes": 3274943,
+      "bytes": 44773796,
       "chapters": [
         {
-          "title": "Prolog & Vorspann – Sturm über dem Saturn",
+          "title": "Prolog: Gewitter am Tor zur Erde",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Raumschlacht in den Eisringen & Tareks Abschuss",
-          "start_sec": 38
+          "title": "Akt 1 – Szene 1: Drei Schatten über den Eisringen",
+          "start_sec": 81
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 112
+          "title": "Akt 1 – Szene 2: Die erste Salve im Eisnebel",
+          "start_sec": 286
+        },
+        {
+          "title": "Akt 1 – Szene 3: Luftkampf zwischen fliegenden Eisbergen",
+          "start_sec": 454
+        },
+        {
+          "title": "Akt 1 – Szene 4: Die Erde hört das Donnern am Saturn",
+          "start_sec": 603
+        },
+        {
+          "title": "Akt 1 – Szene 5: Zittern im Nebel des Mondes Titan",
+          "start_sec": 759
+        },
+        {
+          "title": "Akt 1 – Szene 5b: Rettung zwischen kollidierenden Eisfelsen",
+          "start_sec": 940
+        },
+        {
+          "title": "Akt 2 – Szene 1: Breitseite gegen zwei Giganten",
+          "start_sec": 1085
+        },
+        {
+          "title": "Akt 2 – Szene 2: Durchbruch durch das Feuer",
+          "start_sec": 1249
+        },
+        {
+          "title": "Akt 2 – Szene 3: Die Schattenklinge im bernsteinfarbenen Nebel",
+          "start_sec": 1386
+        },
+        {
+          "title": "Akt 2 – Szene 4: Hinterhalt im goldenen Nebel",
+          "start_sec": 1539
+        },
+        {
+          "title": "Akt 2 – Szene 5: Malakors erzwungener Rückzug",
+          "start_sec": 1699
+        },
+        {
+          "title": "Akt 3 – Szene 1: Feuer an Bord der Sternenarche",
+          "start_sec": 1842
+        },
+        {
+          "title": "Akt 3 – Szene 1b: Zusammenhalt im bernsteinfarbenen Sturm",
+          "start_sec": 1986
+        },
+        {
+          "title": "Akt 3 – Szene 2: Die Waffe des Planeten Saturn",
+          "start_sec": 2161
+        },
+        {
+          "title": "Akt 3 – Szene 3: Die waghalsige Jagd in den Sturm",
+          "start_sec": 2302
+        },
+        {
+          "title": "Akt 3 – Szene 4: Der kosmische Blitzschlag",
+          "start_sec": 2452
+        },
+        {
+          "title": "Akt 3 – Szene 5: Triumph über die Vorhut",
+          "start_sec": 2619
+        },
+        {
+          "title": "Akt 4 – Szene 1: Aufatmen im Alpen-Bunker",
+          "start_sec": 2909
+        },
+        {
+          "title": "Akt 4 – Szene 2: Rückkehr der Helden auf dem Startdeck",
+          "start_sec": 3061
+        },
+        {
+          "title": "Akt 4 – Szene 3: Die Botschaft vom Jupitermond Europa",
+          "start_sec": 3180
+        },
+        {
+          "title": "Akt 4 – Szene 4: Malakor hört den Ruf aus dem Eis",
+          "start_sec": 3355
+        },
+        {
+          "title": "Akt 4 – Szene 5: Kurs auf die weiße Welt Europa",
+          "start_sec": 3509
+        },
+        {
+          "title": "Abspann & Ausblick auf Folge 6",
+          "start_sec": 3650
         }
       ]
     },
