@@ -1402,25 +1402,109 @@
       "episode_number": 104,
       "title": "Staffel 2 Folge 4 Die Rückkehr des Verräters",
       "description": "In einer gigantischen Maschinen-Werft der Chrom-Legion tritt der überlebende Kanzler Malakor vor den Obersten Architekten Omega – und erhält das Kommando über die lautlose Tarn-Korvette Schattenklinge.",
-      "duration_sec": 185,
-      "duration_text": "03:05",
+      "duration_sec": 3749,
+      "duration_text": "62:29",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge4.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep4.jpg",
       "cover_rel": "img/cover-ep4.jpg",
-      "bytes": 4457982,
+      "bytes": 44992917,
       "chapters": [
         {
-          "title": "Prolog & Vorspann – Die Rückkehr des Verräters",
+          "title": "Prolog: Schatten am Rand des Sonnensystems",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Vor dem Obersten Architekten Omega",
-          "start_sec": 38
+          "title": "Akt 1 – Szene 1: Die dunkle Werft von Architekt Omega",
+          "start_sec": 80
         },
         {
-          "title": "Abspann & Ausblick",
-          "start_sec": 156
+          "title": "Akt 1 – Szene 2: Stille vor dem Sturm auf der Asträa",
+          "start_sec": 349
+        },
+        {
+          "title": "Akt 1 – Szene 3: Geheime Frequenz im Alpen-Observatorium",
+          "start_sec": 545
+        },
+        {
+          "title": "Akt 1 – Szene 4: Jungfernflug der Schattenklinge",
+          "start_sec": 707
+        },
+        {
+          "title": "Akt 1 – Szene 5: Alarm im Taktikraum der Asträa",
+          "start_sec": 900
+        },
+        {
+          "title": "Akt 1 – Szene 6: Auf dem Startdeck – Tarek übernimmt die Wache",
+          "start_sec": 1078
+        },
+        {
+          "title": "Akt 2 – Szene 1: Konfrontation im Saal des Zivilrates",
+          "start_sec": 1233
+        },
+        {
+          "title": "Akt 2 – Szene 1b: Elenas Entdeckung auf der Krankenstation",
+          "start_sec": 1416
+        },
+        {
+          "title": "Akt 2 – Szene 2: Die geheime Funkzelle auf der Merkur",
+          "start_sec": 1557
+        },
+        {
+          "title": "Akt 2 – Szene 3: Tarek sieht den Schatten zwischen den Sternen",
+          "start_sec": 1729
+        },
+        {
+          "title": "Akt 2 – Szene 4: Duell gegen das unsichtbare Schiff",
+          "start_sec": 1899
+        },
+        {
+          "title": "Akt 2 – Szene 5: Die Stimme aus dem Totenreich",
+          "start_sec": 2043
+        },
+        {
+          "title": "Akt 3 – Szene 1: Hetzjagd durch die dunklen Wartungsgänge",
+          "start_sec": 2224
+        },
+        {
+          "title": "Akt 3 – Szene 2: Das Geständnis des Verräters",
+          "start_sec": 2359
+        },
+        {
+          "title": "Akt 3 – Szene 2b: Die stille Falle auf der Brücke",
+          "start_sec": 2519
+        },
+        {
+          "title": "Akt 3 – Szene 3: Die Schattenklinge schlägt zu",
+          "start_sec": 2653
+        },
+        {
+          "title": "Akt 3 – Szene 4: Die Goldstaffel jagt den Verräter",
+          "start_sec": 2831
+        },
+        {
+          "title": "Akt 3 – Szene 5: Malakors Racheplan vor dem Saturn",
+          "start_sec": 2956
+        },
+        {
+          "title": "Akt 4 – Szene 1: Neue Einigkeit im Zivilrat",
+          "start_sec": 3131
+        },
+        {
+          "title": "Akt 4 – Szene 2: Die Erde blickt zu den Sternen",
+          "start_sec": 3275
+        },
+        {
+          "title": "Akt 4 – Szene 3: Kurs auf die Ringe des Saturn",
+          "start_sec": 3410
+        },
+        {
+          "title": "Akt 4 – Szene 4: Das erste Gewitter über der Ringwelt",
+          "start_sec": 3544
+        },
+        {
+          "title": "Abspann & Ausblick auf Folge 5",
+          "start_sec": 3671
         }
       ]
     },
