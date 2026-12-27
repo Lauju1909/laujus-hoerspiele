@@ -6,7 +6,7 @@
       "id": "sternenarche",
       "title": "Sternenarche Asträa",
       "subtitle": "Klassische 1970er-Sci-Fi-Space-Opera",
-      "count": 18
+      "count": 19
     },
     {
       "id": "laurins-hotels",
@@ -865,6 +865,112 @@
       ]
     },
     {
+      "id": "sternenarche-s01e09",
+      "series_id": "sternenarche",
+      "season": 1,
+      "series": "Sternenarche Asträa – Staffel 1",
+      "episode_number": 9,
+      "title": "Staffel 1 Folge 9 Die Schiffe des Lichts",
+      "description": "In einer stillen Sternenregion gleiten leuchtende Schiffe des Lichts an der Flotte vorbei. Auf einem nebligen Mond rettet die Crew den geheimnisvollen, übernatürlich charmanten Graf Vaelor – der bald die ganze Zivilflotte in seinen Bann zieht.",
+      "duration_sec": 3616,
+      "duration_text": "60:16",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge9.mp3",
+      "audio_rel": "audio/sternenarche_staffel1_folge9.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f9.jpg",
+      "cover_rel": "img/cover-s1-f9.jpg",
+      "bytes": 43398606,
+      "chapters": [
+        {
+          "title": "Prolog – Sternenarche Asträa",
+          "start_sec": 0
+        },
+        {
+          "title": "Akt 1 – Szene 1: Lichter im dunklen Raum",
+          "start_sec": 106
+        },
+        {
+          "title": "Akt 1 – Szene 2: Begegnung zwischen den Sternen",
+          "start_sec": 275
+        },
+        {
+          "title": "Akt 1 – Szene 3: Das schwache Signal vom Nebelmond",
+          "start_sec": 432
+        },
+        {
+          "title": "Akt 1 – Szene 4: Die schwarze Hülle im Nebel",
+          "start_sec": 587
+        },
+        {
+          "title": "Akt 1 – Szene 5: Ein Gast ohne Makel",
+          "start_sec": 787
+        },
+        {
+          "title": "Akt 2 – Szene 1: Das Wunder in den Gärten",
+          "start_sec": 965
+        },
+        {
+          "title": "Akt 2 – Szene 2: Flüstern im Zivilrat",
+          "start_sec": 1145
+        },
+        {
+          "title": "Akt 2 – Szene 3: Das Angebot unter vier Augen",
+          "start_sec": 1333
+        },
+        {
+          "title": "Akt 2 – Szene 4: Die Koordinaten des Feindes",
+          "start_sec": 1519
+        },
+        {
+          "title": "Akt 2 – Szene 5: Furcht auf dem Basis-Schiff",
+          "start_sec": 1699
+        },
+        {
+          "title": "Akt 3 – Szene 1: Der Ruf nach einem neuen Führer",
+          "start_sec": 1889
+        },
+        {
+          "title": "Akt 3 – Szene 2: Die Entdeckung im Labor",
+          "start_sec": 2057
+        },
+        {
+          "title": "Akt 3 – Szene 3: Freund gegen Freund",
+          "start_sec": 2217
+        },
+        {
+          "title": "Akt 3 – Szene 4: Verfolgung in den Abgrund",
+          "start_sec": 2370
+        },
+        {
+          "title": "Akt 3 – Szene 5: Die Maske fällt",
+          "start_sec": 2532
+        },
+        {
+          "title": "Akt 4 – Szene 1: Im Schatten der Vernichtung",
+          "start_sec": 2728
+        },
+        {
+          "title": "Akt 4 – Szene 2: Der Wall aus purem Glanz",
+          "start_sec": 2874
+        },
+        {
+          "title": "Akt 4 – Szene 3: Verbannung des Gefallenen",
+          "start_sec": 3031
+        },
+        {
+          "title": "Akt 4 – Szene 4: Ein Geschenk der Sterne",
+          "start_sec": 3235
+        },
+        {
+          "title": "Akt 4 – Szene 5: Kurs auf den Nebel der Morgendämmerung",
+          "start_sec": 3392
+        },
+        {
+          "title": "Abspann & Ausblick auf Folge 10",
+          "start_sec": 3553
+        }
+      ]
+    },
+    {
       "id": "sternenarche-s02e01",
       "series_id": "sternenarche",
       "season": 2,
@@ -872,33 +978,101 @@
       "episode_number": 101,
       "title": "Staffel 2 Folge 1 Im Schatten des Mondes",
       "description": "Die 222 Zivilschiffe verstecken sich hinter der dunklen Seite des Mondes. Im Mondkrater Tycho entdecken Kassian, Tarek und Mara ein uraltes Relais des dreizehnten Stammes – dessen Impuls erreicht Dr. Clara Lindner in den Alpen und weckt ein rotes Auge im tiefen All.",
-      "duration_sec": 342,
-      "duration_text": "05:42",
+      "duration_sec": 218,
+      "duration_text": "03:38",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge1.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep1.jpg",
       "cover_rel": "img/cover-ep1.jpg",
-      "bytes": 8210832,
+      "bytes": 2621440,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Schatten über der blauen Welt",
           "start_sec": 0
         },
         {
-          "title": "Szene 1 – Versteck hinter der dunklen Seite des Mondes",
-          "start_sec": 59
+          "title": "Akt 1 – Szene 1: Der erste Anblick der blauen Welt",
+          "start_sec": 80
         },
         {
-          "title": "Szene 2 – Die verborgene Kammer im Krater Tycho",
-          "start_sec": 160
+          "title": "Akt 1 – Szene 2: Tränen und Hoffnung auf der Sternenlicht",
+          "start_sec": 321
         },
         {
-          "title": "Szene 3 – Das Alpen-Observatorium & das rote Auge im All",
-          "start_sec": 234
+          "title": "Akt 1 – Szene 3: Sturm im Großen Ratssaal",
+          "start_sec": 524
         },
         {
-          "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 316
+          "title": "Akt 1 – Szene 4: Stimmen einer ahnungslosen Welt",
+          "start_sec": 774
+        },
+        {
+          "title": "Akt 1 – Szene 5: Das Echo aus dem Krater Tycho",
+          "start_sec": 974
+        },
+        {
+          "title": "Akt 2 – Szene 1: Auf dem Startdeck – Abschied vor dem Mondflug",
+          "start_sec": 1156
+        },
+        {
+          "title": "Akt 2 – Szene 2: Tiefflug über die zerklüftete Mondwelt",
+          "start_sec": 1321
+        },
+        {
+          "title": "Akt 2 – Szene 3: Spuren unter tausendjährigem Mondstaub",
+          "start_sec": 1498
+        },
+        {
+          "title": "Akt 2 – Szene 4: Das goldene Siegel weicht",
+          "start_sec": 1658
+        },
+        {
+          "title": "Akt 2 – Szene 5: Unruhe in der Zivilflotte",
+          "start_sec": 1823
+        },
+        {
+          "title": "Akt 3 – Szene 1: Die Relaiskammer des dreizehnten Stammes",
+          "start_sec": 1989
+        },
+        {
+          "title": "Akt 3 – Szene 2: Der Impuls zerreißt die Stille",
+          "start_sec": 2180
+        },
+        {
+          "title": "Akt 3 – Szene 3: Wettlauf gegen den einstürzenden Mondfels",
+          "start_sec": 2335
+        },
+        {
+          "title": "Akt 3 – Szene 4: Alarm auf der Brücke der Asträa",
+          "start_sec": 2458
+        },
+        {
+          "title": "Akt 4 – Szene 1: Das einsame Observatorium in den Alpen",
+          "start_sec": 2617
+        },
+        {
+          "title": "Akt 4 – Szene 2: Stimmen von der Rückseite des Mondes",
+          "start_sec": 2843
+        },
+        {
+          "title": "Akt 4 – Szene 3: Alarm im Luftwaffen-Kommando Süd",
+          "start_sec": 3008
+        },
+        {
+          "title": "Akt 4 – Szene 4: Das Primzahl-Signal aus den Bergen",
+          "start_sec": 3181
+        },
+        {
+          "title": "Akt 5 – Szene 1: Sonnenaufgang über der neuen Heimat",
+          "start_sec": 3349
+        },
+        {
+          "title": "Akt 5 – Szene 2: Das rote Auge im Trümmerfeld",
+          "start_sec": 3509
+        },
+        {
+          "title": "Abspann, Ausblick & Hinweise",
+          "start_sec": 3768
         }
       ]
     },
