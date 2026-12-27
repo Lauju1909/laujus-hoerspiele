@@ -6,7 +6,7 @@
       "id": "sternenarche",
       "title": "Sternenarche Asträa",
       "subtitle": "Klassische 1970er-Sci-Fi-Space-Opera",
-      "count": 19
+      "count": 20
     },
     {
       "id": "laurins-hotels",
@@ -967,6 +967,112 @@
         {
           "title": "Abspann & Ausblick auf Folge 10",
           "start_sec": 3553
+        }
+      ]
+    },
+    {
+      "id": "sternenarche-s01e10",
+      "series_id": "sternenarche",
+      "season": 1,
+      "series": "Sternenarche Asträa – Staffel 1",
+      "episode_number": 10,
+      "title": "Staffel 1 Folge 10 Eine Stimme von einer blauen Welt",
+      "description": "Das gewaltige Staffel-1-Finale am Nebel der Morgenröte: Im letzten verzweifelten Durchbruch gegen zwei feindliche Basis-Schiffe empfängt Mara Lindholm ein echtes, uraltes Funksignal einer fernen blauen Welt – der Erde!",
+      "duration_sec": 3176,
+      "duration_text": "52:56",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge10.mp3",
+      "audio_rel": "audio/sternenarche_staffel1_folge10.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f10.jpg",
+      "cover_rel": "img/cover-s1-f10.jpg",
+      "bytes": 38117913,
+      "chapters": [
+        {
+          "title": "Prolog – Sternenarche Asträa",
+          "start_sec": 0
+        },
+        {
+          "title": "Akt 1 – Szene 1: Vor den Toren der Morgendämmerung",
+          "start_sec": 100
+        },
+        {
+          "title": "Akt 1 – Szene 2: Die Wand aus Stahl",
+          "start_sec": 265
+        },
+        {
+          "title": "Akt 1 – Szene 3: Siegesgewissheit im Schatten",
+          "start_sec": 416
+        },
+        {
+          "title": "Akt 1 – Szene 4: Ein kühner Gegenschlag",
+          "start_sec": 609
+        },
+        {
+          "title": "Akt 1 – Szene 5: Der silberne Wolf im Schafspelz",
+          "start_sec": 772
+        },
+        {
+          "title": "Akt 2 – Szene 1: Abschied vor dem schwersten Flug",
+          "start_sec": 937
+        },
+        {
+          "title": "Akt 2 – Szene 2: Flug in den Rachen der Maschine",
+          "start_sec": 1074
+        },
+        {
+          "title": "Akt 2 – Szene 3: Sekunden zwischen Leben und Tod",
+          "start_sec": 1224
+        },
+        {
+          "title": "Akt 2 – Szene 4: Mut auf zweihundertzweiundzwanzig Schiffen",
+          "start_sec": 1361
+        },
+        {
+          "title": "Akt 2 – Szene 5: Die längste Minute auf der Brücke",
+          "start_sec": 1491
+        },
+        {
+          "title": "Akt 3 – Szene 1: Sturzflug auf das Auge des Riesen",
+          "start_sec": 1609
+        },
+        {
+          "title": "Akt 3 – Szene 2: Die Kettenreaktion",
+          "start_sec": 1762
+        },
+        {
+          "title": "Akt 3 – Szene 3: Volle Kraft voraus!",
+          "start_sec": 1929
+        },
+        {
+          "title": "Akt 3 – Szene 4: Rückflug durch den Feuersturm",
+          "start_sec": 2088
+        },
+        {
+          "title": "Akt 3 – Szene 5: Schild der letzten Menschheit",
+          "start_sec": 2239
+        },
+        {
+          "title": "Akt 4 – Szene 1: Der Rückzug der Chrom-Legion",
+          "start_sec": 2388
+        },
+        {
+          "title": "Akt 4 – Szene 2: Heimkehr der Helden",
+          "start_sec": 2527
+        },
+        {
+          "title": "Akt 4 – Szene 3: Jenseits des goldenen Schleiers",
+          "start_sec": 2656
+        },
+        {
+          "title": "Akt 4 – Szene 4: Stimmen aus der Tiefe der Zeit",
+          "start_sec": 2803
+        },
+        {
+          "title": "Akt 4 – Szene 5: Kurs auf die Erde",
+          "start_sec": 2960
+        },
+        {
+          "title": "Abspann & Ausblick auf Staffel 2",
+          "start_sec": 3108
         }
       ]
     },
