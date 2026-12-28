@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (11 Folgen)",
-      "count": 11
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (13 Folgen)",
+      "count": 13
     }
   ],
   "episodes": [
@@ -762,107 +762,14 @@
       "episode_number": 8,
       "title": "Staffel 1 Folge 8 Der Angriff auf die Maschinen-Festung",
       "description": "Asträa und Hyperion wagen gemeinsam den kühnsten Schlag des Krieges gegen das riesige Treibstoffdepot Gorgon der Chrom-Legion – ein epischer Kampf gegen drei Basis-Schiffe, der das legendäre Schicksal der Hyperion besiegelt.",
-      "duration_sec": 3155,
-      "duration_text": "52:35",
+      "duration_sec": 3163,
+      "duration_text": "52:43",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge8.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge8.mp3",
-      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f8.jpg",
-      "cover_rel": "img/cover-s1-f8.jpg",
-      "bytes": 37873096,
-      "chapters": [
-        {
-          "title": "Prolog – Vor den Toren der Maschinen-Festung",
-          "start_sec": 0
-        },
-        {
-          "title": "Akt 1 – Szene 1: Stiller Anflug durch die rote Atmosphäre",
-          "start_sec": 78
-        },
-        {
-          "title": "Akt 1 – Szene 2: Schatten in der Eisenschlucht",
-          "start_sec": 208
-        },
-        {
-          "title": "Akt 1 – Szene 3: Die drei Basis-Schiffe von Gorgon",
-          "start_sec": 334
-        },
-        {
-          "title": "Akt 1 – Szene 4: Einbruch in die Feuerleit-Zentrale",
-          "start_sec": 509
-        },
-        {
-          "title": "Akt 1 – Szene 5: Feuergefecht im Herzen der Batterie",
-          "start_sec": 633
-        },
-        {
-          "title": "Akt 1 – Szene 6: Das Schweigen der Riesenkanonen",
-          "start_sec": 761
-        },
-        {
-          "title": "Akt 2 – Szene 1: Der Zangenangriff der beiden Sternenarchen",
-          "start_sec": 882
-        },
-        {
-          "title": "Akt 2 – Szene 2: Donner über der Nordhalbkugel",
-          "start_sec": 1034
-        },
-        {
-          "title": "Akt 2 – Szene 3: Die Zivil-Tanker landen auf Gorgon",
-          "start_sec": 1163
-        },
-        {
-          "title": "Akt 2 – Szene 4: Wettlauf an den Treibstoff-Pumpen",
-          "start_sec": 1299
-        },
-        {
-          "title": "Akt 2 – Szene 5: Das dritte Basis-Schiff aus dem Mondschatten!",
-          "start_sec": 1415
-        },
-        {
-          "title": "Akt 3 – Szene 1: Schwerer Treffer auf der Asträa",
-          "start_sec": 1575
-        },
-        {
-          "title": "Akt 3 – Szene 2: Die Hyperion bricht aus der Formation",
-          "start_sec": 1705
-        },
-        {
-          "title": "Akt 3 – Szene 3: Aufstieg unter schwerem Feuer",
-          "start_sec": 1842
-        },
-        {
-          "title": "Akt 3 – Szene 4: Malakors tödliche Zange",
-          "start_sec": 1978
-        },
-        {
-          "title": "Akt 4 – Szene 1: Die Entscheidung einer lebenden Legende",
-          "start_sec": 2144
-        },
-        {
-          "title": "Akt 4 – Szene 2: Zwischen zwei Basis-Schiffen",
-          "start_sec": 2312
-        },
-        {
-          "title": "Akt 4 – Szene 3: Das Opfer der Hyperion",
-          "start_sec": 2485
-        },
-        {
-          "title": "Akt 4 – Szene 4: Flucht aus der Hölle von Gorgon",
-          "start_sec": 2627
-        },
-        {
-          "title": "Akt 4 – Szene 5: Zorn in den Trümmern von Gorgon",
-          "start_sec": 2748
-        },
-        {
-          "title": "Akt 4 – Szene 6: Ein Licht, das niemals erlischt",
-          "start_sec": 2933
-        },
-        {
-          "title": "Abspann & Vorschau auf Folge 9",
-          "start_sec": 3092
-        }
-      ]
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep8.jpg",
+      "cover_rel": "img/cover-ep8.jpg",
+      "bytes": 37960867,
+      "chapters": []
     },
     {
       "id": "sternenarche-s01e09",
@@ -872,13 +779,13 @@
       "episode_number": 9,
       "title": "Staffel 1 Folge 9 Die Schiffe des Lichts",
       "description": "In einer stillen Sternenregion gleiten leuchtende Schiffe des Lichts an der Flotte vorbei. Auf einem nebligen Mond rettet die Crew den geheimnisvollen, übernatürlich charmanten Graf Vaelor – der bald die ganze Zivilflotte in seinen Bann zieht.",
-      "duration_sec": 3616,
-      "duration_text": "60:16",
+      "duration_sec": 3618,
+      "duration_text": "60:18",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge9.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge9.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f9.jpg",
       "cover_rel": "img/cover-s1-f9.jpg",
-      "bytes": 43398606,
+      "bytes": 43425878,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -978,13 +885,13 @@
       "episode_number": 10,
       "title": "Staffel 1 Folge 10 Eine Stimme von einer blauen Welt",
       "description": "Das gewaltige Staffel-1-Finale am Nebel der Morgenröte: Im letzten verzweifelten Durchbruch gegen zwei feindliche Basis-Schiffe empfängt Mara Lindholm ein echtes, uraltes Funksignal einer fernen blauen Welt – der Erde!",
-      "duration_sec": 3176,
-      "duration_text": "52:56",
+      "duration_sec": 3183,
+      "duration_text": "53:03",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge10.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge10.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f10.jpg",
       "cover_rel": "img/cover-s1-f10.jpg",
-      "bytes": 38117913,
+      "bytes": 38205998,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -1516,13 +1423,13 @@
       "episode_number": 105,
       "title": "Staffel 2 Folge 5 Sturm über dem Saturn",
       "description": "Mitten in den dichten Eisringen des Saturn greift Hauptmann Brandt den feindlichen Spähposten an. Als Tarek abgeschossen wird, startet Kassian eine waghalsige Rettungsaktion – doch eine Datenboje entkommt ins All!",
-      "duration_sec": 262,
-      "duration_text": "04:22",
+      "duration_sec": 3738,
+      "duration_text": "62:18",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge5.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep5.jpg",
       "cover_rel": "img/cover-ep5.jpg",
-      "bytes": 3145728,
+      "bytes": 44857179,
       "chapters": [
         {
           "title": "Prolog: Gewitter am Tor zur Erde",
@@ -2677,6 +2584,64 @@
       ]
     },
     {
+      "id": "laurins-hotels-s02e01",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 101,
+      "title": "Staffel 2 Folge 1 Folge 1",
+      "description": "",
+      "duration_sec": 1928,
+      "duration_text": "32:08",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge1.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge1.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep1.jpg",
+      "cover_rel": "img/hotels-ep1.jpg",
+      "bytes": 30852071,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Staffel 2: Neue Horizonte",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Frühlingsmorgen im Iserlohner Garten & Opa Dieters Seemannswitz",
+          "start_sec": 100
+        },
+        {
+          "title": "Szene 2 – Der große Plan: Norddeich, Oberwiesenthal & Autarkie für alle Hotels",
+          "start_sec": 353
+        },
+        {
+          "title": "Szene 3 – Live-Schalte zu Felix nach Paris und Pedro nach Varadero",
+          "start_sec": 723
+        },
+        {
+          "title": "Szene 4 – Abflug am eigenen Regionalflughafen in Dortmund",
+          "start_sec": 895
+        },
+        {
+          "title": "Szene 5 – Über den Wolken Richtung Nordsee",
+          "start_sec": 1068
+        },
+        {
+          "title": "Szene 6 – Frische Seeluft & herzlicher Empfang am Deich in Norddeich",
+          "start_sec": 1288
+        },
+        {
+          "title": "Szene 7 – Der feierliche erste Spatenstich in Norddeich",
+          "start_sec": 1491
+        },
+        {
+          "title": "Szene 8 – Sonnenuntergang am Deich & eine überraschende Nachricht",
+          "start_sec": 1700
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1872
+        }
+      ]
+    },
+    {
       "id": "laurins-hotels-s02e07",
       "series_id": "laurins-hotels",
       "season": 2,
@@ -2735,6 +2700,68 @@
         {
           "title": "Abspann, Vorschau & Lizenz-Credits",
           "start_sec": 1696
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s02e08",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 108,
+      "title": "Staffel 2 Folge 8 Folge 8",
+      "description": "",
+      "duration_sec": 1646,
+      "duration_text": "27:26",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge8.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge8.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep8.jpg",
+      "cover_rel": "img/hotels-ep8.jpg",
+      "bytes": 26346061,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Der geheime Stollen & Baustart in Oberwiesenthal",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Wiedersehen mit Felix in Opa Dieters Garten",
+          "start_sec": 80
+        },
+        {
+          "title": "Szene 2 – Das geheimnisvolle Eisengitter hinter der Werkzeughütte",
+          "start_sec": 244
+        },
+        {
+          "title": "Szene 3 – Ein Meisterwerk der alten Baumeister",
+          "start_sec": 386
+        },
+        {
+          "title": "Szene 4 – Aufbruch am frühen Morgen Richtung Erzgebirge",
+          "start_sec": 628
+        },
+        {
+          "title": "Szene 4b – Über den Wolken Richtung Erzgebirge",
+          "start_sec": 750
+        },
+        {
+          "title": "Szene 5 – Hoch oben am Fichtelberg in Oberwiesenthal",
+          "start_sec": 893
+        },
+        {
+          "title": "Szene 6 – Die verborgene Bergquelle in der Baugrube",
+          "start_sec": 1088
+        },
+        {
+          "title": "Szene 7 – Beton, Zeitkapsel & Waffeln auf der Baustelle",
+          "start_sec": 1272
+        },
+        {
+          "title": "Szene 8 – Geheimnisvolle Grüße aus Paris und Varadero",
+          "start_sec": 1429
+        },
+        {
+          "title": "Abspann, Vorschau & Lizenz-Credits",
+          "start_sec": 1591
         }
       ]
     }
