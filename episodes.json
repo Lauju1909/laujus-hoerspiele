@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (19 Folgen)",
-      "count": 19
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (21 Folgen)",
+      "count": 21
     }
   ],
   "episodes": [
@@ -2870,6 +2870,64 @@
       ]
     },
     {
+      "id": "laurins-hotels-s02e06",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 106,
+      "title": "Staffel 2 Folge 6 Folge 6",
+      "description": "",
+      "duration_sec": 2538,
+      "duration_text": "42:18",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge6.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge6.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep6.jpg",
+      "cover_rel": "img/hotels-ep6.jpg",
+      "bytes": 40613130,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Sommernacht unter Lichterketten",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Begrüßung, Gruß aus Kuba & „Iserlohn 3“",
+          "start_sec": 87
+        },
+        {
+          "title": "Szene 2 – Opa Dieters erster Gärtnerwitz & der Sommergrill-Hit „Bratwurst“",
+          "start_sec": 498
+        },
+        {
+          "title": "Szene 3 – Gespräche am Bühnenrand, Musikträume & Sonnenstrom",
+          "start_sec": 817
+        },
+        {
+          "title": "Szene 4 – Gänsehaut unter Sternen: „Leuchtturm“",
+          "start_sec": 1082
+        },
+        {
+          "title": "Szene 5 – Opa Dieters zweiter Gärtnerwitz & „Fünf Sterne für Iserlohn“",
+          "start_sec": 1433
+        },
+        {
+          "title": "Szene 6 – Die ruhige Abschluss-Zugabe: „Heimkehr nach langer Fahrt“",
+          "start_sec": 1745
+        },
+        {
+          "title": "Szene 6b – Erinnerungsfotos, Autogramme & Abschied von Kuba",
+          "start_sec": 2001
+        },
+        {
+          "title": "Szene 7 – Ausklang unter Sternen & neue Pläne",
+          "start_sec": 2250
+        },
+        {
+          "title": "Abspann, Vorschau & Credits",
+          "start_sec": 2481
+        }
+      ]
+    },
+    {
       "id": "laurins-hotels-s02e07",
       "series_id": "laurins-hotels",
       "season": 2,
@@ -3118,6 +3176,76 @@
         {
           "title": "Abspann & Credits",
           "start_sec": 1665
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s02e11",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 111,
+      "title": "Staffel 2 Folge 11 Folge 11",
+      "description": "",
+      "duration_sec": 1887,
+      "duration_text": "31:27",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge11.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge11.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep1.jpg",
+      "cover_rel": "img/hotels-ep1.jpg",
+      "bytes": 30200056,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Richtfest in Norddeich",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Meeresluft, Richtkranz und Opa Dieters Seemannswitz",
+          "start_sec": 84
+        },
+        {
+          "title": "Szene 1b – Bei den Zimmerleuten und dem bunten Richtkranz",
+          "start_sec": 242
+        },
+        {
+          "title": "Szene 2 – Rundgang durch den fertigen Rohbau",
+          "start_sec": 354
+        },
+        {
+          "title": "Szene 3 – Krabbenbrötchen aus Oma Brigittes mobiler Küche",
+          "start_sec": 520
+        },
+        {
+          "title": "Szene 3b – Wiedersehen mit alten Bekannten am Deich",
+          "start_sec": 688
+        },
+        {
+          "title": "Szene 4 – Der feierliche Richtspruch unterm Nordseehimmel",
+          "start_sec": 780
+        },
+        {
+          "title": "Szene 4b – Herzliche Nachbarschaft am Nordseedeich",
+          "start_sec": 954
+        },
+        {
+          "title": "Szene 5 – Lukas und Hannah von der Sternenklang-Band im Gespräch mit den Gästen",
+          "start_sec": 1049
+        },
+        {
+          "title": "Szene 6 – Musik am Deich: Die Sternenklang-Band spielt „Fischbrötchen“",
+          "start_sec": 1248
+        },
+        {
+          "title": "Szene 6b – Plaudern mit der Sternenklang-Band bei Tee und Seeluft",
+          "start_sec": 1526
+        },
+        {
+          "title": "Szene 7 – Abendgold über dem Wattenmeer",
+          "start_sec": 1678
+        },
+        {
+          "title": "Abspann & Credits",
+          "start_sec": 1831
         }
       ]
     }
