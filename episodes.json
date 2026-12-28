@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (21 Folgen)",
-      "count": 21
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (22 Folgen)",
+      "count": 22
     }
   ],
   "episodes": [
@@ -3246,6 +3246,80 @@
         {
           "title": "Abspann & Credits",
           "start_sec": 1831
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s02e12",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 112,
+      "title": "Staffel 2 Folge 12 Folge 12",
+      "description": "",
+      "duration_sec": 1827,
+      "duration_text": "30:27",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge12.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge12.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep2.jpg",
+      "cover_rel": "img/hotels-ep2.jpg",
+      "bytes": 29235401,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Fünf Sterne für Sicherheit & Herz",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Klare Bergluft am Fichtelberg in Oberwiesenthal",
+          "start_sec": 101
+        },
+        {
+          "title": "Szene 1b – Blick zum Fichtelberg und Kakao für die Bauarbeiter",
+          "start_sec": 224
+        },
+        {
+          "title": "Szene 2 – Baufortschritt im Rohbau und Geduld bis Staffel drei",
+          "start_sec": 368
+        },
+        {
+          "title": "Szene 2b – Über den Wolken: Rückblick auf ein unvergessliches Jahr",
+          "start_sec": 507
+        },
+        {
+          "title": "Szene 2c – Sanfte Landung in Dortmund und Wiedersehen mit Katja Berg",
+          "start_sec": 644
+        },
+        {
+          "title": "Szene 3 – Festliche Vorfreude im Stammhaus Iserlohn",
+          "start_sec": 736
+        },
+        {
+          "title": "Szene 3b – Letzte Handgriffe in Oma Brigittes Küche",
+          "start_sec": 832
+        },
+        {
+          "title": "Szene 4 – Alle fünf Häuser vereint auf dem Bildschirm",
+          "start_sec": 931
+        },
+        {
+          "title": "Szene 5 – Der geheime Hoteltester gibt sich zu erkennen",
+          "start_sec": 1028
+        },
+        {
+          "title": "Szene 6 – Die höchste Auszeichnung des Jahres!",
+          "start_sec": 1246
+        },
+        {
+          "title": "Szene 6b – Fröhliches Feiern im Festsaal von Iserlohn",
+          "start_sec": 1438
+        },
+        {
+          "title": "Szene 7 – Unter den Sternen: Warmherziger Ausblick auf Staffel drei",
+          "start_sec": 1585
+        },
+        {
+          "title": "Abspann & Credits – Ende der zweiten Staffel",
+          "start_sec": 1762
         }
       ]
     }
