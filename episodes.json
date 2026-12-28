@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (18 Folgen)",
-      "count": 18
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (19 Folgen)",
+      "count": 19
     }
   ],
   "episodes": [
@@ -2804,6 +2804,68 @@
         {
           "title": "Abspann, Vorschau & Credits",
           "start_sec": 1692
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s02e05",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 105,
+      "title": "Staffel 2 Folge 5 Folge 5",
+      "description": "",
+      "duration_sec": 2276,
+      "duration_text": "37:56",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge5.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge5.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep5.jpg",
+      "cover_rel": "img/hotels-ep5.jpg",
+      "bytes": 36418483,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Sommerglanz in Iserlohn",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Lichterketten im Park & Wiedersehen mit Felix",
+          "start_sec": 83
+        },
+        {
+          "title": "Szene 2 – Opa Dieters Garten-Paradies & Regenwasser-Selbstversorgung",
+          "start_sec": 331
+        },
+        {
+          "title": "Szene 3 – Oma Brigittes Sommerbuffet & Grüße aus Varadero",
+          "start_sec": 589
+        },
+        {
+          "title": "Szene 4 – Ankunft der Sternenklang-Band",
+          "start_sec": 864
+        },
+        {
+          "title": "Szene 4b – Streuselkuchen in der Gartenlaube & Band-Geschichten",
+          "start_sec": 1133
+        },
+        {
+          "title": "Szene 5 – Offener Soundcheck & Gespräche mit Band & Fans",
+          "start_sec": 1324
+        },
+        {
+          "title": "Szene 6 – Opa Dieters Garten-Wettbewerb & das große Sommerbuffet",
+          "start_sec": 1539
+        },
+        {
+          "title": "Szene 6b – Fröhliches Treiben, Papiersterne & Fachsimpeln im Park",
+          "start_sec": 1837
+        },
+        {
+          "title": "Szene 7 – Tausend Lichterketten & Vorhang auf für Teil 2",
+          "start_sec": 2074
+        },
+        {
+          "title": "Abspann, Vorschau auf Teil 2 & Credits",
+          "start_sec": 2217
         }
       ]
     },
