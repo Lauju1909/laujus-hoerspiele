@@ -2591,13 +2591,13 @@
       "episode_number": 101,
       "title": "Staffel 2 Folge 1 Folge 1",
       "description": "",
-      "duration_sec": 1928,
-      "duration_text": "32:08",
+      "duration_sec": 1908,
+      "duration_text": "31:48",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge1.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep1.jpg",
       "cover_rel": "img/hotels-ep1.jpg",
-      "bytes": 30852071,
+      "bytes": 30535258,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Staffel 2: Neue Horizonte",
@@ -2609,35 +2609,35 @@
         },
         {
           "title": "Szene 2 – Der große Plan: Norddeich, Oberwiesenthal & Autarkie für alle Hotels",
-          "start_sec": 353
+          "start_sec": 342
         },
         {
           "title": "Szene 3 – Live-Schalte zu Felix nach Paris und Pedro nach Varadero",
-          "start_sec": 723
+          "start_sec": 712
         },
         {
           "title": "Szene 4 – Abflug am eigenen Regionalflughafen in Dortmund",
-          "start_sec": 895
+          "start_sec": 884
         },
         {
           "title": "Szene 5 – Über den Wolken Richtung Nordsee",
-          "start_sec": 1068
+          "start_sec": 1057
         },
         {
           "title": "Szene 6 – Frische Seeluft & herzlicher Empfang am Deich in Norddeich",
-          "start_sec": 1288
+          "start_sec": 1277
         },
         {
           "title": "Szene 7 – Der feierliche erste Spatenstich in Norddeich",
-          "start_sec": 1491
+          "start_sec": 1480
         },
         {
           "title": "Szene 8 – Sonnenuntergang am Deich & eine überraschende Nachricht",
-          "start_sec": 1700
+          "start_sec": 1680
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1872
+          "start_sec": 1852
         }
       ]
     },
