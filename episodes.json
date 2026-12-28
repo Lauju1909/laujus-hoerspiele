@@ -2141,13 +2141,13 @@
       "episode_number": 2,
       "title": "Staffel 1 Folge 2 Spuren in Dortmund",
       "description": "Im Dortmunder Stadthotel und am eigenen Regional-Flughafen tauchen gefälschte Lieferpapiere auf. Gemeinsam mit Kommissarin Katja Berg entdecken Lisa und Leon eine heiße Spur, die direkt in den Thüringer Wald führt.",
-      "duration_sec": 1530,
-      "duration_text": "25:30",
+      "duration_sec": 1531,
+      "duration_text": "25:31",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge2.mp3",
       "audio_rel": "audio/laurins_hotels_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep2.jpg",
       "cover_rel": "img/hotels-ep2.jpg",
-      "bytes": 30614835,
+      "bytes": 24507428,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Spuren in Dortmund",
@@ -2159,27 +2159,27 @@
         },
         {
           "title": "Szene 2 – Chaos im Dortmunder Stadthotel",
-          "start_sec": 305
+          "start_sec": 306
         },
         {
           "title": "Szene 3 – Frostige Begegnung im Restaurant",
-          "start_sec": 545
+          "start_sec": 546
         },
         {
           "title": "Szene 4 – Wettlauf am Dortmunder Regional-Flughafen",
-          "start_sec": 786
+          "start_sec": 787
         },
         {
           "title": "Szene 5 – Der dunkelblaue Lieferwagen am Seitentor",
-          "start_sec": 1013
+          "start_sec": 1014
         },
         {
           "title": "Szene 6 – Krisensitzung & Aufbruch nach Viernau",
-          "start_sec": 1241
+          "start_sec": 1242
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1481
+          "start_sec": 1482
         }
       ]
     },
@@ -2191,13 +2191,13 @@
       "episode_number": 3,
       "title": "Staffel 1 Folge 3 Nacht im Thüringer Wald",
       "description": "Gemütlicher Herbsturlaub im Berghotel Viernau mit Oma und Opa – bis mitten im Regensturm der gesamte Strom ausfällt! Im Technik-Keller finden die Kinder einen geheimnisvollen blauen USB-Stick mit einer Nachricht auf Französisch.",
-      "duration_sec": 1391,
-      "duration_text": "23:11",
+      "duration_sec": 1404,
+      "duration_text": "23:24",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge3.mp3",
       "audio_rel": "audio/laurins_hotels_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep3.jpg",
       "cover_rel": "img/hotels-ep3.jpg",
-      "bytes": 22265931,
+      "bytes": 22470313,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Nacht im Thüringer Wald",
@@ -2209,27 +2209,27 @@
         },
         {
           "title": "Szene 2 – Duft aus der Küche & das belauschte Telefonat",
-          "start_sec": 282
+          "start_sec": 276
         },
         {
           "title": "Szene 3 – Kaminabend im Herbststurm",
-          "start_sec": 509
+          "start_sec": 513
         },
         {
           "title": "Szene 4 – Verfolgung im dunklen Technik-Keller",
-          "start_sec": 707
+          "start_sec": 720
         },
         {
           "title": "Szene 5 – Der blaue USB-Stick & der Polizeibericht",
-          "start_sec": 925
+          "start_sec": 938
         },
         {
           "title": "Szene 6 – Alarm für Paris & Anruf bei Felix",
-          "start_sec": 1135
+          "start_sec": 1148
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1347
+          "start_sec": 1360
         }
       ]
     },
@@ -2241,13 +2241,13 @@
       "episode_number": 4,
       "title": "Staffel 1 Folge 4 Wiedersehen in Paris",
       "description": "Flug in die Stadt der Lichter zu Patenkind Felix! Doch Viktor Kröger streut Lügen bei der Bank, um den Hochwasserschutz in Varadero zu stoppen – und plötzlich wird der Tresor im Pariser Hotelbüro aufgebrochen.",
-      "duration_sec": 1448,
-      "duration_text": "24:08",
+      "duration_sec": 1451,
+      "duration_text": "24:11",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge4.mp3",
       "audio_rel": "audio/laurins_hotels_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep4.jpg",
       "cover_rel": "img/hotels-ep4.jpg",
-      "bytes": 28970168,
+      "bytes": 23225132,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Wiedersehen in Paris",
@@ -2279,7 +2279,7 @@
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1391
+          "start_sec": 1394
         }
       ]
     },
@@ -2291,13 +2291,13 @@
       "episode_number": 5,
       "title": "Staffel 1 Folge 5 Die Juniordetektive von Paris",
       "description": "Felix, Lisa und Leon verfolgen den Dieb bis zu einem Eck-Café an der Seine. Mit Mut, Köpfchen und der Pariser Polizei retten sie die Baupläne für Varadero – und Felix darf mit auf die große Reise nach Kuba!",
-      "duration_sec": 1437,
-      "duration_text": "23:57",
+      "duration_sec": 1445,
+      "duration_text": "24:05",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge5.mp3",
       "audio_rel": "audio/laurins_hotels_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep5.jpg",
       "cover_rel": "img/hotels-ep5.jpg",
-      "bytes": 28754928,
+      "bytes": 23126502,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Die Juniordetektive von Paris",
@@ -2313,23 +2313,23 @@
         },
         {
           "title": "Szene 3 – Viktor Krögers Auftritt im Abendlicht",
-          "start_sec": 516
+          "start_sec": 522
         },
         {
           "title": "Szene 4 – Konfrontation im Café & Rettung der Baupläne",
-          "start_sec": 707
+          "start_sec": 715
         },
         {
           "title": "Szene 5 – Heiße Schokolade & ein fröhlicher Anruf aus Viernau",
-          "start_sec": 955
+          "start_sec": 963
         },
         {
           "title": "Szene 6 – Freigabe der Bank & die große Einladung nach Varadero!",
-          "start_sec": 1170
+          "start_sec": 1178
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1389
+          "start_sec": 1396
         }
       ]
     },
@@ -2391,13 +2391,13 @@
       "episode_number": 7,
       "title": "Staffel 1 Folge 7 Freunde in Varadero",
       "description": "Sonne, Strand und Wiedersehen mit Pedro und Abuela Rosa! Chefköchin Oma Brigitte kocht gemeinsam mit Pedros Großeltern, und Laurin zeigt stolz den neuen Hochwasserschutz – doch abends legt heimlich ein fremdes Boot am Deich an.",
-      "duration_sec": 1385,
-      "duration_text": "23:05",
+      "duration_sec": 1397,
+      "duration_text": "23:17",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge7.mp3",
       "audio_rel": "audio/laurins_hotels_folge7.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep7.jpg",
       "cover_rel": "img/hotels-ep7.jpg",
-      "bytes": 27716289,
+      "bytes": 22357447,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Freunde in Varadero",
@@ -2409,27 +2409,27 @@
         },
         {
           "title": "Szene 2 – Deutsch-kubanischer Küchenzauber bei Abuela Rosa",
-          "start_sec": 259
+          "start_sec": 271
         },
         {
           "title": "Szene 3 – Stolze Führung am neuen Hochwasserschutz von Varadero",
-          "start_sec": 477
+          "start_sec": 488
         },
         {
           "title": "Szene 4 – Generalprobe der Schleusen & ein seltsames Flackern",
-          "start_sec": 712
+          "start_sec": 723
         },
         {
           "title": "Szene 5 – Deutsch-kubanisches Festessen unter Palmen",
-          "start_sec": 939
+          "start_sec": 951
         },
         {
           "title": "Szene 6 – Ein fremdes Boot im Schatten der Felsen",
-          "start_sec": 1129
+          "start_sec": 1140
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1333
+          "start_sec": 1344
         }
       ]
     },
@@ -2491,13 +2491,13 @@
       "episode_number": 9,
       "title": "Staffel 1 Folge 9 Die Nacht des großen Sturms",
       "description": "Hochdramatischer Einsatz im peitschenden Tropensturm: Laurin und Leonard kämpfen draußen an Schleuse drei um jede Sekunde, während die Kinder sicher aus dem Kontrollraum funken – und die Jahrhundertwelle prallt ab!",
-      "duration_sec": 1370,
-      "duration_text": "22:50",
+      "duration_sec": 1379,
+      "duration_text": "22:59",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge9.mp3",
       "audio_rel": "audio/laurins_hotels_folge9.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep9.jpg",
       "cover_rel": "img/hotels-ep9.jpg",
-      "bytes": 27410143,
+      "bytes": 22067811,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Die Nacht des großen Sturms",
@@ -2509,27 +2509,27 @@
         },
         {
           "title": "Szene 2 – Am Hydraulik-Arm von Schleuse drei",
-          "start_sec": 260
+          "start_sec": 269
         },
         {
           "title": "Szene 3 – Die Jagd am Strandparkplatz & das Geständnis",
-          "start_sec": 488
+          "start_sec": 497
         },
         {
           "title": "Szene 4 – Acht Minuten bis zur Jahrhundertwelle!",
-          "start_sec": 675
+          "start_sec": 684
         },
         {
           "title": "Szene 5 – Das Notkabel & der grüne Hauptschalter",
-          "start_sec": 850
+          "start_sec": 858
         },
         {
           "title": "Szene 6 – Die Jahrhundertwelle bricht & Rückkehr ins Warme",
-          "start_sec": 1070
+          "start_sec": 1078
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1318
+          "start_sec": 1326
         }
       ]
     },
