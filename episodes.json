@@ -2191,13 +2191,13 @@
       "episode_number": 3,
       "title": "Staffel 1 Folge 3 Nacht im Thüringer Wald",
       "description": "Gemütlicher Herbsturlaub im Berghotel Viernau mit Oma und Opa – bis mitten im Regensturm der gesamte Strom ausfällt! Im Technik-Keller finden die Kinder einen geheimnisvollen blauen USB-Stick mit einer Nachricht auf Französisch.",
-      "duration_sec": 1381,
-      "duration_text": "23:01",
+      "duration_sec": 1391,
+      "duration_text": "23:11",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge3.mp3",
       "audio_rel": "audio/laurins_hotels_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep3.jpg",
       "cover_rel": "img/hotels-ep3.jpg",
-      "bytes": 27637939,
+      "bytes": 22265931,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Nacht im Thüringer Wald",
@@ -2205,31 +2205,31 @@
         },
         {
           "title": "Szene 1 – Gemütlichkeit im Berghotel Viernau",
-          "start_sec": 48
+          "start_sec": 58
         },
         {
           "title": "Szene 2 – Duft aus der Küche & das belauschte Telefonat",
-          "start_sec": 272
+          "start_sec": 282
         },
         {
           "title": "Szene 3 – Kaminabend im Herbststurm",
-          "start_sec": 500
+          "start_sec": 509
         },
         {
           "title": "Szene 4 – Verfolgung im dunklen Technik-Keller",
-          "start_sec": 697
+          "start_sec": 707
         },
         {
           "title": "Szene 5 – Der blaue USB-Stick & der Polizeibericht",
-          "start_sec": 915
+          "start_sec": 925
         },
         {
           "title": "Szene 6 – Alarm für Paris & Anruf bei Felix",
-          "start_sec": 1126
+          "start_sec": 1135
         },
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
-          "start_sec": 1337
+          "start_sec": 1347
         }
       ]
     },
