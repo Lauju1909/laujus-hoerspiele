@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (13 Folgen)",
-      "count": 13
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (14 Folgen)",
+      "count": 14
     }
   ],
   "episodes": [
@@ -2642,6 +2642,64 @@
       ]
     },
     {
+      "id": "laurins-hotels-s02e02",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 102,
+      "title": "Staffel 2 Folge 2 Folge 2",
+      "description": "",
+      "duration_sec": 1704,
+      "duration_text": "28:24",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge2.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge2.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep2.jpg",
+      "cover_rel": "img/hotels-ep2.jpg",
+      "bytes": 27281017,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Der geheimnisvolle Hoteltester",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Aufregung am Morgen in der Iserlohner Empfangshalle",
+          "start_sec": 81
+        },
+        {
+          "title": "Szene 2 – Moderne Sicherheit & Notstrom im neuen Technikraum",
+          "start_sec": 290
+        },
+        {
+          "title": "Szene 3 – Ruhe in Oma Brigittes Küche & ein geheimer Detektivplan",
+          "start_sec": 484
+        },
+        {
+          "title": "Szene 4 – Der Mann mit Lupe, Hornbrille und Suppen-Thermometer",
+          "start_sec": 642
+        },
+        {
+          "title": "Szene 5 – Große Fünf-Sterne-Vorbereitung im Stadthotel Dortmund",
+          "start_sec": 867
+        },
+        {
+          "title": "Szene 6 – Die urkomische Verwechslung im Dortmunder Restaurant",
+          "start_sec": 1030
+        },
+        {
+          "title": "Szene 7 – Plötzlicher Stromausfall in Dortmund – die echte Bewährungsprobe!",
+          "start_sec": 1275
+        },
+        {
+          "title": "Szene 8 – Der geheimnisvolle Umschlag mit dem goldenen Kompass-Siegel",
+          "start_sec": 1468
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1648
+        }
+      ]
+    },
+    {
       "id": "laurins-hotels-s02e07",
       "series_id": "laurins-hotels",
       "season": 2,
@@ -2711,13 +2769,13 @@
       "episode_number": 108,
       "title": "Staffel 2 Folge 8 Folge 8",
       "description": "",
-      "duration_sec": 1646,
-      "duration_text": "27:26",
+      "duration_sec": 1636,
+      "duration_text": "27:16",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge8.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge8.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep8.jpg",
       "cover_rel": "img/hotels-ep8.jpg",
-      "bytes": 26346061,
+      "bytes": 26190162,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Der geheime Stollen & Baustart in Oberwiesenthal",
@@ -2729,39 +2787,39 @@
         },
         {
           "title": "Szene 2 – Das geheimnisvolle Eisengitter hinter der Werkzeughütte",
-          "start_sec": 244
+          "start_sec": 234.55
         },
         {
           "title": "Szene 3 – Ein Meisterwerk der alten Baumeister",
-          "start_sec": 386
+          "start_sec": 376.55
         },
         {
           "title": "Szene 4 – Aufbruch am frühen Morgen Richtung Erzgebirge",
-          "start_sec": 628
+          "start_sec": 618.55
         },
         {
           "title": "Szene 4b – Über den Wolken Richtung Erzgebirge",
-          "start_sec": 750
+          "start_sec": 740.55
         },
         {
           "title": "Szene 5 – Hoch oben am Fichtelberg in Oberwiesenthal",
-          "start_sec": 893
+          "start_sec": 883.55
         },
         {
           "title": "Szene 6 – Die verborgene Bergquelle in der Baugrube",
-          "start_sec": 1088
+          "start_sec": 1078.55
         },
         {
           "title": "Szene 7 – Beton, Zeitkapsel & Waffeln auf der Baustelle",
-          "start_sec": 1272
+          "start_sec": 1262.55
         },
         {
           "title": "Szene 8 – Geheimnisvolle Grüße aus Paris und Varadero",
-          "start_sec": 1429
+          "start_sec": 1419.55
         },
         {
           "title": "Abspann, Vorschau & Lizenz-Credits",
-          "start_sec": 1591
+          "start_sec": 1581.55
         }
       ]
     }
