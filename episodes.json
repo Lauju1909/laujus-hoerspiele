@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (14 Folgen)",
-      "count": 14
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (16 Folgen)",
+      "count": 16
     }
   ],
   "episodes": [
@@ -2700,6 +2700,60 @@
       ]
     },
     {
+      "id": "laurins-hotels-s02e03",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 103,
+      "title": "Staffel 2 Folge 3 Folge 3",
+      "description": "",
+      "duration_sec": 1730,
+      "duration_text": "28:50",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge3.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge3.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep3.jpg",
+      "cover_rel": "img/hotels-ep3.jpg",
+      "bytes": 27688945,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Die verschwundene Speisekarte",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Feststimmung neben der Baugrube in Norddeich",
+          "start_sec": 84
+        },
+        {
+          "title": "Szene 2 – Schreck im Küchenzelt: Die rote Rezeptmappe ist weg!",
+          "start_sec": 300
+        },
+        {
+          "title": "Szene 3 – Rätselhafte Spuren rund um das Küchenzelt",
+          "start_sec": 489
+        },
+        {
+          "title": "Szene 4 – Internationale Funk-Hilfe aus Paris und Varadero",
+          "start_sec": 686
+        },
+        {
+          "title": "Szene 5 – Wettlauf gegen den Wind am Norddeicher Deich",
+          "start_sec": 961
+        },
+        {
+          "title": "Szene 6 – Gemeinsamer Endspurt in der mobilen Festküche",
+          "start_sec": 1221
+        },
+        {
+          "title": "Szene 7 – Der große Baustellen- und Nachbarschaftsabend in Norddeich",
+          "start_sec": 1416
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1674
+        }
+      ]
+    },
+    {
       "id": "laurins-hotels-s02e07",
       "series_id": "laurins-hotels",
       "season": 2,
@@ -2820,6 +2874,68 @@
         {
           "title": "Abspann, Vorschau & Lizenz-Credits",
           "start_sec": 1581.55
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s02e09",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 109,
+      "title": "Staffel 2 Folge 9 Folge 9",
+      "description": "",
+      "duration_sec": 1626,
+      "duration_text": "27:06",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge9.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge9.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep9.jpg",
+      "cover_rel": "img/hotels-ep9.jpg",
+      "bytes": 26024221,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Ein Flug nach Paris mit Überraschung",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Abflug am Regional-Flughafen Dortmund",
+          "start_sec": 74
+        },
+        {
+          "title": "Szene 2 – Das Geheimnis über den Wolken",
+          "start_sec": 230
+        },
+        {
+          "title": "Szene 3 – Ankunft an der Seine & ein jubelndes Wiedersehen",
+          "start_sec": 376
+        },
+        {
+          "title": "Szene 3b – Einkauf auf dem Pariser Markt & Rundgang im neuen Technikraum",
+          "start_sec": 540
+        },
+        {
+          "title": "Szene 4 – Der große Kinder-Kochwettbewerb beginnt – und plötzlich flackert das Licht!",
+          "start_sec": 709
+        },
+        {
+          "title": "Szene 5 – Die letzten Sekunden am Herd",
+          "start_sec": 927
+        },
+        {
+          "title": "Szene 6 – Oma Brigitte & Abuela Rosa in der Jury",
+          "start_sec": 1039
+        },
+        {
+          "title": "Szene 6b – Rezepte-Tausch an der großen Freundschaftstafel",
+          "start_sec": 1283
+        },
+        {
+          "title": "Szene 7 – Abendgold an der Seine & ein beunruhigender Anruf aus Dortmund",
+          "start_sec": 1405
+        },
+        {
+          "title": "Abspann, Vorschau & Lizenz-Credits",
+          "start_sec": 1569
         }
       ]
     }
