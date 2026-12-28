@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (10 durchgehende Folgen)",
-      "count": 10
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (11 Folgen)",
+      "count": 11
     }
   ],
   "episodes": [
@@ -24,13 +24,13 @@
       "episode_number": 1,
       "title": "Staffel 1 Folge 1 Sternenarche im Feuer",
       "description": "Nach tausend Jahren Krieg hoffen die zwölf Welten am Mond Valtar auf Frieden – doch Kanzler Malakor verrät die Flotte an die Chrom-Legion. Kommandant Thorn rettet 222 Zivilschiffe von den brennenden Heimatwelten und setzt Kurs auf die sagenhafte dreizehnte Kolonie: die Erde.",
-      "duration_sec": 3696,
-      "duration_text": "61:36",
+      "duration_sec": 3704,
+      "duration_text": "61:44",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge1.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f1.jpg",
       "cover_rel": "img/cover-s1-f1.jpg",
-      "bytes": 44357194,
+      "bytes": 44457191,
       "chapters": [
         {
           "title": "Prolog: Tausend Jahre Krieg",
@@ -58,59 +58,59 @@
         },
         {
           "title": "Akt 2 – Szene 1: Der Hinterhalt bei Valtar",
-          "start_sec": 1117
+          "start_sec": 1116
         },
         {
           "title": "Akt 2 – Szene 2: Die Schlacht über Valtar",
-          "start_sec": 1327
+          "start_sec": 1328
         },
         {
           "title": "Akt 2 – Szene 2b: Notlandung auf dem brennenden Flugdeck",
-          "start_sec": 1507
+          "start_sec": 1508
         },
         {
           "title": "Akt 2 – Szene 3: Flug durch die Finsternis",
-          "start_sec": 1655
+          "start_sec": 1656
         },
         {
           "title": "Akt 3 – Szene 1: Über den Ruinen von Aurelia",
-          "start_sec": 1842
+          "start_sec": 1843
         },
         {
           "title": "Akt 3 – Szene 1b: Stimmen der zwölf Welten",
-          "start_sec": 2123
+          "start_sec": 2131
         },
         {
           "title": "Akt 3 – Szene 2: Die Flucht vom Raumhafen",
-          "start_sec": 2254
+          "start_sec": 2263
         },
         {
           "title": "Akt 3 – Szene 3: Die zweihundertzweiundzwanzig Schiffe",
-          "start_sec": 2457
+          "start_sec": 2465
         },
         {
           "title": "Akt 4 – Szene 1: Der Schatten der Verfolger",
-          "start_sec": 2712
+          "start_sec": 2720
         },
         {
           "title": "Akt 4 – Szene 2: Gefecht an der Nachhut",
-          "start_sec": 2930
+          "start_sec": 2938
         },
         {
           "title": "Akt 4 – Szene 2b: Debatte im Zivilrat",
-          "start_sec": 3089
+          "start_sec": 3097
         },
         {
           "title": "Akt 4 – Szene 2c: Nachtwache vor dem großen Aufbruch",
-          "start_sec": 3262
+          "start_sec": 3271
         },
         {
           "title": "Akt 4 – Szene 3: Kurs auf die Straße von Nova",
-          "start_sec": 3493
+          "start_sec": 3501
         },
         {
           "title": "Abspann & Ausblick auf Folge 2",
-          "start_sec": 3632
+          "start_sec": 3641
         }
       ]
     },
@@ -122,13 +122,13 @@
       "episode_number": 2,
       "title": "Staffel 1 Folge 2 Die Straße von Nova und Veridia",
       "description": "Mit fast leeren Tanks muss die Flotte das tödliche Magnetminenfeld der Straße von Nova im direkten Flug durchbrechen. Dahinter lockt der glitzernde Vergnügungs- und Treibstoffplanet Veridia – doch tief unter den Festsälen lauert eine tödliche Falle von Malakor und der Chrom-Legion.",
-      "duration_sec": 3473,
-      "duration_text": "57:53",
+      "duration_sec": 3480,
+      "duration_text": "58:00",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge2.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f2.jpg",
       "cover_rel": "img/cover-s1-f2.jpg",
-      "bytes": 41679863,
+      "bytes": 41768262,
       "chapters": [
         {
           "title": "Prolog: Die Flucht durch die Finsternis",
@@ -140,87 +140,87 @@
         },
         {
           "title": "Akt 1 – Szene 1b: Notstand in der Zivilflotte",
-          "start_sec": 246
+          "start_sec": 248
         },
         {
           "title": "Akt 1 – Szene 1c: Auf dem Startdeck – Die Freiwilligen der Keilformation",
-          "start_sec": 388
+          "start_sec": 390
         },
         {
           "title": "Akt 1 – Szene 2: Malakors eiskalter Plan",
-          "start_sec": 547
+          "start_sec": 549
         },
         {
           "title": "Akt 1 – Szene 2b: Der silberne Späher am Rand des Nebels",
-          "start_sec": 711
+          "start_sec": 713
         },
         {
           "title": "Akt 2 – Szene 1: Durch die Hölle der Magnetminen",
-          "start_sec": 854
+          "start_sec": 858
         },
         {
           "title": "Akt 2 – Szene 1b: Maschinenausfall mitten im Minenfeld",
-          "start_sec": 1071
+          "start_sec": 1074
         },
         {
           "title": "Akt 2 – Szene 1c: Breitseite im blauen Nebel",
-          "start_sec": 1251
+          "start_sec": 1255
         },
         {
           "title": "Akt 2 – Szene 2: Die Lichter von Veridia",
-          "start_sec": 1411
+          "start_sec": 1415
         },
         {
           "title": "Akt 2 – Szene 2b: Erste Schritte auf Veridia",
-          "start_sec": 1558
+          "start_sec": 1563
         },
         {
           "title": "Akt 2 – Szene 2c: Misstrauen im Orbit – Dr. Sorens Entdeckung",
-          "start_sec": 1717
+          "start_sec": 1721
         },
         {
           "title": "Akt 3 – Szene 1: Der goldene Festsaal von Veridia",
-          "start_sec": 1870
+          "start_sec": 1875
         },
         {
           "title": "Akt 3 – Szene 1b: Misstrauen im goldenen Palast",
-          "start_sec": 2015
+          "start_sec": 2020
         },
         {
           "title": "Akt 3 – Szene 1c: Großes Spiel im Festsaal",
-          "start_sec": 2133
+          "start_sec": 2138
         },
         {
           "title": "Akt 3 – Szene 2: Die Wahrheit unter dem Palast",
-          "start_sec": 2282
+          "start_sec": 2287
         },
         {
           "title": "Akt 3 – Szene 2b: Hetzjagd durch die Treibstoff-Schächte",
-          "start_sec": 2470
+          "start_sec": 2475
         },
         {
           "title": "Akt 4 – Szene 1: Der Hinterhalt schlägt fehl",
-          "start_sec": 2616
+          "start_sec": 2621
         },
         {
           "title": "Akt 4 – Szene 1b: Ausbruch aus dem goldenen Festsaal",
-          "start_sec": 2752
+          "start_sec": 2758
         },
         {
           "title": "Akt 4 – Szene 2b: Die Sternenarche gegen das Basis-Schiff",
-          "start_sec": 2883
+          "start_sec": 2890
         },
         {
           "title": "Akt 4 – Szene 2: Veridia in Flammen",
-          "start_sec": 3037
+          "start_sec": 3044
         },
         {
           "title": "Akt 4 – Szene 2c: Volle Tanks und ein neues Versprechen",
-          "start_sec": 3175
+          "start_sec": 3181
         },
         {
           "title": "Abspann & Ausblick auf Folge 3",
-          "start_sec": 3402
+          "start_sec": 3409
         }
       ]
     },
@@ -232,13 +232,13 @@
       "episode_number": 3,
       "title": "Staffel 1 Folge 3 Der lange Schatten des Gefängnisschiffs",
       "description": "Auf dem alten Gefängnis-Transporter Bastion Neun bricht unter Lukas Korvin eine Meuterei aus. Während Dr. Soren und Elena in Gefahr schweben, greift eine neue Tarn-Staffel der Chrom-Legion die wehrlose Zivilflotte an – und zwingt Feinde, Seite an Seite zu kämpfen.",
-      "duration_sec": 3302,
-      "duration_text": "55:02",
+      "duration_sec": 3313,
+      "duration_text": "55:13",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge3.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f3.jpg",
       "cover_rel": "img/cover-s1-f3.jpg",
-      "bytes": 39625706,
+      "bytes": 39758304,
       "chapters": [
         {
           "title": "Prolog: Frieden und Schatten in der Flotte",
@@ -258,75 +258,75 @@
         },
         {
           "title": "Akt 1 – Szene 4: Das Urteil des Obersten Maschinen-Rats",
-          "start_sec": 570
+          "start_sec": 571
         },
         {
           "title": "Akt 1 – Szene 5: Korvins Forderungen",
-          "start_sec": 781
+          "start_sec": 783
         },
         {
           "title": "Akt 2 – Szene 1: Gewalt oder Vertrauen",
-          "start_sec": 943
+          "start_sec": 947
         },
         {
           "title": "Akt 2 – Szene 2: Menschlichkeit hinter verschlossenen Schotten",
-          "start_sec": 1109
+          "start_sec": 1113
         },
         {
           "title": "Akt 2 – Szene 3: Flug in die Höhle des Löwen",
-          "start_sec": 1259
+          "start_sec": 1263
         },
         {
           "title": "Akt 2 – Szene 4: Von Mensch zu Mensch",
-          "start_sec": 1402
+          "start_sec": 1406
         },
         {
           "title": "Akt 2 – Szene 5: Die Schatten-Staffel im Anflug",
-          "start_sec": 1554
+          "start_sec": 1558
         },
         {
           "title": "Akt 3 – Szene 1: Die Wahrheit auf Deck vier",
-          "start_sec": 1736
+          "start_sec": 1741
         },
         {
           "title": "Akt 3 – Szene 2: Allein im dunklen Raum",
-          "start_sec": 1888
+          "start_sec": 1893
         },
         {
           "title": "Akt 3 – Szene 3: Überfall aus der Finsternis",
-          "start_sec": 2021
+          "start_sec": 2027
         },
         {
           "title": "Akt 3 – Szene 4: Die Rettung im brennenden Gang",
-          "start_sec": 2158
+          "start_sec": 2163
         },
         {
           "title": "Akt 3 – Szene 5: Volle Fahrt zur Rettung",
-          "start_sec": 2298
+          "start_sec": 2303
         },
         {
           "title": "Akt 4 – Szene 1: Rote Augen im Rauch",
-          "start_sec": 2446
+          "start_sec": 2451
         },
         {
           "title": "Akt 4 – Szene 2: Korvins Meisterstück im Maschinenraum",
-          "start_sec": 2618
+          "start_sec": 2625
         },
         {
           "title": "Akt 4 – Szene 3: Die Breitseite der Sternenarche",
-          "start_sec": 2759
+          "start_sec": 2768
         },
         {
           "title": "Akt 4 – Szene 4: Ein eisiger Plan",
-          "start_sec": 2903
+          "start_sec": 2913
         },
         {
           "title": "Akt 4 – Szene 5: Neue Verbündete und ein Schatten aus Eis",
-          "start_sec": 3069
+          "start_sec": 3080
         },
         {
           "title": "Abspann & Ausblick auf Folge 4",
-          "start_sec": 3231
+          "start_sec": 3242
         }
       ]
     },
@@ -338,13 +338,13 @@
       "episode_number": 4,
       "title": "Staffel 1 Folge 4 Das Geschütz im ewigen Eis",
       "description": "Die Flotte steht vor einem engen, tödlichen Eis-Korridor, den die Chrom-Legion mit gigantischen Planeten-Kanonen auf der Frostwelt Cryos versperrt. Kassian, Tarek und Mara wagen im tosenden Schneesturm ein tollkühnes Sabotage-Kommando.",
-      "duration_sec": 3276,
-      "duration_text": "54:36",
+      "duration_sec": 3290,
+      "duration_text": "54:50",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge4.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f4.jpg",
       "cover_rel": "img/cover-s1-f4.jpg",
-      "bytes": 39319747,
+      "bytes": 39489961,
       "chapters": [
         {
           "title": "Prolog: Gefangen vor dem ewigen Eis",
@@ -356,83 +356,83 @@
         },
         {
           "title": "Akt 1 – Szene 2: Der Blitz aus dem ewigen Eis",
-          "start_sec": 234
+          "start_sec": 235
         },
         {
           "title": "Akt 1 – Szene 3: Malakors Triumph im Frost",
-          "start_sec": 417
+          "start_sec": 419
         },
         {
           "title": "Akt 1 – Szene 4: Die Freiwilligen für das ewige Eis",
-          "start_sec": 600
+          "start_sec": 602
         },
         {
           "title": "Akt 1 – Szene 5: Aufbruch in den Sturm",
-          "start_sec": 773
+          "start_sec": 776
         },
         {
           "title": "Akt 2 – Szene 1: Landung im tosenden Schneesturm",
-          "start_sec": 901
+          "start_sec": 904
         },
         {
           "title": "Akt 2 – Szene 2: Der Aufstieg über den Gletschergrat",
-          "start_sec": 1046
+          "start_sec": 1049
         },
         {
           "title": "Akt 2 – Szene 3: Die Schlinge zieht sich zu",
-          "start_sec": 1181
+          "start_sec": 1184
         },
         {
           "title": "Akt 2 – Szene 4: Abstieg in die blauen Eishöhlen",
-          "start_sec": 1339
+          "start_sec": 1342
         },
         {
           "title": "Akt 2 – Szene 5: Feuergefecht im gefrorenen Labyrinth",
-          "start_sec": 1489
+          "start_sec": 1492
         },
         {
           "title": "Akt 3 – Szene 1: Die vergessene Sternenkammer",
-          "start_sec": 1646
+          "start_sec": 1650
         },
         {
           "title": "Akt 3 – Szene 2: Alarm im Eisbunker",
-          "start_sec": 1807
+          "start_sec": 1811
         },
         {
           "title": "Akt 3 – Szene 3: Im Herzen des Eisbergs",
-          "start_sec": 1972
+          "start_sec": 1978
         },
         {
           "title": "Akt 3 – Szene 4: Die Asträa im Sperrfeuer",
-          "start_sec": 2128
+          "start_sec": 2135
         },
         {
           "title": "Akt 4 – Szene 1: Kampf um den letzten Zünder",
-          "start_sec": 2296
+          "start_sec": 2303
         },
         {
           "title": "Akt 4 – Szene 2: Am Rand der Vernichtung",
-          "start_sec": 2434
+          "start_sec": 2441
         },
         {
           "title": "Akt 4 – Szene 3: Wettlauf gegen die Detonation",
-          "start_sec": 2568
+          "start_sec": 2579
         },
         {
           "title": "Akt 4 – Szene 4: Der Fall des Eisgeschützes",
-          "start_sec": 2707
+          "start_sec": 2718
         },
         {
           "title": "Akt 4 – Szene 5: Durchbruch in die Freiheit",
-          "start_sec": 2866
+          "start_sec": 2878
         },
         {
           "title": "Akt 4 – Szene 6: Das goldene Licht von Eldora",
-          "start_sec": 3023
+          "start_sec": 3038
         },
         {
           "title": "Abspann & Ausblick auf Folge 5",
-          "start_sec": 3203
+          "start_sec": 3217
         }
       ]
     },
@@ -444,13 +444,13 @@
       "episode_number": 5,
       "title": "Staffel 1 Folge 5 Die vergessene Urwelt Eldora",
       "description": "Die Flotte erreicht die sagenumwobene Wiege der Menschheit: Eldora. Tief im versunkenen Tempel des dreizehnten Stammes entschlüsseln Kommandant Thorn und Mara uralte Sternenkarten – bis Malakor aus dem Orbit zuschlägt.",
-      "duration_sec": 3605,
-      "duration_text": "60:05",
+      "duration_sec": 3611,
+      "duration_text": "60:11",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge5.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f5.jpg",
       "cover_rel": "img/cover-s1-f5.jpg",
-      "bytes": 43263820,
+      "bytes": 43334664,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -470,75 +470,75 @@
         },
         {
           "title": "Akt 1 – Szene 4: Der Spruch des Obersten Maschinen-Rats",
-          "start_sec": 648
+          "start_sec": 649
         },
         {
           "title": "Akt 1 – Szene 5: Aufbruch vom Startdeck",
-          "start_sec": 891
+          "start_sec": 893
         },
         {
           "title": "Akt 2 – Szene 1: Über den versunkenen Städten von Eldora",
-          "start_sec": 1035
+          "start_sec": 1037
         },
         {
           "title": "Akt 2 – Szene 2: Vor dem Tor des Dreizehnten Stammes",
-          "start_sec": 1212
+          "start_sec": 1213
         },
         {
           "title": "Akt 2 – Szene 3: Die Halle der dreizehn Säulen",
-          "start_sec": 1384
+          "start_sec": 1386
         },
         {
           "title": "Akt 2 – Szene 4: Silberne Schatten hinter dem dritten Mond",
-          "start_sec": 1580
+          "start_sec": 1581
         },
         {
           "title": "Akt 2 – Szene 5: Die goldene Sternenkarte der Erde",
-          "start_sec": 1733
+          "start_sec": 1734
         },
         {
           "title": "Akt 3 – Szene 1: Sperrfeuer im hohen Orbit",
-          "start_sec": 1903
+          "start_sec": 1905
         },
         {
           "title": "Akt 3 – Szene 2: Die Chrom-Legion in den heiligen Hallen",
-          "start_sec": 2075
+          "start_sec": 2077
         },
         {
           "title": "Akt 3 – Szene 3: Stimme aus dem Schatten – Malakors Forderung",
-          "start_sec": 2232
+          "start_sec": 2234
         },
         {
           "title": "Akt 3 – Szene 4: Feuer vom Himmel über Eldora",
-          "start_sec": 2416
+          "start_sec": 2418
         },
         {
           "title": "Akt 4 – Szene 1: Gefangen im stürzenden Gewölbe",
-          "start_sec": 2590
+          "start_sec": 2594
         },
         {
           "title": "Akt 4 – Szene 2: Sturzflug durch das Feuer",
-          "start_sec": 2765
+          "start_sec": 2769
         },
         {
           "title": "Akt 4 – Szene 3: Gemeinsam aus den Trümmern",
-          "start_sec": 2909
+          "start_sec": 2913
         },
         {
           "title": "Akt 4 – Szene 4: Flucht aus dem brennenden Tal",
-          "start_sec": 3065
+          "start_sec": 3069
         },
         {
           "title": "Akt 4 – Szene 5: Die Breitseite der Sternenarche",
-          "start_sec": 3204
+          "start_sec": 3209
         },
         {
           "title": "Akt 4 – Szene 6: Das Vermächtnis von Eldora",
-          "start_sec": 3367
+          "start_sec": 3373
         },
         {
           "title": "Abspann – Ausblick auf Folge 6",
-          "start_sec": 3531
+          "start_sec": 3537
         }
       ]
     },
@@ -550,13 +550,13 @@
       "episode_number": 6,
       "title": "Staffel 1 Folge 6 Fieber zwischen den Sternen",
       "description": "Ein mysteriöses Weltraum-Fieber setzt fast alle Kampfpiloten der Asträa außer Gefecht. Während Dr. Soren fieberhaft ein Heilmittel sucht, müssen Tarek Voss und Mara Lindholm mutige Zivilpiloten im Schnellkurs gegen einen überraschenden Chrom-Angriff führen.",
-      "duration_sec": 3367,
-      "duration_text": "56:07",
+      "duration_sec": 3377,
+      "duration_text": "56:17",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge6.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge6.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f6.jpg",
       "cover_rel": "img/cover-s1-f6.jpg",
-      "bytes": 40414069,
+      "bytes": 40534128,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -604,47 +604,47 @@
         },
         {
           "title": "Akt 3 – Szene 1: Erste Flügel zwischen den Sternen",
-          "start_sec": 1747
+          "start_sec": 1748
         },
         {
           "title": "Akt 3 – Szene 2: Der Schlag gegen die Sonnenfeld",
-          "start_sec": 1903
+          "start_sec": 1906
         },
         {
           "title": "Akt 3 – Szene 3: Wettlauf im gläsernen Labor",
-          "start_sec": 2061
+          "start_sec": 2064
         },
         {
           "title": "Akt 3 – Szene 4: Die letzten vier Freiwilligen",
-          "start_sec": 2216
+          "start_sec": 2219
         },
         {
           "title": "Akt 4 – Szene 1: Der Trick des Erzfrachters",
-          "start_sec": 2383
+          "start_sec": 2386
         },
         {
           "title": "Akt 4 – Szene 2: Verwirrung bei der Chrom-Legion",
-          "start_sec": 2550
+          "start_sec": 2554
         },
         {
           "title": "Akt 4 – Szene 3: Eskorte für das Leben",
-          "start_sec": 2705
+          "start_sec": 2711
         },
         {
           "title": "Akt 4 – Szene 4: Die Flucht der Chrom-Aufklärer",
-          "start_sec": 2851
+          "start_sec": 2859
         },
         {
           "title": "Akt 4 – Szene 5: Das Licht kehrt zurück",
-          "start_sec": 2999
+          "start_sec": 3008
         },
         {
           "title": "Akt 4 – Szene 6: Neue Flügel und ein Ruf aus der Vergangenheit",
-          "start_sec": 3131
+          "start_sec": 3140
         },
         {
           "title": "Abspann – Ausblick auf Folge 7",
-          "start_sec": 3298
+          "start_sec": 3308
         }
       ]
     },
@@ -656,13 +656,13 @@
       "episode_number": 7,
       "title": "Staffel 1 Folge 7 Die lebende Legende – Das Schwesterschiff Hyperion",
       "description": "Unglaubliche Sensation im tiefen All: Die totgeglaubte zweite Sternenarche Hyperion unter dem brillanten, feurigen Admiral Kaelen taucht aus einem goldenen Nebel auf – doch zwischen Thorn und Kaelen entbrennt ein dramatischer Streit um den Kurs der Flotte.",
-      "duration_sec": 3379,
-      "duration_text": "56:19",
+      "duration_sec": 3389,
+      "duration_text": "56:29",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge7.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge7.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f7.jpg",
       "cover_rel": "img/cover-s1-f7.jpg",
-      "bytes": 40555782,
+      "bytes": 40674587,
       "chapters": [
         {
           "title": "Prolog – Die Spur der verlorenen Flotte",
@@ -674,83 +674,83 @@
         },
         {
           "title": "Akt 1 – Szene 2: Die Legende aus dem Licht",
-          "start_sec": 241
+          "start_sec": 242
         },
         {
           "title": "Akt 1 – Szene 3: Fassungslosigkeit auf der Brücke der Asträa",
-          "start_sec": 414
+          "start_sec": 415
         },
         {
           "title": "Akt 1 – Szene 4: Ein Funken Hoffnung für zweihundertzweiundzwanzig Schiffe",
-          "start_sec": 575
+          "start_sec": 579
         },
         {
           "title": "Akt 1 – Szene 5: Ehrenwache auf dem Hangardeck",
-          "start_sec": 736
+          "start_sec": 739
         },
         {
           "title": "Akt 1 – Szene 6: Schatten über der Treibstoff-Festung Gorgon",
-          "start_sec": 898
+          "start_sec": 902
         },
         {
           "title": "Akt 2 – Szene 1: Der erste Kriegsrat – Schild oder Schwert?",
-          "start_sec": 1087
+          "start_sec": 1091
         },
         {
           "title": "Akt 2 – Szene 2: Zwei Welten unter einem Dach",
-          "start_sec": 1294
+          "start_sec": 1298
         },
         {
           "title": "Akt 2 – Szene 3: An Bord der Sternenarche Hyperion",
-          "start_sec": 1424
+          "start_sec": 1429
         },
         {
           "title": "Akt 2 – Szene 4: Aufklärungsflug zur Festung Gorgon",
-          "start_sec": 1587
+          "start_sec": 1593
         },
         {
           "title": "Akt 2 – Szene 5: Malakors kalkulierter Gegenschlag",
-          "start_sec": 1734
+          "start_sec": 1740
         },
         {
           "title": "Akt 3 – Szene 1: Der offene Bruch zwischen den Kommandanten",
-          "start_sec": 1908
+          "start_sec": 1914
         },
         {
           "title": "Akt 3 – Szene 2: Roter Alarm – Überfall auf die Zivil-Tanker!",
-          "start_sec": 2055
+          "start_sec": 2062
         },
         {
           "title": "Akt 3 – Szene 3: Feuer im Konvoi",
-          "start_sec": 2202
+          "start_sec": 2208
         },
         {
           "title": "Akt 3 – Szene 4: Die Hyperion bricht durch die Flanke",
-          "start_sec": 2356
+          "start_sec": 2363
         },
         {
           "title": "Akt 3 – Szene 5: Bilanz im Trümmerfeld",
-          "start_sec": 2512
+          "start_sec": 2520
         },
         {
           "title": "Akt 4 – Szene 1: Zwei Kommandanten am Abgrund",
-          "start_sec": 2664
+          "start_sec": 2672
         },
         {
           "title": "Akt 4 – Szene 2: Der kühnste Plan seit dem Fall von Aurelia",
-          "start_sec": 2845
+          "start_sec": 2855
         },
         {
           "title": "Akt 4 – Szene 3: Schulter an Schulter auf dem Startdeck",
-          "start_sec": 3003
+          "start_sec": 3013
         },
         {
           "title": "Akt 4 – Szene 4: Zwei Riesen im Gleichschritt",
-          "start_sec": 3142
+          "start_sec": 3152
         },
         {
           "title": "Abspann & Vorschau auf Folge 8",
-          "start_sec": 3311
+          "start_sec": 3321
         }
       ]
     },
@@ -1090,7 +1090,7 @@
       "audio_rel": "audio/sternenarche_staffel2_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep1.jpg",
       "cover_rel": "img/cover-ep1.jpg",
-      "bytes": 45918273,
+      "bytes": 45918900,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Schatten über der blauen Welt",
@@ -1146,35 +1146,35 @@
         },
         {
           "title": "Akt 3 – Szene 3: Wettlauf gegen den einstürzenden Mondfels",
-          "start_sec": 2335
+          "start_sec": 2334
         },
         {
           "title": "Akt 3 – Szene 4: Alarm auf der Brücke der Asträa",
-          "start_sec": 2458
+          "start_sec": 2457
         },
         {
           "title": "Akt 4 – Szene 1: Das einsame Observatorium in den Alpen",
-          "start_sec": 2617
+          "start_sec": 2616
         },
         {
           "title": "Akt 4 – Szene 2: Stimmen von der Rückseite des Mondes",
-          "start_sec": 2843
+          "start_sec": 2842
         },
         {
           "title": "Akt 4 – Szene 3: Alarm im Luftwaffen-Kommando Süd",
-          "start_sec": 3008
+          "start_sec": 3007
         },
         {
           "title": "Akt 4 – Szene 4: Das Primzahl-Signal aus den Bergen",
-          "start_sec": 3181
+          "start_sec": 3180
         },
         {
           "title": "Akt 5 – Szene 1: Sonnenaufgang über der neuen Heimat",
-          "start_sec": 3349
+          "start_sec": 3347
         },
         {
           "title": "Akt 5 – Szene 2: Das rote Auge im Trümmerfeld",
-          "start_sec": 3509
+          "start_sec": 3507
         },
         {
           "title": "Abspann, Ausblick & Hinweise",
@@ -1196,7 +1196,7 @@
       "audio_rel": "audio/sternenarche_staffel2_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep2.jpg",
       "cover_rel": "img/cover-ep2.jpg",
-      "bytes": 38894676,
+      "bytes": 38905020,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Fremde unter Sternen",
@@ -1216,7 +1216,7 @@
         },
         {
           "title": "Akt 1 – Szene 4: Ein Schatten auf dem Schirm",
-          "start_sec": 573
+          "start_sec": 574
         },
         {
           "title": "Akt 2 – Szene 1: Erste Schritte auf der Erde",
@@ -1224,7 +1224,7 @@
         },
         {
           "title": "Akt 2 – Szene 2: Klopfen im Schneesturm",
-          "start_sec": 873
+          "start_sec": 872
         },
         {
           "title": "Akt 2 – Szene 3: Echter Kaffee und zwei fremde Welten",
@@ -1240,11 +1240,11 @@
         },
         {
           "title": "Akt 3 – Szene 1: Der Kreis schließt sich",
-          "start_sec": 1527
+          "start_sec": 1526
         },
         {
           "title": "Akt 3 – Szene 2: Sturmzeichen im Mondorbit",
-          "start_sec": 1681
+          "start_sec": 1680
         },
         {
           "title": "Akt 3 – Szene 3: Alarm auf dem Hochgrat",
@@ -1252,39 +1252,39 @@
         },
         {
           "title": "Akt 3 – Szene 4: Ein Versprechen im Schnee",
-          "start_sec": 1972
+          "start_sec": 1971
         },
         {
           "title": "Akt 4 – Szene 1: Wettlauf zur Schneemulde",
-          "start_sec": 2100
+          "start_sec": 2099
         },
         {
           "title": "Akt 4 – Szene 2: Abfangjäger im Bergtal!",
-          "start_sec": 2240
+          "start_sec": 2239
         },
         {
           "title": "Akt 4 – Szene 3: Tanz der Flügel ohne einen einzigen Schuss",
-          "start_sec": 2386
+          "start_sec": 2385
         },
         {
           "title": "Akt 4 – Szene 4: Steilflug zurück zu den Sternen",
-          "start_sec": 2526
+          "start_sec": 2525
         },
         {
           "title": "Akt 5 – Szene 1: Der General im Observatorium",
-          "start_sec": 2688
+          "start_sec": 2689
         },
         {
           "title": "Akt 5 – Szene 2: Rückkehr in den Mondschatten",
-          "start_sec": 2878
+          "start_sec": 2879
         },
         {
           "title": "Akt 5 – Szene 3: Die erste Stimme zwischen den Welten",
-          "start_sec": 3035
+          "start_sec": 3036
         },
         {
           "title": "Abspann, Ausblick & Hinweise",
-          "start_sec": 3180
+          "start_sec": 3181
         }
       ]
     },
@@ -1302,7 +1302,7 @@
       "audio_rel": "audio/sternenarche_staffel2_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep3.jpg",
       "cover_rel": "img/cover-ep3.jpg",
-      "bytes": 40432563,
+      "bytes": 40430682,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Die Stimme der Zivilflotte",
@@ -1334,31 +1334,31 @@
         },
         {
           "title": "Akt 2 – Szene 3: General Falkenbergs Netz",
-          "start_sec": 1111
+          "start_sec": 1110
         },
         {
           "title": "Akt 2 – Szene 4: Der Blockadebruch!",
-          "start_sec": 1281
+          "start_sec": 1280
         },
         {
           "title": "Akt 3 – Szene 1: Die Asträa treibt hilflos!",
-          "start_sec": 1427
+          "start_sec": 1426
         },
         {
           "title": "Akt 3 – Szene 2: Funkenflug im Navigationskern",
-          "start_sec": 1573
+          "start_sec": 1572
         },
         {
           "title": "Akt 3 – Szene 3: Die Goldstaffel schneidet den Weg ab",
-          "start_sec": 1733
+          "start_sec": 1732
         },
         {
           "title": "Akt 3 – Szene 4: Zweifel auf der Brücke der Sternenlicht",
-          "start_sec": 1885
+          "start_sec": 1884
         },
         {
           "title": "Akt 4 – Szene 1: Ein Schild aus Stahl und Gewissen",
-          "start_sec": 2040
+          "start_sec": 2039
         },
         {
           "title": "Akt 4 – Szene 2: Die Stimme der Zivilflotte",
@@ -1366,27 +1366,27 @@
         },
         {
           "title": "Akt 4 – Szene 3: Rückkehr in die Einheit",
-          "start_sec": 2359
+          "start_sec": 2358
         },
         {
           "title": "Akt 4 – Szene 4: Das Geheimnis der verkohlten Platine",
-          "start_sec": 2504
+          "start_sec": 2503
         },
         {
           "title": "Akt 5 – Szene 1: Gewissheit im Granitbunker",
-          "start_sec": 2653
+          "start_sec": 2652
         },
         {
           "title": "Akt 5 – Szene 2: Der Schatten in den Ringen des Saturn",
-          "start_sec": 2807
+          "start_sec": 2806
         },
         {
           "title": "Akt 5 – Szene 3: Warnung von der blauen Welt",
-          "start_sec": 2974
+          "start_sec": 2973
         },
         {
           "title": "Akt 5 – Szene 4: Im kalten Eisnebel des Saturn",
-          "start_sec": 3146
+          "start_sec": 3145
         },
         {
           "title": "Abspann, Ausblick & Hinweise",
@@ -1402,13 +1402,13 @@
       "episode_number": 104,
       "title": "Staffel 2 Folge 4 Die Rückkehr des Verräters",
       "description": "In einer gigantischen Maschinen-Werft der Chrom-Legion tritt der überlebende Kanzler Malakor vor den Obersten Architekten Omega – und erhält das Kommando über die lautlose Tarn-Korvette Schattenklinge.",
-      "duration_sec": 3749,
-      "duration_text": "62:29",
+      "duration_sec": 3751,
+      "duration_text": "62:31",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge4.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep4.jpg",
       "cover_rel": "img/cover-ep4.jpg",
-      "bytes": 44992917,
+      "bytes": 45013920,
       "chapters": [
         {
           "title": "Prolog: Schatten am Rand des Sonnensystems",
@@ -1476,35 +1476,35 @@
         },
         {
           "title": "Akt 3 – Szene 3: Die Schattenklinge schlägt zu",
-          "start_sec": 2653
+          "start_sec": 2654
         },
         {
           "title": "Akt 3 – Szene 4: Die Goldstaffel jagt den Verräter",
-          "start_sec": 2831
+          "start_sec": 2832
         },
         {
           "title": "Akt 3 – Szene 5: Malakors Racheplan vor dem Saturn",
-          "start_sec": 2956
+          "start_sec": 2957
         },
         {
           "title": "Akt 4 – Szene 1: Neue Einigkeit im Zivilrat",
-          "start_sec": 3131
+          "start_sec": 3133
         },
         {
           "title": "Akt 4 – Szene 2: Die Erde blickt zu den Sternen",
-          "start_sec": 3275
+          "start_sec": 3277
         },
         {
           "title": "Akt 4 – Szene 3: Kurs auf die Ringe des Saturn",
-          "start_sec": 3410
+          "start_sec": 3412
         },
         {
           "title": "Akt 4 – Szene 4: Das erste Gewitter über der Ringwelt",
-          "start_sec": 3544
+          "start_sec": 3546
         },
         {
           "title": "Abspann & Ausblick auf Folge 5",
-          "start_sec": 3671
+          "start_sec": 3673
         }
       ]
     },
@@ -1516,13 +1516,13 @@
       "episode_number": 105,
       "title": "Staffel 2 Folge 5 Sturm über dem Saturn",
       "description": "Mitten in den dichten Eisringen des Saturn greift Hauptmann Brandt den feindlichen Spähposten an. Als Tarek abgeschossen wird, startet Kassian eine waghalsige Rettungsaktion – doch eine Datenboje entkommt ins All!",
-      "duration_sec": 3731,
-      "duration_text": "62:11",
+      "duration_sec": 262,
+      "duration_text": "04:22",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge5.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep5.jpg",
       "cover_rel": "img/cover-ep5.jpg",
-      "bytes": 44773796,
+      "bytes": 3145728,
       "chapters": [
         {
           "title": "Prolog: Gewitter am Tor zur Erde",
@@ -1542,15 +1542,15 @@
         },
         {
           "title": "Akt 1 – Szene 4: Die Erde hört das Donnern am Saturn",
-          "start_sec": 603
+          "start_sec": 605
         },
         {
           "title": "Akt 1 – Szene 5: Zittern im Nebel des Mondes Titan",
-          "start_sec": 759
+          "start_sec": 760
         },
         {
           "title": "Akt 1 – Szene 5b: Rettung zwischen kollidierenden Eisfelsen",
-          "start_sec": 940
+          "start_sec": 941
         },
         {
           "title": "Akt 2 – Szene 1: Breitseite gegen zwei Giganten",
@@ -1558,7 +1558,7 @@
         },
         {
           "title": "Akt 2 – Szene 2: Durchbruch durch das Feuer",
-          "start_sec": 1249
+          "start_sec": 1250
         },
         {
           "title": "Akt 2 – Szene 3: Die Schattenklinge im bernsteinfarbenen Nebel",
@@ -1566,59 +1566,59 @@
         },
         {
           "title": "Akt 2 – Szene 4: Hinterhalt im goldenen Nebel",
-          "start_sec": 1539
+          "start_sec": 1540
         },
         {
           "title": "Akt 2 – Szene 5: Malakors erzwungener Rückzug",
-          "start_sec": 1699
+          "start_sec": 1702
         },
         {
           "title": "Akt 3 – Szene 1: Feuer an Bord der Sternenarche",
-          "start_sec": 1842
+          "start_sec": 1845
         },
         {
           "title": "Akt 3 – Szene 1b: Zusammenhalt im bernsteinfarbenen Sturm",
-          "start_sec": 1986
+          "start_sec": 1989
         },
         {
           "title": "Akt 3 – Szene 2: Die Waffe des Planeten Saturn",
-          "start_sec": 2161
+          "start_sec": 2165
         },
         {
           "title": "Akt 3 – Szene 3: Die waghalsige Jagd in den Sturm",
-          "start_sec": 2302
+          "start_sec": 2305
         },
         {
           "title": "Akt 3 – Szene 4: Der kosmische Blitzschlag",
-          "start_sec": 2452
+          "start_sec": 2457
         },
         {
           "title": "Akt 3 – Szene 5: Triumph über die Vorhut",
-          "start_sec": 2619
+          "start_sec": 2623
         },
         {
           "title": "Akt 4 – Szene 1: Aufatmen im Alpen-Bunker",
-          "start_sec": 2909
+          "start_sec": 2916
         },
         {
           "title": "Akt 4 – Szene 2: Rückkehr der Helden auf dem Startdeck",
-          "start_sec": 3061
+          "start_sec": 3068
         },
         {
           "title": "Akt 4 – Szene 3: Die Botschaft vom Jupitermond Europa",
-          "start_sec": 3180
+          "start_sec": 3187
         },
         {
           "title": "Akt 4 – Szene 4: Malakor hört den Ruf aus dem Eis",
-          "start_sec": 3355
+          "start_sec": 3362
         },
         {
           "title": "Akt 4 – Szene 5: Kurs auf die weiße Welt Europa",
-          "start_sec": 3509
+          "start_sec": 3516
         },
         {
           "title": "Abspann & Ausblick auf Folge 6",
-          "start_sec": 3650
+          "start_sec": 3657
         }
       ]
     },
@@ -2673,6 +2673,68 @@
         {
           "title": "Großer Staffel-1-Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1443
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s02e07",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 107,
+      "title": "Staffel 2 Folge 7 Folge 7",
+      "description": "",
+      "duration_sec": 1753,
+      "duration_text": "29:13",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge7.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge7.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep7.jpg",
+      "cover_rel": "img/hotels-ep7.jpg",
+      "bytes": 28050894,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Alarm im Berghotel Viernau",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Dauerregen im Thüringer Wald",
+          "start_sec": 87
+        },
+        {
+          "title": "Szene 2 – Das Herz der neuen Autarkie-Anlage",
+          "start_sec": 251
+        },
+        {
+          "title": "Szene 3 – Draußen am aufgeweichten Hang",
+          "start_sec": 489
+        },
+        {
+          "title": "Szene 4 – Dunkelheit im Tal und ein strahlendes Licht am Berg",
+          "start_sec": 665
+        },
+        {
+          "title": "Szene 5 – Offene Türen für das ganze Nachbardorf",
+          "start_sec": 830
+        },
+        {
+          "title": "Szene 5b – Eine warme Höhle im Kaminraum",
+          "start_sec": 1020
+        },
+        {
+          "title": "Szene 6 – Dampfender Eintopf & Opa Dieters Gewitter-Witz",
+          "start_sec": 1172
+        },
+        {
+          "title": "Szene 7 – Nachtwache im Technikraum & die erlösende Nachricht",
+          "start_sec": 1344
+        },
+        {
+          "title": "Szene 8 – Morgensonne über Viernau & ein freudiger Anruf",
+          "start_sec": 1533
+        },
+        {
+          "title": "Abspann, Vorschau & Lizenz-Credits",
+          "start_sec": 1696
         }
       ]
     }

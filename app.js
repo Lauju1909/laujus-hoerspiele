@@ -423,12 +423,13 @@
     });
   }
 
-  // Accessible Season Filter (Staffel 1 / Staffel 2 / Alle) inside Reiter 1
+  // Accessible Season Filter (Staffel 1 / Staffel 2 / Alle) per Series
   document.querySelectorAll(".season-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
+      const series = btn.getAttribute("data-series") || "sternenarche";
       const season = btn.getAttribute("data-season") || "all";
-      document.querySelectorAll(".season-btn").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-      const grid = document.getElementById("grid-sternenarche");
+      document.querySelectorAll('.season-btn[data-series="' + series + '"]').forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      const grid = document.getElementById("grid-" + series);
       if (!grid) return;
       let shown = 0;
       grid.querySelectorAll(".episode-select-card").forEach((card) => {
