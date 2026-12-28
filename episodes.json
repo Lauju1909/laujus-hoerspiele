@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (16 Folgen)",
-      "count": 16
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (18 Folgen)",
+      "count": 18
     }
   ],
   "episodes": [
@@ -2754,6 +2754,60 @@
       ]
     },
     {
+      "id": "laurins-hotels-s02e04",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 104,
+      "title": "Staffel 2 Folge 4 Folge 4",
+      "description": "",
+      "duration_sec": 1745,
+      "duration_text": "29:05",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge4.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge4.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep4.jpg",
+      "cover_rel": "img/hotels-ep4.jpg",
+      "bytes": 27922159,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Nordseeluft in Norddeich",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Besuch auf der Baustelle in Norddeich",
+          "start_sec": 79
+        },
+        {
+          "title": "Szene 1b – Oben auf dem grünen Deich & Funktest",
+          "start_sec": 404
+        },
+        {
+          "title": "Szene 2 – Entdeckungen im glitzernden Wattenmeer",
+          "start_sec": 593
+        },
+        {
+          "title": "Szene 3 – Eingeschlossen im weißen Nordsee-Nebel",
+          "start_sec": 819
+        },
+        {
+          "title": "Szene 4 – Vorbildliche Koordination mit der Küstenwache",
+          "start_sec": 1029
+        },
+        {
+          "title": "Szene 5 – Lichter im Nebel & die Rettung",
+          "start_sec": 1278
+        },
+        {
+          "title": "Szene 6 – Warmer Tee, Dankbarkeit & Vorfreude auf Iserlohn",
+          "start_sec": 1453
+        },
+        {
+          "title": "Abspann, Vorschau & Credits",
+          "start_sec": 1692
+        }
+      ]
+    },
+    {
       "id": "laurins-hotels-s02e07",
       "series_id": "laurins-hotels",
       "season": 2,
@@ -2936,6 +2990,72 @@
         {
           "title": "Abspann, Vorschau & Lizenz-Credits",
           "start_sec": 1569
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s02e10",
+      "series_id": "laurins-hotels",
+      "season": 2,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
+      "episode_number": 110,
+      "title": "Staffel 2 Folge 10 Folge 10",
+      "description": "",
+      "duration_sec": 1719,
+      "duration_text": "28:39",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge10.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel2_folge10.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep10.jpg",
+      "cover_rel": "img/hotels-ep10.jpg",
+      "bytes": 27510903,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Das Rätsel um die alten Lieferkisten",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Aufbruch in Iserlohn und Opa Dieters Kistenwitz",
+          "start_sec": 94
+        },
+        {
+          "title": "Szene 1b – Auf der Fahrt zum Flughafen Dortmund",
+          "start_sec": 285
+        },
+        {
+          "title": "Szene 2 – Hochbetrieb am Frachtterminal Dortmund",
+          "start_sec": 398
+        },
+        {
+          "title": "Szene 3 – Das Geheimnis in den alten Holzkisten",
+          "start_sec": 591
+        },
+        {
+          "title": "Szene 4 – Ein heißer Hinweis aus Paris und Varadero",
+          "start_sec": 780
+        },
+        {
+          "title": "Szene 4b – Blick aus der Leitstelle auf Tor vier",
+          "start_sec": 920
+        },
+        {
+          "title": "Szene 5 – Kommissarin Katja Berg übernimmt",
+          "start_sec": 1006
+        },
+        {
+          "title": "Szene 6 – Blitzschneller Zugriff an Tor vier",
+          "start_sec": 1148
+        },
+        {
+          "title": "Szene 7 – Kakao, echte Kisten und Opa Dieters Siegerwitz",
+          "start_sec": 1310
+        },
+        {
+          "title": "Szene 8 – Start frei Richtung Norddeich!",
+          "start_sec": 1551
+        },
+        {
+          "title": "Abspann & Credits",
+          "start_sec": 1665
         }
       ]
     }
