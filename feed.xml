@@ -4,7 +4,7 @@
     <title>Laujus Hörspiele – Sternenarche Asträa &amp; Laurins Hotels</title>
     <link>https://lauju1909.github.io/laujus-hoerspiele/</link>
     <language>de-de</language>
-    <description>Barrierefreie Hörspiel-Serien von Lauju (Technik-Test): Sternenarche Asträa (Staffel 1 &amp; 2) und Laurins Hotels – Fünf Sterne für alle (Staffel 1).</description>
+    <description>Barrierefreie Hörspiel-Serien von Lauju (Technik-Test): Sternenarche Asträa (Staffel 1 &amp; 2, 20 Folgen) und Laurins Hotels – Fünf Sterne für alle (Staffel 1, 2 &amp; 3, 36 Folgen).</description>
     <itunes:author>Lauju</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://lauju1909.github.io/laujus-hoerspiele/img/cover-16x9.jpg"/>
@@ -12,197 +12,393 @@
       <title>Staffel 1 Folge 1 Sternenarche im Feuer</title>
       <guid isPermaLink="false">sternenarche-s01e01</guid>
       <description>Nach tausend Jahren Krieg hoffen die zwölf Welten am Mond Valtar auf Frieden – doch Kanzler Malakor verrät die Flotte an die Chrom-Legion. Kommandant Thorn rettet 222 Zivilschiffe von den brennenden Heimatwelten und setzt Kurs auf die sagenhafte dreizehnte Kolonie: die Erde.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge1.mp3" length="44357194" type="audio/mpeg"/>
-      <itunes:duration>61:36</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge1.mp3" length="44390109" type="audio/mpeg"/>
+      <itunes:duration>61:39</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 2 Die Straße von Nova und Veridia</title>
       <guid isPermaLink="false">sternenarche-s01e02</guid>
       <description>Mit fast leeren Tanks muss die Flotte das tödliche Magnetminenfeld der Straße von Nova im direkten Flug durchbrechen. Dahinter lockt der glitzernde Vergnügungs- und Treibstoffplanet Veridia – doch tief unter den Festsälen lauert eine tödliche Falle von Malakor und der Chrom-Legion.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge2.mp3" length="41679863" type="audio/mpeg"/>
-      <itunes:duration>57:53</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge2.mp3" length="41775785" type="audio/mpeg"/>
+      <itunes:duration>58:01</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 3 Der lange Schatten des Gefängnisschiffs</title>
       <guid isPermaLink="false">sternenarche-s01e03</guid>
       <description>Auf dem alten Gefängnis-Transporter Bastion Neun bricht unter Lukas Korvin eine Meuterei aus. Während Dr. Soren und Elena in Gefahr schweben, greift eine neue Tarn-Staffel der Chrom-Legion die wehrlose Zivilflotte an – und zwingt Feinde, Seite an Seite zu kämpfen.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge3.mp3" length="39625706" type="audio/mpeg"/>
-      <itunes:duration>55:02</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge3.mp3" length="39650470" type="audio/mpeg"/>
+      <itunes:duration>55:04</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 4 Das Geschütz im ewigen Eis</title>
       <guid isPermaLink="false">sternenarche-s01e04</guid>
       <description>Die Flotte steht vor einem engen, tödlichen Eis-Korridor, den die Chrom-Legion mit gigantischen Planeten-Kanonen auf der Frostwelt Cryos versperrt. Kassian, Tarek und Mara wagen im tosenden Schneesturm ein tollkühnes Sabotage-Kommando.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge4.mp3" length="39319747" type="audio/mpeg"/>
-      <itunes:duration>54:36</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge4.mp3" length="39350467" type="audio/mpeg"/>
+      <itunes:duration>54:39</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 5 Die vergessene Urwelt Eldora</title>
       <guid isPermaLink="false">sternenarche-s01e05</guid>
       <description>Die Flotte erreicht die sagenumwobene Wiege der Menschheit: Eldora. Tief im versunkenen Tempel des dreizehnten Stammes entschlüsseln Kommandant Thorn und Mara uralte Sternenkarten – bis Malakor aus dem Orbit zuschlägt.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge5.mp3" length="43263820" type="audio/mpeg"/>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge5.mp3" length="43255983" type="audio/mpeg"/>
       <itunes:duration>60:05</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 6 Fieber zwischen den Sternen</title>
       <guid isPermaLink="false">sternenarche-s01e06</guid>
       <description>Ein mysteriöses Weltraum-Fieber setzt fast alle Kampfpiloten der Asträa außer Gefecht. Während Dr. Soren fieberhaft ein Heilmittel sucht, müssen Tarek Voss und Mara Lindholm mutige Zivilpiloten im Schnellkurs gegen einen überraschenden Chrom-Angriff führen.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge6.mp3" length="40414069" type="audio/mpeg"/>
-      <itunes:duration>56:07</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge6.mp3" length="40438833" type="audio/mpeg"/>
+      <itunes:duration>56:10</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 7 Die lebende Legende – Das Schwesterschiff Hyperion</title>
       <guid isPermaLink="false">sternenarche-s01e07</guid>
       <description>Unglaubliche Sensation im tiefen All: Die totgeglaubte zweite Sternenarche Hyperion unter dem brillanten, feurigen Admiral Kaelen taucht aus einem goldenen Nebel auf – doch zwischen Thorn und Kaelen entbrennt ein dramatischer Streit um den Kurs der Flotte.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge7.mp3" length="40555782" type="audio/mpeg"/>
-      <itunes:duration>56:19</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge7.mp3" length="40570202" type="audio/mpeg"/>
+      <itunes:duration>56:21</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 8 Der Angriff auf die Maschinen-Festung</title>
       <guid isPermaLink="false">sternenarche-s01e08</guid>
       <description>Asträa und Hyperion wagen gemeinsam den kühnsten Schlag des Krieges gegen das riesige Treibstoffdepot Gorgon der Chrom-Legion – ein epischer Kampf gegen drei Basis-Schiffe, der das legendäre Schicksal der Hyperion besiegelt.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge8.mp3" length="37873096" type="audio/mpeg"/>
-      <itunes:duration>52:35</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge8.mp3" length="37878738" type="audio/mpeg"/>
+      <itunes:duration>52:37</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 1 Folge 9 Die Schiffe des Lichts</title>
+      <guid isPermaLink="false">sternenarche-s01e09</guid>
+      <description>In einer stillen Sternenregion gleiten leuchtende Schiffe des Lichts an der Flotte vorbei. Auf einem nebligen Mond rettet die Crew den geheimnisvollen, übernatürlich charmanten Graf Vaelor – der bald die ganze Zivilflotte in seinen Bann zieht.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge9.mp3" length="43404562" type="audio/mpeg"/>
+      <itunes:duration>60:17</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 1 Folge 10 Eine Stimme von einer blauen Welt</title>
+      <guid isPermaLink="false">sternenarche-s01e10</guid>
+      <description>Das gewaltige Staffel-1-Finale am Nebel der Morgenröte: Im letzten verzweifelten Durchbruch gegen zwei feindliche Basis-Schiffe empfängt Mara Lindholm ein echtes, uraltes Funksignal einer fernen blauen Welt – der Erde!</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge10.mp3" length="38140482" type="audio/mpeg"/>
+      <itunes:duration>52:58</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 1 Im Schatten des Mondes</title>
       <guid isPermaLink="false">sternenarche-s02e01</guid>
       <description>Die 222 Zivilschiffe verstecken sich hinter der dunklen Seite des Mondes. Im Mondkrater Tycho entdecken Kassian, Tarek und Mara ein uraltes Relais des dreizehnten Stammes – dessen Impuls erreicht Dr. Clara Lindner in den Alpen und weckt ein rotes Auge im tiefen All.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge1.mp3" length="8210832" type="audio/mpeg"/>
-      <itunes:duration>05:42</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge1.mp3" length="45899151" type="audio/mpeg"/>
+      <itunes:duration>63:45</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 2 Fremde unter Sternen</title>
       <guid isPermaLink="false">sternenarche-s02e02</guid>
       <description>Kassian und Tarek fliegen mit einer getarnten Fähre heimlich in die verschneiten Alpen zu Dr. Clara Lindner. Doch General Falkenbergs Abfangjäger orten das unbekannte Flugobjekt – es beginnt eine nervenaufreibende Flucht ohne einen einzigen Schuss!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge2.mp3" length="4678030" type="audio/mpeg"/>
-      <itunes:duration>03:14</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge2.mp3" length="38866777" type="audio/mpeg"/>
+      <itunes:duration>53:59</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 3 Die Stimme der Zivilflotte</title>
       <guid isPermaLink="false">sternenarche-s02e03</guid>
       <description>Senatorin Valeria versucht mit sechs Frachtern die Blockade zu durchbrechen, während Oberst Brenner an Bord der Asträa eine gefährliche Sabotage entdeckt – und Clara eine erschreckende Warnung vom Saturn funkt!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge3.mp3" length="3687473" type="audio/mpeg"/>
-      <itunes:duration>02:33</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge3.mp3" length="40424099" type="audio/mpeg"/>
+      <itunes:duration>56:09</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 4 Die Rückkehr des Verräters</title>
       <guid isPermaLink="false">sternenarche-s02e04</guid>
       <description>In einer gigantischen Maschinen-Werft der Chrom-Legion tritt der überlebende Kanzler Malakor vor den Obersten Architekten Omega – und erhält das Kommando über die lautlose Tarn-Korvette Schattenklinge.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge4.mp3" length="4457982" type="audio/mpeg"/>
-      <itunes:duration>03:05</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge4.mp3" length="44971915" type="audio/mpeg"/>
+      <itunes:duration>62:28</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 5 Sturm über dem Saturn</title>
       <guid isPermaLink="false">sternenarche-s02e05</guid>
       <description>Mitten in den dichten Eisringen des Saturn greift Hauptmann Brandt den feindlichen Spähposten an. Als Tarek abgeschossen wird, startet Kassian eine waghalsige Rettungsaktion – doch eine Datenboje entkommt ins All!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge5.mp3" length="3274943" type="audio/mpeg"/>
-      <itunes:duration>02:16</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge5.mp3" length="44750286" type="audio/mpeg"/>
+      <itunes:duration>62:09</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 6 Das Geheimnis der Antarktis</title>
       <guid isPermaLink="false">sternenarche-s02e06</guid>
       <description>Tief unter dem ewigen Eis der Antarktis entdecken Clara, Mara und Kassian einen uralten planetaren Schutzschild-Generator des dreizehnten Stammes – und retten General Falkenbergs Kommando vor uralten Wächter-Sonden.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge6.mp3" length="3510677" type="audio/mpeg"/>
-      <itunes:duration>02:26</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge6.mp3" length="44551861" type="audio/mpeg"/>
+      <itunes:duration>61:53</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 7 Waffenstillstand im Nebel</title>
       <guid isPermaLink="false">sternenarche-s02e07</guid>
       <description>Kommandant Thorn landet persönlich und unbewaffnet auf der Erde, um General Falkenberg vom Bündnis zu überzeugen. Als zwölf feindliche Basisschiffe auf den Monitoren erscheinen, schmieden die dreizehn Welten eine Allianz – doch im Orbit schlägt Malakor zu!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge7.mp3" length="3319458" type="audio/mpeg"/>
-      <itunes:duration>02:18</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge7.mp3" length="41293654" type="audio/mpeg"/>
+      <itunes:duration>57:21</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 8 Verrat im Orbit</title>
       <guid isPermaLink="false">sternenarche-s02e08</guid>
       <description>Malakors Tarn-Korvette Schattenklinge nimmt Kapitänin Hanna Bergmann auf der Nordstern als Geisel! Während Brenner die Hauptgeschütze der Asträa repariert, klettern Kassian und Tarek im Raumanzug über die Außenhülle zur Rettung!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge8.mp3" length="2948301" type="audio/mpeg"/>
-      <itunes:duration>02:02</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge8.mp3" length="39196855" type="audio/mpeg"/>
+      <itunes:duration>54:26</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 9 Die Nacht vor dem Sturm</title>
       <guid isPermaLink="false">sternenarche-s02e09</guid>
       <description>Zwölf Basisschiffe der Chrom-Legion erscheinen am Rand des Erdorbits. Kommandant Thorn spricht über alle Frequenzen zur gesamten Menschheit der Erde – und vereinte Staffeln von Erde und Asträa starten in die Entscheidungsschlacht!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge9.mp3" length="3400332" type="audio/mpeg"/>
-      <itunes:duration>02:21</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge9.mp3" length="40276452" type="audio/mpeg"/>
+      <itunes:duration>55:56</itunes:duration>
     </item>
     <item>
       <title>Staffel 2 Folge 10 Das Licht der dreizehn Welten</title>
       <guid isPermaLink="false">sternenarche-s02e10</guid>
       <description>Das große Staffelfinale! Der antarktische Schutzschild rettet die Erde, Malakors Verrat endet im Feuer, und Kassian, Tarek, Mara und Oberst Brenner schalten im Herzen des Führungsschiffs den Obersten Architekten Omega für immer ab!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge10.mp3" length="5364539" type="audio/mpeg"/>
-      <itunes:duration>03:43</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge10.mp3" length="40085243" type="audio/mpeg"/>
+      <itunes:duration>55:40</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 1 Willkommen in Laurins Welt</title>
       <guid isPermaLink="false">laurins-hotels-s01e01</guid>
       <description>Die große Vorstellungs-Folge: Lerne Laurin Richter (36), seine Kinder Lisa &amp; Leon, Oma Brigitte Müller als Chefköchin, Opa Dieter Müller im Garten, Stellvertreter Leonard, Patenkind Felix in Paris, Freund Pedro &amp; seine Großeltern in Varadero (Kuba) sowie den großen Hochwasserschutz kennen – bis Investor Viktor Kröger auftaucht.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge1.mp3" length="31823267" type="audio/mpeg"/>
-      <itunes:duration>26:31</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge1.mp3" length="25825680" type="audio/mpeg"/>
+      <itunes:duration>26:54</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 2 Spuren in Dortmund</title>
       <guid isPermaLink="false">laurins-hotels-s01e02</guid>
       <description>Im Dortmunder Stadthotel und am eigenen Regional-Flughafen tauchen gefälschte Lieferpapiere auf. Gemeinsam mit Kommissarin Katja Berg entdecken Lisa und Leon eine heiße Spur, die direkt in den Thüringer Wald führt.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge2.mp3" length="30614835" type="audio/mpeg"/>
-      <itunes:duration>25:30</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge2.mp3" length="24436375" type="audio/mpeg"/>
+      <itunes:duration>25:27</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 3 Nacht im Thüringer Wald</title>
       <guid isPermaLink="false">laurins-hotels-s01e03</guid>
       <description>Gemütlicher Herbsturlaub im Berghotel Viernau mit Oma und Opa – bis mitten im Regensturm der gesamte Strom ausfällt! Im Technik-Keller finden die Kinder einen geheimnisvollen blauen USB-Stick mit einer Nachricht auf Französisch.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge3.mp3" length="27637939" type="audio/mpeg"/>
-      <itunes:duration>23:01</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge3.mp3" length="22141797" type="audio/mpeg"/>
+      <itunes:duration>23:04</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 4 Wiedersehen in Paris</title>
       <guid isPermaLink="false">laurins-hotels-s01e04</guid>
       <description>Flug in die Stadt der Lichter zu Patenkind Felix! Doch Viktor Kröger streut Lügen bei der Bank, um den Hochwasserschutz in Varadero zu stoppen – und plötzlich wird der Tresor im Pariser Hotelbüro aufgebrochen.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge4.mp3" length="28970168" type="audio/mpeg"/>
-      <itunes:duration>24:08</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge4.mp3" length="21663218" type="audio/mpeg"/>
+      <itunes:duration>22:34</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 5 Die Juniordetektive von Paris</title>
       <guid isPermaLink="false">laurins-hotels-s01e05</guid>
       <description>Felix, Lisa und Leon verfolgen den Dieb bis zu einem Eck-Café an der Seine. Mit Mut, Köpfchen und der Pariser Polizei retten sie die Baupläne für Varadero – und Felix darf mit auf die große Reise nach Kuba!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge5.mp3" length="28754928" type="audio/mpeg"/>
-      <itunes:duration>23:57</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge5.mp3" length="23263175" type="audio/mpeg"/>
+      <itunes:duration>24:14</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 6 Abflug nach Kuba</title>
       <guid isPermaLink="false">laurins-hotels-s01e06</guid>
       <description>Großer Familientag am eigenen Flughafen: Alle fliegen gemeinsam nach Varadero! Doch hoch über dem Atlantik meldet die Flugkapitänin ein starkes tropisches Sturmtief mit Kurs auf Kuba.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge6.mp3" length="26954033" type="audio/mpeg"/>
-      <itunes:duration>22:27</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge6.mp3" length="22050244" type="audio/mpeg"/>
+      <itunes:duration>22:58</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 7 Freunde in Varadero</title>
       <guid isPermaLink="false">laurins-hotels-s01e07</guid>
       <description>Sonne, Strand und Wiedersehen mit Pedro und Abuela Rosa! Chefköchin Oma Brigitte kocht gemeinsam mit Pedros Großeltern, und Laurin zeigt stolz den neuen Hochwasserschutz – doch abends legt heimlich ein fremdes Boot am Deich an.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge7.mp3" length="27716289" type="audio/mpeg"/>
-      <itunes:duration>23:05</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge7.mp3" length="24712229" type="audio/mpeg"/>
+      <itunes:duration>25:44</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 8 Sturmwarnung über Kuba</title>
       <guid isPermaLink="false">laurins-hotels-s01e08</guid>
       <description>Der Tropensturm rückt näher, Hotel und Nachbarn aus dem Dorf rücken sicher zusammen. Vom Aussichtsfenster aus entdecken Pedro, Felix, Lisa und Leon eine gefährliche Sabotage an Schleuse drei!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge8.mp3" length="32008734" type="audio/mpeg"/>
-      <itunes:duration>26:40</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge8.mp3" length="30212158" type="audio/mpeg"/>
+      <itunes:duration>31:28</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 9 Die Nacht des großen Sturms</title>
       <guid isPermaLink="false">laurins-hotels-s01e09</guid>
       <description>Hochdramatischer Einsatz im peitschenden Tropensturm: Laurin und Leonard kämpfen draußen an Schleuse drei um jede Sekunde, während die Kinder sicher aus dem Kontrollraum funken – und die Jahrhundertwelle prallt ab!</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge9.mp3" length="27410143" type="audio/mpeg"/>
-      <itunes:duration>22:50</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge9.mp3" length="23923131" type="audio/mpeg"/>
+      <itunes:duration>24:55</itunes:duration>
     </item>
     <item>
       <title>Staffel 1 Folge 10 Fünf Sterne für alle</title>
       <guid isPermaLink="false">laurins-hotels-s01e10</guid>
       <description>Sonniger Morgen nach dem Sturm, Gerechtigkeit gegen Viktor Kröger, ein riesiges deutsch-kubanisches Dankesfest am Strand von Varadero und ein glücklicher Rückflug mit Ausblick auf neue Abenteuer.</description>
-      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge10.mp3" length="30048505" type="audio/mpeg"/>
-      <itunes:duration>25:02</itunes:duration>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge10.mp3" length="25767162" type="audio/mpeg"/>
+      <itunes:duration>26:50</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 1 Aufbruch nach Norddeich &amp; Oberwiesenthal</title>
+      <guid isPermaLink="false">laurins-hotels-s02e01</guid>
+      <description>Frühlingsmorgen im Iserlohner Garten, Live-Schalten nach Paris und Varadero und der feierliche erste Spatenstich für das neue Nordsee-Hotel in Norddeich.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge1.mp3" length="30967845" type="audio/mpeg"/>
+      <itunes:duration>32:15</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 2 Der geheimnisvolle Hoteltester</title>
+      <guid isPermaLink="false">laurins-hotels-s02e02</guid>
+      <description>Aufregung in der Iserlohner Empfangshalle: Ein geheimnisvoller Hoteltester prüft Barrierefreiheit, Technikraum, Notstrom und Herzlichkeit auf Herz und Nieren.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge2.mp3" length="28147447" type="audio/mpeg"/>
+      <itunes:duration>29:19</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 3 Die verschwundene Speisekarte</title>
+      <guid isPermaLink="false">laurins-hotels-s02e03</guid>
+      <description>Feststimmung neben der Baustelle in Norddeich – doch plötzlich ist Oma Brigittes rote Rezeptmappe verschwunden! Lisa, Leon und Finn starten eine clevere Suche.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge3.mp3" length="28636040" type="audio/mpeg"/>
+      <itunes:duration>29:50</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 4 Wattwanderung im Nebel</title>
+      <guid isPermaLink="false">laurins-hotels-s02e04</guid>
+      <description>Bei einer Wattwanderung vor Norddeich zieht plötzlich dichter Nordsee-Nebel auf – doch dank Teamgeist, Funktest und Küstenwache werden alle sicher gerettet.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge4.mp3" length="28025813" type="audio/mpeg"/>
+      <itunes:duration>29:12</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 5 Das Lichterfest im Iserlohner Park</title>
+      <guid isPermaLink="false">laurins-hotels-s02e05</guid>
+      <description>Lichterketten im Park, Wiedersehen mit Felix aus Paris, Opa Dieters Garten-Paradies und die neue Regenwasser-Selbstversorgung Am Seilersee.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge5.mp3" length="37517716" type="audio/mpeg"/>
+      <itunes:duration>39:05</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 6 Sommerkonzert &amp; Grillfest in Iserlohn</title>
+      <guid isPermaLink="false">laurins-hotels-s02e06</guid>
+      <description>Ein fröhlicher Sommerabend im Stammhaus mit Live-Musik („Iserlohn“, „Bratwurst“), Opa Dieters Gärtnerwitz und Grüßen aus Kuba.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge6.mp3" length="56896820" type="audio/mpeg"/>
+      <itunes:duration>59:16</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 7 Alarm im Berghotel Viernau</title>
+      <guid isPermaLink="false">laurins-hotels-s02e07</guid>
+      <description>Dauerregen über Viernau im Thüringer Wald! Laurin, Leonard und das Team packen gemeinsam an, um Gäste und das Berghotel sicher durch das Unwetter zu bringen.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge7.mp3" length="30709533" type="audio/mpeg"/>
+      <itunes:duration>31:59</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 8 Der geheime Stollen &amp; Baustart in Oberwiesenthal</title>
+      <guid isPermaLink="false">laurins-hotels-s02e08</guid>
+      <description>Ein geheimnisvolles Eisengitter hinter Opa Dieters Werkzeughütte und der große Baustart für das neue Berghotel in Oberwiesenthal am Fichtelberg.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge8.mp3" length="27315726" type="audio/mpeg"/>
+      <itunes:duration>28:27</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 9 Ein Flug nach Paris mit Überraschung</title>
+      <guid isPermaLink="false">laurins-hotels-s02e09</guid>
+      <description>Abflug am eigenen Regionalflughafen in Dortmund und ein turbulenter Flug mit einer wunderbaren Überraschung im Pariser Hotel.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge9.mp3" length="26729736" type="audio/mpeg"/>
+      <itunes:duration>27:51</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 10 Das Rätsel um die alten Lieferkisten</title>
+      <guid isPermaLink="false">laurins-hotels-s02e10</guid>
+      <description>Opa Dieters Kistenwitz, eine geheimnisvolle Spur rund um alte Lieferkisten und echte Detektivarbeit auf der Reise.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge10.mp3" length="27595331" type="audio/mpeg"/>
+      <itunes:duration>28:45</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 11 Richtfest in Norddeich – Musik am Deich</title>
+      <guid isPermaLink="false">laurins-hotels-s02e11</guid>
+      <description>Frische Meeresluft, der bunte Richtkranz über dem neuen Nordsee-Hotel in Norddeich und Musik direkt am Deich.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge11.mp3" length="33291700" type="audio/mpeg"/>
+      <itunes:duration>34:41</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 2 Folge 12 Fünf Sterne für Sicherheit &amp; Herz</title>
+      <guid isPermaLink="false">laurins-hotels-s02e12</guid>
+      <description>Klare Bergluft am Fichtelberg in Oberwiesenthal, warmherzige Dankbarkeit für alle Bauarbeiter und das große Staffel-2-Finale mit Ausblick auf Staffel 3.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge12.mp3" length="30050003" type="audio/mpeg"/>
+      <itunes:duration>31:18</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 1 Eröffnung in Norddeich – Teil 1: Die letzten Handgriffe am Meer</title>
+      <guid isPermaLink="false">laurins-hotels-s03e01</guid>
+      <description>Die letzten Handgriffe am neuen Nordsee-Hotel in Norddeich (Norddeicher Straße / Dörper Weg): Familie, Nachbarn aus Iserlohn und die Sternenklang-Band reisen für die große Eröffnung an.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge1.mp3" length="21304655" type="audio/mpeg"/>
+      <itunes:duration>22:11</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 2 Eröffnung in Norddeich – Teil 2: Unter vollen Segeln!</title>
+      <guid isPermaLink="false">laurins-hotels-s03e02</guid>
+      <description>Große Eröffnungsfeier in Norddeich mit goldenem Band, Holzkohlegrill, Überraschungsgast Felix und einem unvergesslichen Live-Konzert der Sternenklang-Band („Norddeich“, „Unter vollen Segeln“, „Wellen der Freiheit“).</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge2.mp3" length="33285445" type="audio/mpeg"/>
+      <itunes:duration>34:40</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 3 Der große Schüler-Austausch</title>
+      <guid isPermaLink="false">laurins-hotels-s03e03</guid>
+      <description>Abschied in Varadero und Flug über den Atlantik: Pedro besucht im Rahmen des großen Schüler-Austauschs Deutschland, den Regionalflughafen Dortmund-Wickede und Laurins Heimat in Iserlohn.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge3.mp3" length="21293333" type="audio/mpeg"/>
+      <itunes:duration>22:11</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 4 Eröffnung in Oberwiesenthal – Teil 1: Ankunft im Winterwunderland</title>
+      <guid isPermaLink="false">laurins-hotels-s03e04</guid>
+      <description>Eröffnung in Oberwiesenthal am Fichtelberg – Teil 1: Abflug am Flughafen Dortmund-Wickede und Ankunft im verschneiten Winterwunderland des Erzgebirges.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge4.mp3" length="24478221" type="audio/mpeg"/>
+      <itunes:duration>25:30</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 5 Eröffnung in Oberwiesenthal – Teil 2: Schneefest, Musik &amp; die kaputte Wetterstation</title>
+      <guid isPermaLink="false">laurins-hotels-s03e05</guid>
+      <description>Eröffnung in Oberwiesenthal – Teil 2: Familie Hoffmann checkt ein, die Sternenklang-Band spielt im Schnee und gemeinsam mit der Bergwacht retten die Freunde eine kaputte Wetterstation.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge5.mp3" length="28287519" type="audio/mpeg"/>
+      <itunes:duration>29:28</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 6 Die Nacht am Flughafen Dortmund</title>
+      <guid isPermaLink="false">laurins-hotels-s03e06</guid>
+      <description>Eisregen am Flughafenring in Dortmund-Wickede: Gestrandete Reisende finden im Flughafen-Hotel Zuflucht – und Kommissarin Katja Berg packt tatkräftig mit an.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge6.mp3" length="21899376" type="audio/mpeg"/>
+      <itunes:duration>22:49</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 7 Das verschwundene Gemälde in Paris</title>
+      <guid isPermaLink="false">laurins-hotels-s03e07</guid>
+      <description>Flug nach Paris: Im Pariser Hotel sorgt ein verschwundenes Gemälde für Aufregung – zusammen mit Felix und einem Museumskurator lösen Laurin und die Kinder das Rätsel.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge7.mp3" length="22197803" type="audio/mpeg"/>
+      <itunes:duration>23:07</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 8 Baustart &amp; Musik in den Gassen von Lissabon</title>
+      <guid isPermaLink="false">laurins-hotels-s03e08</guid>
+      <description>Landung in Lissabon! Durch sonnige Gassen zum Tejo-Ufer, Begegnung mit Bäckerin Sofia und dem anfangs ernsten Hafenmeister, Opa Dieters Eisbrecher-Witz und der offizielle Baustart mit Musik.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge8.mp3" length="21691662" type="audio/mpeg"/>
+      <itunes:duration>22:36</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 9 Sturmwarnung vor dem Hafen</title>
+      <guid isPermaLink="false">laurins-hotels-s03e09</guid>
+      <description>Zweisprachige Sturmwarnung am Hafen von Lissabon: Mit Laurins Hochwasser-Erfahrung aus Varadero schützen Team, Nachbarn und eine Menschenkette Baustelle und Viertel vor dem Atlantik-Tief.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge9.mp3" length="20576530" type="audio/mpeg"/>
+      <itunes:duration>21:26</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 10 Rückflug nach Varadero &amp; Besuch beim Bürgermeister</title>
+      <guid isPermaLink="false">laurins-hotels-s03e10</guid>
+      <description>Rückflug nach Varadero mit Hilfsgütern im Gepäck: Herzliches Wiedersehen mit Pedro, Abuela Rosa und Abuelo Carlos auf der Halbinsel Hicacos und feierlicher Empfang beim Bürgermeister.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge10.mp3" length="23602582" type="audio/mpeg"/>
+      <itunes:duration>24:35</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 11 Willkommen im Team: Mama Anja &amp; Vater Markus!</title>
+      <guid isPermaLink="false">laurins-hotels-s03e11</guid>
+      <description>Familienfrühstück Am Seilersee in Iserlohn, lustige BVB-gegen-Bayern-Neckerei und eine wunderbare Entscheidung: Mama Anja und Vater Markus steigen fest in Laurins Hotel-Team ein!</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge11.mp3" length="23116906" type="audio/mpeg"/>
+      <itunes:duration>24:05</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 12 Spatenstich zwischen Iserlohn &amp; Dortmund: Die große Freizeitanlage!</title>
+      <guid isPermaLink="false">laurins-hotels-s03e12</guid>
+      <description>Großer Spatenstich zwischen Iserlohn und Dortmund für die neue barrierefreie Freizeitanlage – mit Wiedersehen mit Finn &amp; Familie Hoffmann und jeder Menge Spiel-Ideen.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge12.mp3" length="21036328" type="audio/mpeg"/>
+      <itunes:duration>21:55</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 13 Die geheimnisvolle Flaschenpost</title>
+      <guid isPermaLink="false">laurins-hotels-s03e13</guid>
+      <description>Fund im Sand an der Avenida Las Américas in Varadero: Eine geheimnisvolle Flaschenpost führt zu spanischer Freude auf der Terrasse, Opa Dieters Seefahrerwitz und einer herzerwärmenden Geschichte.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge13.mp3" length="23208843" type="audio/mpeg"/>
+      <itunes:duration>24:11</itunes:duration>
+    </item>
+    <item>
+      <title>Staffel 3 Folge 14 Freunde rund um die Welt – Großes Staffelfinale</title>
+      <guid isPermaLink="false">laurins-hotels-s03e14</guid>
+      <description>Großes Staffelfinale: Letzte Handgriffe in Mama Anjas Deko-Laden, weltweiter Technik-Check in Vater Markus' IT-Zentrale und ein großes gemeinsames Fest mit Freunden rund um die Welt.</description>
+      <enclosure url="https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge14.mp3" length="35603024" type="audio/mpeg"/>
+      <itunes:duration>37:05</itunes:duration>
     </item>
   </channel>
 </rss>

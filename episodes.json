@@ -11,8 +11,8 @@
     {
       "id": "laurins-hotels",
       "title": "Laurins Hotels – Fünf Sterne für alle",
-      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (22 Folgen)",
-      "count": 22
+      "subtitle": "Warmherzige & spannende Familien-Hörspielreihe (36 Folgen · Staffeln 1–3)",
+      "count": 36
     }
   ],
   "episodes": [
@@ -24,13 +24,13 @@
       "episode_number": 1,
       "title": "Staffel 1 Folge 1 Sternenarche im Feuer",
       "description": "Nach tausend Jahren Krieg hoffen die zwölf Welten am Mond Valtar auf Frieden – doch Kanzler Malakor verrät die Flotte an die Chrom-Legion. Kommandant Thorn rettet 222 Zivilschiffe von den brennenden Heimatwelten und setzt Kurs auf die sagenhafte dreizehnte Kolonie: die Erde.",
-      "duration_sec": 3704,
-      "duration_text": "61:44",
+      "duration_sec": 3699,
+      "duration_text": "61:39",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge1.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f1.jpg",
       "cover_rel": "img/cover-s1-f1.jpg",
-      "bytes": 44457191,
+      "bytes": 44390109,
       "chapters": [
         {
           "title": "Prolog: Tausend Jahre Krieg",
@@ -122,13 +122,13 @@
       "episode_number": 2,
       "title": "Staffel 1 Folge 2 Die Straße von Nova und Veridia",
       "description": "Mit fast leeren Tanks muss die Flotte das tödliche Magnetminenfeld der Straße von Nova im direkten Flug durchbrechen. Dahinter lockt der glitzernde Vergnügungs- und Treibstoffplanet Veridia – doch tief unter den Festsälen lauert eine tödliche Falle von Malakor und der Chrom-Legion.",
-      "duration_sec": 3480,
-      "duration_text": "58:00",
+      "duration_sec": 3481,
+      "duration_text": "58:01",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge2.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f2.jpg",
       "cover_rel": "img/cover-s1-f2.jpg",
-      "bytes": 41768262,
+      "bytes": 41775785,
       "chapters": [
         {
           "title": "Prolog: Die Flucht durch die Finsternis",
@@ -232,13 +232,13 @@
       "episode_number": 3,
       "title": "Staffel 1 Folge 3 Der lange Schatten des Gefängnisschiffs",
       "description": "Auf dem alten Gefängnis-Transporter Bastion Neun bricht unter Lukas Korvin eine Meuterei aus. Während Dr. Soren und Elena in Gefahr schweben, greift eine neue Tarn-Staffel der Chrom-Legion die wehrlose Zivilflotte an – und zwingt Feinde, Seite an Seite zu kämpfen.",
-      "duration_sec": 3313,
-      "duration_text": "55:13",
+      "duration_sec": 3304,
+      "duration_text": "55:04",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge3.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f3.jpg",
       "cover_rel": "img/cover-s1-f3.jpg",
-      "bytes": 39758304,
+      "bytes": 39650470,
       "chapters": [
         {
           "title": "Prolog: Frieden und Schatten in der Flotte",
@@ -338,13 +338,13 @@
       "episode_number": 4,
       "title": "Staffel 1 Folge 4 Das Geschütz im ewigen Eis",
       "description": "Die Flotte steht vor einem engen, tödlichen Eis-Korridor, den die Chrom-Legion mit gigantischen Planeten-Kanonen auf der Frostwelt Cryos versperrt. Kassian, Tarek und Mara wagen im tosenden Schneesturm ein tollkühnes Sabotage-Kommando.",
-      "duration_sec": 3290,
-      "duration_text": "54:50",
+      "duration_sec": 3279,
+      "duration_text": "54:39",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge4.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f4.jpg",
       "cover_rel": "img/cover-s1-f4.jpg",
-      "bytes": 39489961,
+      "bytes": 39350467,
       "chapters": [
         {
           "title": "Prolog: Gefangen vor dem ewigen Eis",
@@ -444,13 +444,13 @@
       "episode_number": 5,
       "title": "Staffel 1 Folge 5 Die vergessene Urwelt Eldora",
       "description": "Die Flotte erreicht die sagenumwobene Wiege der Menschheit: Eldora. Tief im versunkenen Tempel des dreizehnten Stammes entschlüsseln Kommandant Thorn und Mara uralte Sternenkarten – bis Malakor aus dem Orbit zuschlägt.",
-      "duration_sec": 3611,
-      "duration_text": "60:11",
+      "duration_sec": 3605,
+      "duration_text": "60:05",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge5.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f5.jpg",
       "cover_rel": "img/cover-s1-f5.jpg",
-      "bytes": 43334664,
+      "bytes": 43255983,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -550,13 +550,13 @@
       "episode_number": 6,
       "title": "Staffel 1 Folge 6 Fieber zwischen den Sternen",
       "description": "Ein mysteriöses Weltraum-Fieber setzt fast alle Kampfpiloten der Asträa außer Gefecht. Während Dr. Soren fieberhaft ein Heilmittel sucht, müssen Tarek Voss und Mara Lindholm mutige Zivilpiloten im Schnellkurs gegen einen überraschenden Chrom-Angriff führen.",
-      "duration_sec": 3377,
-      "duration_text": "56:17",
+      "duration_sec": 3370,
+      "duration_text": "56:10",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge6.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge6.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f6.jpg",
       "cover_rel": "img/cover-s1-f6.jpg",
-      "bytes": 40534128,
+      "bytes": 40438833,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -656,13 +656,13 @@
       "episode_number": 7,
       "title": "Staffel 1 Folge 7 Die lebende Legende – Das Schwesterschiff Hyperion",
       "description": "Unglaubliche Sensation im tiefen All: Die totgeglaubte zweite Sternenarche Hyperion unter dem brillanten, feurigen Admiral Kaelen taucht aus einem goldenen Nebel auf – doch zwischen Thorn und Kaelen entbrennt ein dramatischer Streit um den Kurs der Flotte.",
-      "duration_sec": 3389,
-      "duration_text": "56:29",
+      "duration_sec": 3381,
+      "duration_text": "56:21",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge7.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge7.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f7.jpg",
       "cover_rel": "img/cover-s1-f7.jpg",
-      "bytes": 40674587,
+      "bytes": 40570202,
       "chapters": [
         {
           "title": "Prolog – Die Spur der verlorenen Flotte",
@@ -762,13 +762,13 @@
       "episode_number": 8,
       "title": "Staffel 1 Folge 8 Der Angriff auf die Maschinen-Festung",
       "description": "Asträa und Hyperion wagen gemeinsam den kühnsten Schlag des Krieges gegen das riesige Treibstoffdepot Gorgon der Chrom-Legion – ein epischer Kampf gegen drei Basis-Schiffe, der das legendäre Schicksal der Hyperion besiegelt.",
-      "duration_sec": 3163,
-      "duration_text": "52:43",
+      "duration_sec": 3157,
+      "duration_text": "52:37",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge8.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge8.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep8.jpg",
       "cover_rel": "img/cover-ep8.jpg",
-      "bytes": 37960867,
+      "bytes": 37878738,
       "chapters": []
     },
     {
@@ -779,13 +779,13 @@
       "episode_number": 9,
       "title": "Staffel 1 Folge 9 Die Schiffe des Lichts",
       "description": "In einer stillen Sternenregion gleiten leuchtende Schiffe des Lichts an der Flotte vorbei. Auf einem nebligen Mond rettet die Crew den geheimnisvollen, übernatürlich charmanten Graf Vaelor – der bald die ganze Zivilflotte in seinen Bann zieht.",
-      "duration_sec": 3618,
-      "duration_text": "60:18",
+      "duration_sec": 3617,
+      "duration_text": "60:17",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge9.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge9.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f9.jpg",
       "cover_rel": "img/cover-s1-f9.jpg",
-      "bytes": 43425878,
+      "bytes": 43404562,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -885,13 +885,13 @@
       "episode_number": 10,
       "title": "Staffel 1 Folge 10 Eine Stimme von einer blauen Welt",
       "description": "Das gewaltige Staffel-1-Finale am Nebel der Morgenröte: Im letzten verzweifelten Durchbruch gegen zwei feindliche Basis-Schiffe empfängt Mara Lindholm ein echtes, uraltes Funksignal einer fernen blauen Welt – der Erde!",
-      "duration_sec": 3183,
-      "duration_text": "53:03",
+      "duration_sec": 3178,
+      "duration_text": "52:58",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel1_folge10.mp3",
       "audio_rel": "audio/sternenarche_staffel1_folge10.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-s1-f10.jpg",
       "cover_rel": "img/cover-s1-f10.jpg",
-      "bytes": 38205998,
+      "bytes": 38140482,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -991,13 +991,13 @@
       "episode_number": 101,
       "title": "Staffel 2 Folge 1 Im Schatten des Mondes",
       "description": "Die 222 Zivilschiffe verstecken sich hinter der dunklen Seite des Mondes. Im Mondkrater Tycho entdecken Kassian, Tarek und Mara ein uraltes Relais des dreizehnten Stammes – dessen Impuls erreicht Dr. Clara Lindner in den Alpen und weckt ein rotes Auge im tiefen All.",
-      "duration_sec": 3826,
-      "duration_text": "63:46",
+      "duration_sec": 3825,
+      "duration_text": "63:45",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge1.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep1.jpg",
       "cover_rel": "img/cover-ep1.jpg",
-      "bytes": 45918900,
+      "bytes": 45899151,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Schatten über der blauen Welt",
@@ -1097,13 +1097,13 @@
       "episode_number": 102,
       "title": "Staffel 2 Folge 2 Fremde unter Sternen",
       "description": "Kassian und Tarek fliegen mit einer getarnten Fähre heimlich in die verschneiten Alpen zu Dr. Clara Lindner. Doch General Falkenbergs Abfangjäger orten das unbekannte Flugobjekt – es beginnt eine nervenaufreibende Flucht ohne einen einzigen Schuss!",
-      "duration_sec": 3241,
-      "duration_text": "54:01",
+      "duration_sec": 3239,
+      "duration_text": "53:59",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge2.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep2.jpg",
       "cover_rel": "img/cover-ep2.jpg",
-      "bytes": 38905020,
+      "bytes": 38866777,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Fremde unter Sternen",
@@ -1209,7 +1209,7 @@
       "audio_rel": "audio/sternenarche_staffel2_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep3.jpg",
       "cover_rel": "img/cover-ep3.jpg",
-      "bytes": 40430682,
+      "bytes": 40424099,
       "chapters": [
         {
           "title": "Prolog & Vorspann – Die Stimme der Zivilflotte",
@@ -1309,13 +1309,13 @@
       "episode_number": 104,
       "title": "Staffel 2 Folge 4 Die Rückkehr des Verräters",
       "description": "In einer gigantischen Maschinen-Werft der Chrom-Legion tritt der überlebende Kanzler Malakor vor den Obersten Architekten Omega – und erhält das Kommando über die lautlose Tarn-Korvette Schattenklinge.",
-      "duration_sec": 3751,
-      "duration_text": "62:31",
+      "duration_sec": 3748,
+      "duration_text": "62:28",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge4.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep4.jpg",
       "cover_rel": "img/cover-ep4.jpg",
-      "bytes": 45013920,
+      "bytes": 44971915,
       "chapters": [
         {
           "title": "Prolog: Schatten am Rand des Sonnensystems",
@@ -1423,13 +1423,13 @@
       "episode_number": 105,
       "title": "Staffel 2 Folge 5 Sturm über dem Saturn",
       "description": "Mitten in den dichten Eisringen des Saturn greift Hauptmann Brandt den feindlichen Spähposten an. Als Tarek abgeschossen wird, startet Kassian eine waghalsige Rettungsaktion – doch eine Datenboje entkommt ins All!",
-      "duration_sec": 3738,
-      "duration_text": "62:18",
+      "duration_sec": 3729,
+      "duration_text": "62:09",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge5.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep5.jpg",
       "cover_rel": "img/cover-ep5.jpg",
-      "bytes": 44857179,
+      "bytes": 44750286,
       "chapters": [
         {
           "title": "Prolog: Gewitter am Tor zur Erde",
@@ -1543,7 +1543,7 @@
       "audio_rel": "audio/sternenarche_staffel2_folge6.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep1.jpg",
       "cover_rel": "img/cover-ep1.jpg",
-      "bytes": 44567848,
+      "bytes": 44551861,
       "chapters": [
         {
           "title": "Prolog: Der Ruf unter der gefrorenen Welt",
@@ -1657,7 +1657,7 @@
       "audio_rel": "audio/sternenarche_staffel2_folge7.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep2.jpg",
       "cover_rel": "img/cover-ep2.jpg",
-      "bytes": 41302118,
+      "bytes": 41293654,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -1757,13 +1757,13 @@
       "episode_number": 108,
       "title": "Staffel 2 Folge 8 Verrat im Orbit",
       "description": "Malakors Tarn-Korvette Schattenklinge nimmt Kapitänin Hanna Bergmann auf der Nordstern als Geisel! Während Brenner die Hauptgeschütze der Asträa repariert, klettern Kassian und Tarek im Raumanzug über die Außenhülle zur Rettung!",
-      "duration_sec": 3270,
-      "duration_text": "54:30",
+      "duration_sec": 3266,
+      "duration_text": "54:26",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge8.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge8.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep3.jpg",
       "cover_rel": "img/cover-ep3.jpg",
-      "bytes": 39244503,
+      "bytes": 39196855,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -1863,13 +1863,13 @@
       "episode_number": 109,
       "title": "Staffel 2 Folge 9 Die Nacht vor dem Sturm",
       "description": "Zwölf Basisschiffe der Chrom-Legion erscheinen am Rand des Erdorbits. Kommandant Thorn spricht über alle Frequenzen zur gesamten Menschheit der Erde – und vereinte Staffeln von Erde und Asträa starten in die Entscheidungsschlacht!",
-      "duration_sec": 3362,
-      "duration_text": "56:02",
+      "duration_sec": 3356,
+      "duration_text": "55:56",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge9.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge9.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep4.jpg",
       "cover_rel": "img/cover-ep4.jpg",
-      "bytes": 40346982,
+      "bytes": 40276452,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa",
@@ -1973,13 +1973,13 @@
       "episode_number": 110,
       "title": "Staffel 2 Folge 10 Das Licht der dreizehn Welten",
       "description": "Das große Staffelfinale! Der antarktische Schutzschild rettet die Erde, Malakors Verrat endet im Feuer, und Kassian, Tarek, Mara und Oberst Brenner schalten im Herzen des Führungsschiffs den Obersten Architekten Omega für immer ab!",
-      "duration_sec": 3344,
-      "duration_text": "55:44",
+      "duration_sec": 3340,
+      "duration_text": "55:40",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/sternenarche_staffel2_folge10.mp3",
       "audio_rel": "audio/sternenarche_staffel2_folge10.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/cover-ep5.jpg",
       "cover_rel": "img/cover-ep5.jpg",
-      "bytes": 40132890,
+      "bytes": 40085243,
       "chapters": [
         {
           "title": "Prolog – Sternenarche Asträa (Großes Staffelfinale)",
@@ -2083,13 +2083,13 @@
       "episode_number": 1,
       "title": "Staffel 1 Folge 1 Willkommen in Laurins Welt",
       "description": "Die große Vorstellungs-Folge: Lerne Laurin Richter (36), seine Kinder Lisa & Leon, Oma Brigitte Müller als Chefköchin, Opa Dieter Müller im Garten, Stellvertreter Leonard, Patenkind Felix in Paris, Freund Pedro & seine Großeltern in Varadero (Kuba) sowie den großen Hochwasserschutz kennen – bis Investor Viktor Kröger auftaucht.",
-      "duration_sec": 1589,
-      "duration_text": "26:29",
+      "duration_sec": 1614,
+      "duration_text": "26:54",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge1.mp3",
       "audio_rel": "audio/laurins_hotels_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep1.jpg",
       "cover_rel": "img/hotels-ep1.jpg",
-      "bytes": 25430708,
+      "bytes": 25825680,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Willkommen in Laurins Welt",
@@ -2141,13 +2141,13 @@
       "episode_number": 2,
       "title": "Staffel 1 Folge 2 Spuren in Dortmund",
       "description": "Im Dortmunder Stadthotel und am eigenen Regional-Flughafen tauchen gefälschte Lieferpapiere auf. Gemeinsam mit Kommissarin Katja Berg entdecken Lisa und Leon eine heiße Spur, die direkt in den Thüringer Wald führt.",
-      "duration_sec": 1532,
-      "duration_text": "25:32",
+      "duration_sec": 1527,
+      "duration_text": "25:27",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge2.mp3",
       "audio_rel": "audio/laurins_hotels_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep2.jpg",
       "cover_rel": "img/hotels-ep2.jpg",
-      "bytes": 24527072,
+      "bytes": 24436375,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Spuren in Dortmund",
@@ -2191,13 +2191,13 @@
       "episode_number": 3,
       "title": "Staffel 1 Folge 3 Nacht im Thüringer Wald",
       "description": "Gemütlicher Herbsturlaub im Berghotel Viernau mit Oma und Opa – bis mitten im Regensturm der gesamte Strom ausfällt! Im Technik-Keller finden die Kinder einen geheimnisvollen blauen USB-Stick mit einer Nachricht auf Französisch.",
-      "duration_sec": 1400,
-      "duration_text": "23:20",
+      "duration_sec": 1384,
+      "duration_text": "23:04",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge3.mp3",
       "audio_rel": "audio/laurins_hotels_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep3.jpg",
       "cover_rel": "img/hotels-ep3.jpg",
-      "bytes": 22416397,
+      "bytes": 22141797,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Nacht im Thüringer Wald",
@@ -2241,13 +2241,13 @@
       "episode_number": 4,
       "title": "Staffel 1 Folge 4 Wiedersehen in Paris",
       "description": "Flug in die Stadt der Lichter zu Patenkind Felix! Doch Viktor Kröger streut Lügen bei der Bank, um den Hochwasserschutz in Varadero zu stoppen – und plötzlich wird der Tresor im Pariser Hotelbüro aufgebrochen.",
-      "duration_sec": 1449,
-      "duration_text": "24:09",
+      "duration_sec": 1354,
+      "duration_text": "22:34",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge4.mp3",
       "audio_rel": "audio/laurins_hotels_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep4.jpg",
       "cover_rel": "img/hotels-ep4.jpg",
-      "bytes": 23193367,
+      "bytes": 21663218,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Wiedersehen in Paris",
@@ -2291,13 +2291,13 @@
       "episode_number": 5,
       "title": "Staffel 1 Folge 5 Die Juniordetektive von Paris",
       "description": "Felix, Lisa und Leon verfolgen den Dieb bis zu einem Eck-Café an der Seine. Mit Mut, Köpfchen und der Pariser Polizei retten sie die Baupläne für Varadero – und Felix darf mit auf die große Reise nach Kuba!",
-      "duration_sec": 1441,
-      "duration_text": "24:01",
+      "duration_sec": 1454,
+      "duration_text": "24:14",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge5.mp3",
       "audio_rel": "audio/laurins_hotels_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep5.jpg",
       "cover_rel": "img/hotels-ep5.jpg",
-      "bytes": 23064644,
+      "bytes": 23263175,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Die Juniordetektive von Paris",
@@ -2341,13 +2341,13 @@
       "episode_number": 6,
       "title": "Staffel 1 Folge 6 Abflug nach Kuba",
       "description": "Großer Familientag am eigenen Flughafen: Alle fliegen gemeinsam nach Varadero! Doch hoch über dem Atlantik meldet die Flugkapitänin ein starkes tropisches Sturmtief mit Kurs auf Kuba.",
-      "duration_sec": 1343,
-      "duration_text": "22:23",
+      "duration_sec": 1378,
+      "duration_text": "22:58",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge6.mp3",
       "audio_rel": "audio/laurins_hotels_folge6.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep6.jpg",
       "cover_rel": "img/hotels-ep6.jpg",
-      "bytes": 21497702,
+      "bytes": 22050244,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Abflug nach Kuba",
@@ -2391,13 +2391,13 @@
       "episode_number": 7,
       "title": "Staffel 1 Folge 7 Freunde in Varadero",
       "description": "Sonne, Strand und Wiedersehen mit Pedro und Abuela Rosa! Chefköchin Oma Brigitte kocht gemeinsam mit Pedros Großeltern, und Laurin zeigt stolz den neuen Hochwasserschutz – doch abends legt heimlich ein fremdes Boot am Deich an.",
-      "duration_sec": 1416,
-      "duration_text": "23:36",
+      "duration_sec": 1544,
+      "duration_text": "25:44",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge7.mp3",
       "audio_rel": "audio/laurins_hotels_folge7.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep7.jpg",
       "cover_rel": "img/hotels-ep7.jpg",
-      "bytes": 22666737,
+      "bytes": 24712229,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Freunde in Varadero",
@@ -2441,13 +2441,13 @@
       "episode_number": 8,
       "title": "Staffel 1 Folge 8 Sturmwarnung über Kuba",
       "description": "Der Tropensturm rückt näher, Hotel und Nachbarn aus dem Dorf rücken sicher zusammen. Vom Aussichtsfenster aus entdecken Pedro, Felix, Lisa und Leon eine gefährliche Sabotage an Schleuse drei!",
-      "duration_sec": 1604,
-      "duration_text": "26:44",
+      "duration_sec": 1888,
+      "duration_text": "31:28",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge8.mp3",
       "audio_rel": "audio/laurins_hotels_folge8.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep8.jpg",
       "cover_rel": "img/hotels-ep8.jpg",
-      "bytes": 25680227,
+      "bytes": 30212158,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Sturmwarnung über Kuba",
@@ -2491,13 +2491,13 @@
       "episode_number": 9,
       "title": "Staffel 1 Folge 9 Die Nacht des großen Sturms",
       "description": "Hochdramatischer Einsatz im peitschenden Tropensturm: Laurin und Leonard kämpfen draußen an Schleuse drei um jede Sekunde, während die Kinder sicher aus dem Kontrollraum funken – und die Jahrhundertwelle prallt ab!",
-      "duration_sec": 1377,
-      "duration_text": "22:57",
+      "duration_sec": 1495,
+      "duration_text": "24:55",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge9.mp3",
       "audio_rel": "audio/laurins_hotels_folge9.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep9.jpg",
       "cover_rel": "img/hotels-ep9.jpg",
-      "bytes": 22046495,
+      "bytes": 23923131,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Die Nacht des großen Sturms",
@@ -2541,13 +2541,13 @@
       "episode_number": 10,
       "title": "Staffel 1 Folge 10 Fünf Sterne für alle",
       "description": "Sonniger Morgen nach dem Sturm, Gerechtigkeit gegen Viktor Kröger, ein riesiges deutsch-kubanisches Dankesfest am Strand von Varadero und ein glücklicher Rückflug mit Ausblick auf neue Abenteuer.",
-      "duration_sec": 1497,
-      "duration_text": "24:57",
+      "duration_sec": 1610,
+      "duration_text": "26:50",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_folge10.mp3",
       "audio_rel": "audio/laurins_hotels_folge10.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep10.jpg",
       "cover_rel": "img/hotels-ep10.jpg",
-      "bytes": 23966176,
+      "bytes": 25767162,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Fünf Sterne für alle (Staffelfinale)",
@@ -2589,15 +2589,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 101,
-      "title": "Staffel 2 Folge 1 Folge 1",
-      "description": "",
-      "duration_sec": 1911,
-      "duration_text": "31:51",
+      "title": "Staffel 2 Folge 1 Aufbruch nach Norddeich & Oberwiesenthal",
+      "description": "Frühlingsmorgen im Iserlohner Garten, Live-Schalten nach Paris und Varadero und der feierliche erste Spatenstich für das neue Nordsee-Hotel in Norddeich.",
+      "duration_sec": 1935,
+      "duration_text": "32:15",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge1.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge1.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep1.jpg",
       "cover_rel": "img/hotels-ep1.jpg",
-      "bytes": 30587503,
+      "bytes": 30967845,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Staffel 2: Neue Horizonte",
@@ -2647,15 +2647,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 102,
-      "title": "Staffel 2 Folge 2 Folge 2",
-      "description": "",
-      "duration_sec": 1704,
-      "duration_text": "28:24",
+      "title": "Staffel 2 Folge 2 Der geheimnisvolle Hoteltester",
+      "description": "Aufregung in der Iserlohner Empfangshalle: Ein geheimnisvoller Hoteltester prüft Barrierefreiheit, Technikraum, Notstrom und Herzlichkeit auf Herz und Nieren.",
+      "duration_sec": 1759,
+      "duration_text": "29:19",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge2.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge2.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep2.jpg",
       "cover_rel": "img/hotels-ep2.jpg",
-      "bytes": 27275166,
+      "bytes": 28147447,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Der geheimnisvolle Hoteltester",
@@ -2705,15 +2705,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 103,
-      "title": "Staffel 2 Folge 3 Folge 3",
-      "description": "",
-      "duration_sec": 1729,
-      "duration_text": "28:49",
+      "title": "Staffel 2 Folge 3 Die verschwundene Speisekarte",
+      "description": "Feststimmung neben der Baustelle in Norddeich – doch plötzlich ist Oma Brigittes rote Rezeptmappe verschwunden! Lisa, Leon und Finn starten eine clevere Suche.",
+      "duration_sec": 1790,
+      "duration_text": "29:50",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge3.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge3.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep3.jpg",
       "cover_rel": "img/hotels-ep3.jpg",
-      "bytes": 27673898,
+      "bytes": 28636040,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Die verschwundene Speisekarte",
@@ -2759,15 +2759,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 104,
-      "title": "Staffel 2 Folge 4 Folge 4",
-      "description": "",
-      "duration_sec": 1746,
-      "duration_text": "29:06",
+      "title": "Staffel 2 Folge 4 Wattwanderung im Nebel",
+      "description": "Bei einer Wattwanderung vor Norddeich zieht plötzlich dichter Nordsee-Nebel auf – doch dank Teamgeist, Funktest und Küstenwache werden alle sicher gerettet.",
+      "duration_sec": 1752,
+      "duration_text": "29:12",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge4.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge4.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep4.jpg",
       "cover_rel": "img/hotels-ep4.jpg",
-      "bytes": 27946400,
+      "bytes": 28025813,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Nordseeluft in Norddeich",
@@ -2813,15 +2813,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 105,
-      "title": "Staffel 2 Folge 5 Folge 5",
-      "description": "",
-      "duration_sec": 2278,
-      "duration_text": "37:58",
+      "title": "Staffel 2 Folge 5 Das Lichterfest im Iserlohner Park",
+      "description": "Lichterketten im Park, Wiedersehen mit Felix aus Paris, Opa Dieters Garten-Paradies und die neue Regenwasser-Selbstversorgung Am Seilersee.",
+      "duration_sec": 2345,
+      "duration_text": "39:05",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge5.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge5.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep5.jpg",
       "cover_rel": "img/hotels-ep5.jpg",
-      "bytes": 36453174,
+      "bytes": 37517716,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Sommerglanz in Iserlohn",
@@ -2875,15 +2875,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 106,
-      "title": "Staffel 2 Folge 6 Folge 6",
-      "description": "",
-      "duration_sec": 2532,
-      "duration_text": "42:12",
+      "title": "Staffel 2 Folge 6 Sommerkonzert & Grillfest in Iserlohn",
+      "description": "Ein fröhlicher Sommerabend im Stammhaus mit Live-Musik („Iserlohn“, „Bratwurst“), Opa Dieters Gärtnerwitz und Grüßen aus Kuba.",
+      "duration_sec": 3556,
+      "duration_text": "59:16",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge6.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge6.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep6.jpg",
       "cover_rel": "img/hotels-ep6.jpg",
-      "bytes": 40518672,
+      "bytes": 56896820,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Sommernacht unter Lichterketten",
@@ -2933,15 +2933,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 107,
-      "title": "Staffel 2 Folge 7 Folge 7",
-      "description": "",
-      "duration_sec": 1753,
-      "duration_text": "29:13",
+      "title": "Staffel 2 Folge 7 Alarm im Berghotel Viernau",
+      "description": "Dauerregen über Viernau im Thüringer Wald! Laurin, Leonard und das Team packen gemeinsam an, um Gäste und das Berghotel sicher durch das Unwetter zu bringen.",
+      "duration_sec": 1919,
+      "duration_text": "31:59",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge7.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge7.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep7.jpg",
       "cover_rel": "img/hotels-ep7.jpg",
-      "bytes": 28050894,
+      "bytes": 30709533,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Alarm im Berghotel Viernau",
@@ -2995,15 +2995,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 108,
-      "title": "Staffel 2 Folge 8 Folge 8",
-      "description": "",
-      "duration_sec": 1636,
-      "duration_text": "27:16",
+      "title": "Staffel 2 Folge 8 Der geheime Stollen & Baustart in Oberwiesenthal",
+      "description": "Ein geheimnisvolles Eisengitter hinter Opa Dieters Werkzeughütte und der große Baustart für das neue Berghotel in Oberwiesenthal am Fichtelberg.",
+      "duration_sec": 1707,
+      "duration_text": "28:27",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge8.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge8.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep8.jpg",
       "cover_rel": "img/hotels-ep8.jpg",
-      "bytes": 26190162,
+      "bytes": 27315726,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Der geheime Stollen & Baustart in Oberwiesenthal",
@@ -3057,15 +3057,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 109,
-      "title": "Staffel 2 Folge 9 Folge 9",
-      "description": "",
-      "duration_sec": 1626,
-      "duration_text": "27:06",
+      "title": "Staffel 2 Folge 9 Ein Flug nach Paris mit Überraschung",
+      "description": "Abflug am eigenen Regionalflughafen in Dortmund und ein turbulenter Flug mit einer wunderbaren Überraschung im Pariser Hotel.",
+      "duration_sec": 1671,
+      "duration_text": "27:51",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge9.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge9.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep9.jpg",
       "cover_rel": "img/hotels-ep9.jpg",
-      "bytes": 26024221,
+      "bytes": 26729736,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Ein Flug nach Paris mit Überraschung",
@@ -3119,15 +3119,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 110,
-      "title": "Staffel 2 Folge 10 Folge 10",
-      "description": "",
-      "duration_sec": 1719,
-      "duration_text": "28:39",
+      "title": "Staffel 2 Folge 10 Das Rätsel um die alten Lieferkisten",
+      "description": "Opa Dieters Kistenwitz, eine geheimnisvolle Spur rund um alte Lieferkisten und echte Detektivarbeit auf der Reise.",
+      "duration_sec": 1725,
+      "duration_text": "28:45",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge10.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge10.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep10.jpg",
       "cover_rel": "img/hotels-ep10.jpg",
-      "bytes": 27510903,
+      "bytes": 27595331,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Das Rätsel um die alten Lieferkisten",
@@ -3185,15 +3185,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 111,
-      "title": "Staffel 2 Folge 11 Folge 11",
-      "description": "",
-      "duration_sec": 1887,
-      "duration_text": "31:27",
+      "title": "Staffel 2 Folge 11 Richtfest in Norddeich – Musik am Deich",
+      "description": "Frische Meeresluft, der bunte Richtkranz über dem neuen Nordsee-Hotel in Norddeich und Musik direkt am Deich.",
+      "duration_sec": 2081,
+      "duration_text": "34:41",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge11.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge11.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep1.jpg",
       "cover_rel": "img/hotels-ep1.jpg",
-      "bytes": 30200056,
+      "bytes": 33291700,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Richtfest in Norddeich",
@@ -3255,15 +3255,15 @@
       "season": 2,
       "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 2)",
       "episode_number": 112,
-      "title": "Staffel 2 Folge 12 Folge 12",
-      "description": "",
-      "duration_sec": 1827,
-      "duration_text": "30:27",
+      "title": "Staffel 2 Folge 12 Fünf Sterne für Sicherheit & Herz",
+      "description": "Klare Bergluft am Fichtelberg in Oberwiesenthal, warmherzige Dankbarkeit für alle Bauarbeiter und das große Staffel-2-Finale mit Ausblick auf Staffel 3.",
+      "duration_sec": 1878,
+      "duration_text": "31:18",
       "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel2_folge12.mp3",
       "audio_rel": "audio/laurins_hotels_staffel2_folge12.mp3",
       "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-ep2.jpg",
       "cover_rel": "img/hotels-ep2.jpg",
-      "bytes": 29235401,
+      "bytes": 30050003,
       "chapters": [
         {
           "title": "Prolog & Titelmelodie – Fünf Sterne für Sicherheit & Herz",
@@ -3320,6 +3320,890 @@
         {
           "title": "Abspann & Credits – Ende der zweiten Staffel",
           "start_sec": 1762
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e01",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 201,
+      "title": "Staffel 3 Folge 1 Eröffnung in Norddeich – Teil 1: Die letzten Handgriffe am Meer",
+      "description": "Die letzten Handgriffe am neuen Nordsee-Hotel in Norddeich (Norddeicher Straße / Dörper Weg): Familie, Nachbarn aus Iserlohn und die Sternenklang-Band reisen für die große Eröffnung an.",
+      "duration_sec": 1331,
+      "duration_text": "22:11",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge1.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge1.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep1.jpg",
+      "cover_rel": "img/hotels-s3-ep1.jpg",
+      "bytes": 21304655,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Staffel 3: Das Meer ruft",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Aufbruch Am Seilersee & Gäste aus der Nachbarschaft",
+          "start_sec": 74
+        },
+        {
+          "title": "Szene 2 – Ankunft an der Norddeicher Straße / Dörper Weg",
+          "start_sec": 253
+        },
+        {
+          "title": "Szene 3 – Erster Rundgang durch die neue Nordsee-Lobby",
+          "start_sec": 417
+        },
+        {
+          "title": "Szene 4 – Oma Brigittes Nordsee-Küche & der Holzkohlegrill",
+          "start_sec": 559
+        },
+        {
+          "title": "Szene 5 – Wind, Wellen & Drachenwiese am Strand",
+          "start_sec": 689
+        },
+        {
+          "title": "Szene 6 – Schreck am Nachmittag: Verzögerung auf der Küstenstraße",
+          "start_sec": 780
+        },
+        {
+          "title": "Szene 7 – Teamarbeit am Hotel-Schild & freie Fahrt",
+          "start_sec": 916
+        },
+        {
+          "title": "Szene 8 – Generalprobe am Holzkohlegrill & Opas zweiter Witz",
+          "start_sec": 1028
+        },
+        {
+          "title": "Szene 9 – Ein Tourbus in der Abenddämmerung",
+          "start_sec": 1159
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1274
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e02",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 202,
+      "title": "Staffel 3 Folge 2 Eröffnung in Norddeich – Teil 2: Unter vollen Segeln!",
+      "description": "Große Eröffnungsfeier in Norddeich mit goldenem Band, Holzkohlegrill, Überraschungsgast Felix und einem unvergesslichen Live-Konzert der Sternenklang-Band („Norddeich“, „Unter vollen Segeln“, „Wellen der Freiheit“).",
+      "duration_sec": 2080,
+      "duration_text": "34:40",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge2.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge2.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep2.jpg",
+      "cover_rel": "img/hotels-s3-ep2.jpg",
+      "bytes": 33285445,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Der große Tag am Meer",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Morgenstimmung & Soundcheck auf der Hotelwiese",
+          "start_sec": 69
+        },
+        {
+          "title": "Szene 2 – Die ersten Familien treffen ein & Opas erster Witz",
+          "start_sec": 203
+        },
+        {
+          "title": "Szene 3 – Feierliche Rede & Schnitt durch das goldene Band",
+          "start_sec": 361
+        },
+        {
+          "title": "Szene 4 – Live-Konzert Teil 1: „Norddeich“",
+          "start_sec": 468
+        },
+        {
+          "title": "Szene 5 – Mittagspause am Holzkohlegrill",
+          "start_sec": 914
+        },
+        {
+          "title": "Szene 6 – Überraschungsgast Felix & Spaziergang am Watt",
+          "start_sec": 1035
+        },
+        {
+          "title": "Szene 7 – Live-Konzert Teil 2: „Unter vollen Segeln“ & Opas zweiter Witz",
+          "start_sec": 1162
+        },
+        {
+          "title": "Szene 8 – Sonnenuntergang hinter dem Kurdeich",
+          "start_sec": 1555
+        },
+        {
+          "title": "Szene 9 – Das große Finale: „Wellen der Freiheit“ & ein Anruf aus Kuba",
+          "start_sec": 1674
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 2019
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e03",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 203,
+      "title": "Staffel 3 Folge 3 Der große Schüler-Austausch",
+      "description": "Abschied in Varadero und Flug über den Atlantik: Pedro besucht im Rahmen des großen Schüler-Austauschs Deutschland, den Regionalflughafen Dortmund-Wickede und Laurins Heimat in Iserlohn.",
+      "duration_sec": 1331,
+      "duration_text": "22:11",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge3.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge3.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep3.jpg",
+      "cover_rel": "img/hotels-s3-ep3.jpg",
+      "bytes": 21293333,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Ein Freund aus Kuba fliegt nach Deutschland",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Abschied in Varadero & Abflug über den Atlantik",
+          "start_sec": 62
+        },
+        {
+          "title": "Szene 2 – Landeanflug auf den Regionalflughafen Dortmund-Wickede",
+          "start_sec": 225
+        },
+        {
+          "title": "Szene 3 – Großer Empfang im Terminal & Opas erster Witz",
+          "start_sec": 294
+        },
+        {
+          "title": "Szene 4 – Mittagessen an der Ruhrallee am Westfalenpark",
+          "start_sec": 465
+        },
+        {
+          "title": "Szene 5 – Herzlicher Empfang Am Seilersee & Familie Hoffmann",
+          "start_sec": 591
+        },
+        {
+          "title": "Szene 6 – Herzliches Videotelefonat mit Varadero",
+          "start_sec": 722
+        },
+        {
+          "title": "Szene 7 – Pedros erster Schultag in Iserlohn",
+          "start_sec": 865
+        },
+        {
+          "title": "Szene 8 – Kleines Missverständnis am Seilersee",
+          "start_sec": 983
+        },
+        {
+          "title": "Szene 9 – Willkommensabend Am Seilersee & Opas zweiter Witz",
+          "start_sec": 1114
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1278
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e04",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 204,
+      "title": "Staffel 3 Folge 4 Eröffnung in Oberwiesenthal – Teil 1: Ankunft im Winterwunderland",
+      "description": "Eröffnung in Oberwiesenthal am Fichtelberg – Teil 1: Abflug am Flughafen Dortmund-Wickede und Ankunft im verschneiten Winterwunderland des Erzgebirges.",
+      "duration_sec": 1530,
+      "duration_text": "25:30",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge4.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge4.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep4.jpg",
+      "cover_rel": "img/hotels-s3-ep4.jpg",
+      "bytes": 24478221,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Auf ins Erzgebirge",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Abflug am Flughafen Dortmund-Wickede",
+          "start_sec": 82
+        },
+        {
+          "title": "Szene 2 – Über den Wolken Richtung Sachsen",
+          "start_sec": 258
+        },
+        {
+          "title": "Szene 3 – Mit den Kleinbussen hinauf zum Fichtelberg",
+          "start_sec": 432
+        },
+        {
+          "title": "Szene 4 – Pedros allererster echter Schnee!",
+          "start_sec": 568
+        },
+        {
+          "title": "Szene 5 – Herzlicher Empfang durch Bauleiterin Köhler & Polier Klaus",
+          "start_sec": 717
+        },
+        {
+          "title": "Szene 6 – Die warme Berg-Lobby & das Kaminzimmer",
+          "start_sec": 844
+        },
+        {
+          "title": "Szene 7 – Einweihung der Bergküche & heiße Schokolade",
+          "start_sec": 988
+        },
+        {
+          "title": "Szene 8 – Im Skikeller & Blick auf die Schwebebahn",
+          "start_sec": 1110
+        },
+        {
+          "title": "Szene 9 – Ein wichtiger Gast: Die Bergwacht Erzgebirge",
+          "start_sec": 1222
+        },
+        {
+          "title": "Szene 10 – Gemütlicher Abend am Kamin & Vorfreude aufs Fest",
+          "start_sec": 1360
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1482
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e05",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 205,
+      "title": "Staffel 3 Folge 5 Eröffnung in Oberwiesenthal – Teil 2: Schneefest, Musik & die kaputte Wetterstation",
+      "description": "Eröffnung in Oberwiesenthal – Teil 2: Familie Hoffmann checkt ein, die Sternenklang-Band spielt im Schnee und gemeinsam mit der Bergwacht retten die Freunde eine kaputte Wetterstation.",
+      "duration_sec": 1768,
+      "duration_text": "29:28",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge5.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge5.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep5.jpg",
+      "cover_rel": "img/hotels-s3-ep5.jpg",
+      "bytes": 28287519,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Ein Fest auf dem Gipfel Sachsens",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Die ersten Gäste: Familie Hoffmann checkt ein",
+          "start_sec": 84
+        },
+        {
+          "title": "Szene 2 – Soundcheck im Schnee mit der Sternenklang-Band",
+          "start_sec": 234
+        },
+        {
+          "title": "Szene 3 – Feierliche Eröffnung & Live-Song: Winterzauber",
+          "start_sec": 377
+        },
+        {
+          "title": "Szene 4 – Fackelwanderung durch die blaue Winterdämmerung",
+          "start_sec": 699
+        },
+        {
+          "title": "Szene 5 – Alarm im Schneesturm: Die Berg-Wetterstation fällt aus!",
+          "start_sec": 811
+        },
+        {
+          "title": "Szene 6 – Reparatur im tosenden Gipfelsturm",
+          "start_sec": 925
+        },
+        {
+          "title": "Szene 7 – Gemütlichkeit, Witz & Spannung im Kaminzimmer",
+          "start_sec": 1077
+        },
+        {
+          "title": "Szene 8 – Jubel für die Retter der Wetterstation",
+          "start_sec": 1219
+        },
+        {
+          "title": "Szene 9 – Das krönende Finale: Schneekristall am Fichtelberg",
+          "start_sec": 1315
+        },
+        {
+          "title": "Szene 10 – Ein ruhiger Ausklang & ein Anruf aus Dortmund",
+          "start_sec": 1638
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1720
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e06",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 206,
+      "title": "Staffel 3 Folge 6 Die Nacht am Flughafen Dortmund",
+      "description": "Eisregen am Flughafenring in Dortmund-Wickede: Gestrandete Reisende finden im Flughafen-Hotel Zuflucht – und Kommissarin Katja Berg packt tatkräftig mit an.",
+      "duration_sec": 1369,
+      "duration_text": "22:49",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge6.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge6.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep6.jpg",
+      "cover_rel": "img/hotels-s3-ep6.jpg",
+      "bytes": 21899376,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Eisregen über dem Ruhrgebiet",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Eisregen am Flughafenring in Dortmund-Wickede",
+          "start_sec": 78
+        },
+        {
+          "title": "Szene 2 – Bekannte Gesichter & Kommissarin Katja Berg packt an",
+          "start_sec": 218
+        },
+        {
+          "title": "Szene 3 – Die rettende Einladung & Fahrt zur Ruhrallee",
+          "start_sec": 385
+        },
+        {
+          "title": "Szene 4 – Ankunft an der Ruhrallee & Stromausfall im Viertel!",
+          "start_sec": 534
+        },
+        {
+          "title": "Szene 5 – Heiße Suppe, faire Preise & Dankbarkeit",
+          "start_sec": 676
+        },
+        {
+          "title": "Szene 6 – Die gemütliche Kinder-Kuschelecke mit Lisa, Leon & Opa Dieter",
+          "start_sec": 833
+        },
+        {
+          "title": "Szene 7 – Noch ein letzter Einsatz: Ein steckengebliebener Kleinbus",
+          "start_sec": 968
+        },
+        {
+          "title": "Szene 8 – Sichere Rettung am Flughafenring",
+          "start_sec": 1049
+        },
+        {
+          "title": "Szene 9 – Ein klarer Morgen & Rückkehr des Stroms",
+          "start_sec": 1174
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1321
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e07",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 207,
+      "title": "Staffel 3 Folge 7 Das verschwundene Gemälde in Paris",
+      "description": "Flug nach Paris: Im Pariser Hotel sorgt ein verschwundenes Gemälde für Aufregung – zusammen mit Felix und einem Museumskurator lösen Laurin und die Kinder das Rätsel.",
+      "duration_sec": 1387,
+      "duration_text": "23:07",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge7.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge7.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep7.jpg",
+      "cover_rel": "img/hotels-s3-ep7.jpg",
+      "bytes": 22197803,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Ein neues Abenteuer an der Seine",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Aufbruch am Flughafen Dortmund",
+          "start_sec": 80
+        },
+        {
+          "title": "Szene 2 – Flug und Landung in Paris",
+          "start_sec": 226
+        },
+        {
+          "title": "Szene 3 – Wiedersehen am Quai des Grands Augustins & der Schock",
+          "start_sec": 344
+        },
+        {
+          "title": "Szene 4 – Monsieur Laurent entdeckt die ersten Spuren",
+          "start_sec": 499
+        },
+        {
+          "title": "Szene 5 – Zeugen in der Lobby & Rat von Kommissarin Katja",
+          "start_sec": 667
+        },
+        {
+          "title": "Szene 6 – Spurensuche auf dem Pariser Kopfsteinpflaster",
+          "start_sec": 800
+        },
+        {
+          "title": "Szene 7 – Ablenkung in der Gasse & die Pariser Polizei",
+          "start_sec": 936
+        },
+        {
+          "title": "Szene 8 – Das Geheimnis auf der Rückseite",
+          "start_sec": 1078
+        },
+        {
+          "title": "Szene 9 – Festliches Abendessen & Blick nach Lissabon",
+          "start_sec": 1191
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1326
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e08",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 208,
+      "title": "Staffel 3 Folge 8 Baustart & Musik in den Gassen von Lissabon",
+      "description": "Landung in Lissabon! Durch sonnige Gassen zum Tejo-Ufer, Begegnung mit Bäckerin Sofia und dem anfangs ernsten Hafenmeister, Opa Dieters Eisbrecher-Witz und der offizielle Baustart mit Musik.",
+      "duration_sec": 1356,
+      "duration_text": "22:36",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge8.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge8.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep8.jpg",
+      "cover_rel": "img/hotels-s3-ep8.jpg",
+      "bytes": 21691662,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Willkommen am Tejo",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Landung am Flughafen Lissabon",
+          "start_sec": 76
+        },
+        {
+          "title": "Szene 2 – Durch die sonnigen Gassen zum Tejo-Ufer",
+          "start_sec": 211
+        },
+        {
+          "title": "Szene 3 – Sanfter Baustart & die Lieferverzögerungen 2026",
+          "start_sec": 334
+        },
+        {
+          "title": "Szene 4 – Oma Brigitte bei Bäckerin Sofia",
+          "start_sec": 501
+        },
+        {
+          "title": "Szene 5 – Opa Dieter trifft den ernsten Hafenmeister",
+          "start_sec": 698
+        },
+        {
+          "title": "Szene 6 – Der Witz, der das Eis bricht",
+          "start_sec": 812
+        },
+        {
+          "title": "Szene 7 – Handwerker aus Lissabon & der offizielle Baustart",
+          "start_sec": 948
+        },
+        {
+          "title": "Szene 8 – Musik in den Gassen von Lissabon",
+          "start_sec": 1079
+        },
+        {
+          "title": "Szene 9 – Ein dunkles Tief über dem Atlantik",
+          "start_sec": 1177
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1295
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e09",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 209,
+      "title": "Staffel 3 Folge 9 Sturmwarnung vor dem Hafen",
+      "description": "Zweisprachige Sturmwarnung am Hafen von Lissabon: Mit Laurins Hochwasser-Erfahrung aus Varadero schützen Team, Nachbarn und eine Menschenkette Baustelle und Viertel vor dem Atlantik-Tief.",
+      "duration_sec": 1286,
+      "duration_text": "21:26",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge9.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge9.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep9.jpg",
+      "cover_rel": "img/hotels-s3-ep9.jpg",
+      "bytes": 20576530,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Der Atlantik grollt",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Zweisprachige Sturmwarnung am Hafen von Lissabon",
+          "start_sec": 67
+        },
+        {
+          "title": "Szene 2 – Laurins Hochwasser-Plan aus Varadero",
+          "start_sec": 177
+        },
+        {
+          "title": "Szene 3 – Wetterdaten von Katja & Hilfe von Familie Hoffmann",
+          "start_sec": 332
+        },
+        {
+          "title": "Szene 4 – Aufbau der mobilen Barrieren im Sturm",
+          "start_sec": 445
+        },
+        {
+          "title": "Szene 5 – Zusammenhalt im sicheren Haus",
+          "start_sec": 576
+        },
+        {
+          "title": "Szene 6 – Der Scheitelpunkt der Sturmflut",
+          "start_sec": 719
+        },
+        {
+          "title": "Szene 7 – Erleichterung & heiße Suppe im Trockenen",
+          "start_sec": 842
+        },
+        {
+          "title": "Szene 8 – Sonniger Morgen am Hafen & ein besonderer Dank",
+          "start_sec": 970
+        },
+        {
+          "title": "Szene 9 – Blick auf das große Finale",
+          "start_sec": 1147
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1229
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e10",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 210,
+      "title": "Staffel 3 Folge 10 Rückflug nach Varadero & Besuch beim Bürgermeister",
+      "description": "Rückflug nach Varadero mit Hilfsgütern im Gepäck: Herzliches Wiedersehen mit Pedro, Abuela Rosa und Abuelo Carlos auf der Halbinsel Hicacos und feierlicher Empfang beim Bürgermeister.",
+      "duration_sec": 1475,
+      "duration_text": "24:35",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge10.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge10.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep10.jpg",
+      "cover_rel": "img/hotels-s3-ep10.jpg",
+      "bytes": 23602582,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Staffel 3: Auf nach Kuba!",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Aufbruch am Flughafen mit Hilfsgütern im Gepäck",
+          "start_sec": 84
+        },
+        {
+          "title": "Szene 2 – Anflug auf die Halbinsel Hicacos & zweisprachige Landung",
+          "start_sec": 230
+        },
+        {
+          "title": "Szene 3 – Wiedersehen an der Avenida Las Américas",
+          "start_sec": 363
+        },
+        {
+          "title": "Szene 4 – Die Kaufhalle in Varadero & der schattige Baum-Parkplatz",
+          "start_sec": 527
+        },
+        {
+          "title": "Szene 5 – Lieferengpässe am Hafen von Havanna & starke Hilfe",
+          "start_sec": 675
+        },
+        {
+          "title": "Szene 6 – Besuch im wiederaufgebauten Krankenhaus von Varadero",
+          "start_sec": 825
+        },
+        {
+          "title": "Szene 7 – Anstoß auf Laurins Fußballplatz",
+          "start_sec": 945
+        },
+        {
+          "title": "Szene 8 – Empfang beim Bürgermeister & Videogruß aus Havanna",
+          "start_sec": 1073
+        },
+        {
+          "title": "Szene 9 – Kubanischer Familienabend am Meer & Blick nach Hause",
+          "start_sec": 1297
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1426
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e11",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 211,
+      "title": "Staffel 3 Folge 11 Willkommen im Team: Mama Anja & Vater Markus!",
+      "description": "Familienfrühstück Am Seilersee in Iserlohn, lustige BVB-gegen-Bayern-Neckerei und eine wunderbare Entscheidung: Mama Anja und Vater Markus steigen fest in Laurins Hotel-Team ein!",
+      "duration_sec": 1445,
+      "duration_text": "24:05",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge11.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge11.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep11.jpg",
+      "cover_rel": "img/hotels-s3-ep11.jpg",
+      "bytes": 23116906,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Staffel 3: Die ganze Familie im Team",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Familienfrühstück Am Seilersee in Iserlohn",
+          "start_sec": 74
+        },
+        {
+          "title": "Szene 2 – BVB gegen Bayern: Freundliche Neckerei am Tisch",
+          "start_sec": 213
+        },
+        {
+          "title": "Szene 3 – Offizielle Einstellung: Deko-Chefin & IT-Chef",
+          "start_sec": 341
+        },
+        {
+          "title": "Szene 4 – Bemalte Steine, Häkelkunst & Spenden für gute Zwecke",
+          "start_sec": 498
+        },
+        {
+          "title": "Szene 5 – Planung & Baustart für den Deko-Laden Am Seilersee",
+          "start_sec": 642
+        },
+        {
+          "title": "Szene 6 – Vater Markus im Serverraum: IT, Kassen & Notfunk",
+          "start_sec": 787
+        },
+        {
+          "title": "Szene 7 – Ankunft an der Ruhrallee am Westfalenpark in Dortmund",
+          "start_sec": 968
+        },
+        {
+          "title": "Szene 8 – Der Deko-Laden in Dortmund & Zukunftspläne weltweit",
+          "start_sec": 1051
+        },
+        {
+          "title": "Szene 9 – Feierlicher Ausklang & Ausblick auf den großen Spatenstich",
+          "start_sec": 1239
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1395
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e12",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 212,
+      "title": "Staffel 3 Folge 12 Spatenstich zwischen Iserlohn & Dortmund: Die große Freizeitanlage!",
+      "description": "Großer Spatenstich zwischen Iserlohn und Dortmund für die neue barrierefreie Freizeitanlage – mit Wiedersehen mit Finn & Familie Hoffmann und jeder Menge Spiel-Ideen.",
+      "duration_sec": 1315,
+      "duration_text": "21:55",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge12.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge12.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep12.jpg",
+      "cover_rel": "img/hotels-s3-ep12.jpg",
+      "bytes": 21036328,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Staffel 3: Ein Paradies für alle Familien",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Feststimmung auf dem großen Gelände",
+          "start_sec": 77
+        },
+        {
+          "title": "Szene 2 – Herzliches Wiedersehen mit Finn & Familie Hoffmann",
+          "start_sec": 182
+        },
+        {
+          "title": "Szene 3 – Probefahrt auf der Draisinen-Strecke",
+          "start_sec": 304
+        },
+        {
+          "title": "Szene 4 – Fahrrad- & Rikscha-Verleih für alle Generationen",
+          "start_sec": 414
+        },
+        {
+          "title": "Szene 5 – Dortmunder Seite: Großes Hallen- & Freibad mit Wasserspielplatz",
+          "start_sec": 533
+        },
+        {
+          "title": "Szene 6 – Iserlohner Seite: Der riesige Spielpark",
+          "start_sec": 666
+        },
+        {
+          "title": "Szene 7 – Eventfläche für BVB-Heimspiele, WM & EM Public Viewing",
+          "start_sec": 786
+        },
+        {
+          "title": "Szene 8 – Holzkohlegrill & echte Thüringer Rostbratwürste",
+          "start_sec": 940
+        },
+        {
+          "title": "Szene 9 – Der große Spatenstich zwischen Iserlohn & Dortmund",
+          "start_sec": 1094
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1268
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e13",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 213,
+      "title": "Staffel 3 Folge 13 Die geheimnisvolle Flaschenpost",
+      "description": "Fund im Sand an der Avenida Las Américas in Varadero: Eine geheimnisvolle Flaschenpost führt zu spanischer Freude auf der Terrasse, Opa Dieters Seefahrerwitz und einer herzerwärmenden Geschichte.",
+      "duration_sec": 1451,
+      "duration_text": "24:11",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge13.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge13.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep13.jpg",
+      "cover_rel": "img/hotels-s3-ep13.jpg",
+      "bytes": 23208843,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Ein Geheimnis am Strand von Varadero",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Fund im Sand an der Avenida Las Américas",
+          "start_sec": 70
+        },
+        {
+          "title": "Szene 2 – Spanische Freude auf der Terrasse & Opa Dieters Seefahrerwitz",
+          "start_sec": 217
+        },
+        {
+          "title": "Szene 3 – Auf dem verborgenen Küstenpfad",
+          "start_sec": 397
+        },
+        {
+          "title": "Szene 4 – Der Schatz der Seefahrerbucht",
+          "start_sec": 551
+        },
+        {
+          "title": "Szene 5 – Laurins Traum auf dem Berg: Eine Hütte komplett aus Holz",
+          "start_sec": 714
+        },
+        {
+          "title": "Szene 6 – Abschiedsabend am Holzkohlegrill unter Palmen",
+          "start_sec": 900
+        },
+        {
+          "title": "Szene 7 – Abschied am Flughafen Varadero",
+          "start_sec": 1057
+        },
+        {
+          "title": "Szene 8 – Rückflug über den Atlantik",
+          "start_sec": 1163
+        },
+        {
+          "title": "Szene 9 – Zurück in Iserlohn: Die weltweite Schalte steht!",
+          "start_sec": 1294
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 1404
+        }
+      ]
+    },
+    {
+      "id": "laurins-hotels-s03e14",
+      "series_id": "laurins-hotels",
+      "season": 3,
+      "series": "Laurins Hotels – Fünf Sterne für alle (Staffel 3)",
+      "episode_number": 214,
+      "title": "Staffel 3 Folge 14 Freunde rund um die Welt – Großes Staffelfinale",
+      "description": "Großes Staffelfinale: Letzte Handgriffe in Mama Anjas Deko-Laden, weltweiter Technik-Check in Vater Markus' IT-Zentrale und ein großes gemeinsames Fest mit Freunden rund um die Welt.",
+      "duration_sec": 2225,
+      "duration_text": "37:05",
+      "audio_url": "https://lauju.185-133-50-189.sslip.io/audio/laurins_hotels_staffel3_folge14.mp3",
+      "audio_rel": "audio/laurins_hotels_staffel3_folge14.mp3",
+      "cover_url": "https://lauju1909.github.io/laujus-hoerspiele/img/hotels-s3-ep14.jpg",
+      "cover_rel": "img/hotels-s3-ep14.jpg",
+      "bytes": 35603024,
+      "chapters": [
+        {
+          "title": "Prolog & Titelmelodie – Das große Finale von Staffel 3",
+          "start_sec": 0
+        },
+        {
+          "title": "Szene 1 – Letzte Handgriffe in Mama Anjas Deko-Laden",
+          "start_sec": 76
+        },
+        {
+          "title": "Szene 2 – Weltweiter Technik-Check in Vater Markus' IT-Zentrale",
+          "start_sec": 226
+        },
+        {
+          "title": "Szene 3 – Am Seilersee: Holzkohlegrill, Gäste & Opa Dieters erster Witz",
+          "start_sec": 350
+        },
+        {
+          "title": "Szene 4 – Eröffnung & Sternenklang-Band live: Fünf Sterne für Iserlohn",
+          "start_sec": 529
+        },
+        {
+          "title": "Szene 5 – Live-Schalte nach Dortmund & zum neuen Nordsee-Hotel in Norddeich",
+          "start_sec": 869
+        },
+        {
+          "title": "Szene 6 – Oberwiesenthal, Viernau & die große Staffel-4-Ankündigung!",
+          "start_sec": 1006
+        },
+        {
+          "title": "Szene 7 – Live-Gruß aus Paris vom Quai des Grands Augustins",
+          "start_sec": 1173
+        },
+        {
+          "title": "Szene 8 – Sonnige Grüße & spanischer Trinkspruch aus Varadero",
+          "start_sec": 1286
+        },
+        {
+          "title": "Szene 9 – Baustellen-Gruß aus Lissabon von Sofia & dem Hafenmeister",
+          "start_sec": 1433
+        },
+        {
+          "title": "Szene 10 – Opa Dieters zweiter Witz & Botschaft des Friedens 2026",
+          "start_sec": 1574
+        },
+        {
+          "title": "Szene 11 – Großes Musikfinale unter Sternen: Heimkehr",
+          "start_sec": 1765
+        },
+        {
+          "title": "Abspann, Hinweis & Lizenz-Credits",
+          "start_sec": 2179
         }
       ]
     }
