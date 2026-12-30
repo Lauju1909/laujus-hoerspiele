@@ -2581,14 +2581,6 @@
           "title": "Großer Staffel-1-Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1438
         }
-      ],
-      "qa_changes": [
-        {
-          "id": "s1e10_kroeger_news_20261230",
-          "label": "Szene 2 – Kröger-Büro: Mehrere Nachrichtensender, Bürotür, Sirene & Katja-Anruf",
-          "start_sec": 272,
-          "note": "Überarbeitete Festnahme-Szene & Katjas Anruf"
-        }
       ]
     },
     {
@@ -3161,6 +3153,20 @@
           "title": "Abspann, Vorschau & Lizenz-Credits",
           "start_sec": 1581.55
         }
+      ],
+      "qa_changes": [
+        {
+          "id": "s2e8_flug_erzgebirge_20261229",
+          "label": "Szene 4b – Flug ins Erzgebirge: Zweisprachige Ansage & Schnitt-Korrektur",
+          "start_sec": 740,
+          "note": "Überarbeiteter Flug & behobene Sprach-Abbrüche"
+        },
+        {
+          "id": "s2e8_bergquelle_20261229",
+          "label": "Szene 6 – Bergquelle in der Baugrube: Behobene WAV-Abbrüche",
+          "start_sec": 1078,
+          "note": "Sauber neu eingesprochene Zeilen"
+        }
       ]
     },
     {
@@ -3222,6 +3228,20 @@
         {
           "title": "Abspann, Vorschau & Lizenz-Credits",
           "start_sec": 1569
+        }
+      ],
+      "qa_changes": [
+        {
+          "id": "s2e9_abflug_dortmund_20261229",
+          "label": "Szene 1 & 2 – Abflug Dortmund & Flug nach Paris: Zweisprachige Durchsagen",
+          "start_sec": 74,
+          "note": "DE/EN & FR/EN Durchsagen + Erzähler-Übersetzung"
+        },
+        {
+          "id": "s2e9_kochwettbewerb_20261229",
+          "label": "Szene 4 & 6 – Kochwettbewerb & Jury: Behobene Sprach-Abbrüche",
+          "start_sec": 709,
+          "note": "Sauber neu eingesprochene Stellen"
         }
       ]
     },
@@ -3432,6 +3452,20 @@
         {
           "title": "Abspann & Credits – Ende der zweiten Staffel",
           "start_sec": 1762
+        }
+      ],
+      "qa_changes": [
+        {
+          "id": "s2e12_rueckflug_dortmund_20261229",
+          "label": "Szene 2b & 2c – Rückflug & Landung Dortmund: Zweisprachige Durchsage & Schnitt-Fix",
+          "start_sec": 507,
+          "note": "Überarbeitete Flugansage & saubere Übergänge"
+        },
+        {
+          "id": "s2e12_ausblick_s3_20261229",
+          "label": "Szene 7 – Warmherziger Ausblick auf Staffel 3",
+          "start_sec": 1585,
+          "note": "Übergang in die neue Staffel 3"
         }
       ]
     },
