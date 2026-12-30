@@ -2581,6 +2581,20 @@
           "title": "Großer Staffel-1-Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1438
         }
+      ],
+      "qa_changes": [
+        {
+          "id": "s1e10_kroeger_news_20261230_v2",
+          "label": "Szene 2 – Kröger-Büro: Mehrere Nachrichtensender, Bürotür, Sirene & Katja-Anruf",
+          "start_sec": 272,
+          "note": "Überarbeitete Festnahme-Szene & Katjas Anruf"
+        },
+        {
+          "id": "s1e10_rueckflug_ausblick_20261230_v2",
+          "label": "Szene 6 – Zweisprachiger Rückflug aus Kuba & Ausblick auf Staffel 2",
+          "start_sec": 1245,
+          "note": "ES/EN Durchsage, Erzähler-Übersetzung & Brücke zu Norddeich/Oberwiesenthal"
+        }
       ]
     },
     {
