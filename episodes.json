@@ -2648,10 +2648,10 @@
           "note": "Vollständig neu eingesprochen"
         },
         {
-          "id": "s2e1_blasmusik_20261230",
-          "label": "Szene 6 – Ankunft Norddeich: Echte Blasmusik-Kapelle & Nordsee-Möwen",
+          "id": "s2e1_blasmusik_20261230_v2",
+          "label": "Szene 6 – Ankunft Norddeich: Lautere Blasmusik-Kapelle (+ 4s Solo)",
           "start_sec": 1289,
-          "note": "Neue Norddeicher Blasmusik & reichere Geräusche"
+          "note": "Deutlich lauter gemischt mit 5,5s Einstieg & 4s Blasmusik-Solo"
         },
         {
           "id": "s2e1_spatenstich_20261230",
@@ -2660,10 +2660,10 @@
           "note": "Hörbare Musik & neue Sounds"
         },
         {
-          "id": "s2e1_abendmusik_20261230",
-          "label": "Szene 8 – Sonnenuntergang am Deich: Warme Abendmusik & Möwen",
+          "id": "s2e1_abendmusik_20261230_v2",
+          "label": "Szene 8 – Sonnenuntergang am Deich: Lautere Abendmusik & Möwen",
           "start_sec": 1711,
-          "note": "Nordsee-Atmosphäre & Abendmusik"
+          "note": "Abendmusik deutlich präsenter abgemischt"
         }
       ]
     },
@@ -2824,10 +2824,10 @@
           "note": "Küchen-Sounds & saubere Aussprache"
         },
         {
-          "id": "s2e3_abendmusik_20261230",
-          "label": "Szene 7 – Nachbarschaftsabend: Echte Norddeicher Musikgruppe (Akkordeon & Gitarre)",
+          "id": "s2e3_abendmusik_20261230_v2",
+          "label": "Szene 7 – Nachbarschaftsabend: Lautere Norddeicher Abendmusik (+ 5s Solo)",
           "start_sec": 1490,
-          "note": "Deutlich hörbare Musik & saubere Aussprache"
+          "note": "Akkordeon & Gitarre deutlich lauter mit 5s Solo"
         }
       ]
     },
