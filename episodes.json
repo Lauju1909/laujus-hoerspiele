@@ -2531,6 +2531,20 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1325
         }
+      ],
+      "qa_changes": [
+        {
+          "id": "s1e9_oma_gericht_20261230",
+          "label": "Szene 3 – Oma: „muss sich vor Gericht verantworten“ (glasklar)",
+          "start_sec": 620,
+          "note": "Sauber neu eingesprochen (100 % Trefferquote)"
+        },
+        {
+          "id": "s1e9_lisa_leonard_20261230",
+          "label": "Szene 5 – Lisa: Kein doppeltes „Leonard, Leonard“ mehr",
+          "start_sec": 920,
+          "note": "Sauber neu eingesprochen (nur noch 1× Leonard)"
+        }
       ]
     },
     {
