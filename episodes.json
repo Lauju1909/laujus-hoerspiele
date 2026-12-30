@@ -2732,10 +2732,10 @@
           "note": "Kompletter Satz neu eingesprochen"
         },
         {
-          "id": "s2e2_lisa_bestem_20261230",
-          "label": "Szene 6 – Lisa (Apfelstrudel): Wortwiederholung „bestem bestem“ entfernt",
+          "id": "s2e2_scene6_lisa_frieder_opa_20261230_v2",
+          "label": "Szene 6 – Lisas echte Stimme bei Herrn Kunze & neues Gespräch Lisa, Frieder & Opa",
           "start_sec": 1060,
-          "note": "Sauber neu eingesprochen"
+          "note": "Matching Gemini-Live-Stimme für Lisa + überarbeiteter Dialog ohne gekünsteltes Haha"
         },
         {
           "id": "s2e2_leonard_oma_20261230",
