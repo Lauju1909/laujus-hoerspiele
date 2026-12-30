@@ -2581,6 +2581,14 @@
           "title": "Großer Staffel-1-Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1438
         }
+      ],
+      "qa_changes": [
+        {
+          "id": "s1e10_kroeger_news_20261230",
+          "label": "Szene 2 – Kröger-Büro: Mehrere Nachrichtensender, Bürotür, Sirene & Katja-Anruf",
+          "start_sec": 272,
+          "note": "Überarbeitete Festnahme-Szene & Katjas Anruf"
+        }
       ]
     },
     {
@@ -2638,6 +2646,32 @@
         {
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1855
+        }
+      ],
+      "qa_changes": [
+        {
+          "id": "s2e1_leon_cutoff_20261230",
+          "label": "Szene 1 – Leon (Schwimmweste): Abbruch behoben",
+          "start_sec": 145,
+          "note": "Vollständig neu eingesprochen"
+        },
+        {
+          "id": "s2e1_blasmusik_20261230",
+          "label": "Szene 6 – Ankunft Norddeich: Echte Blasmusik-Kapelle & Nordsee-Möwen",
+          "start_sec": 1289,
+          "note": "Neue Norddeicher Blasmusik & reichere Geräusche"
+        },
+        {
+          "id": "s2e1_spatenstich_20261230",
+          "label": "Szene 7 – Spatenstich Norddeich: Festliche Musik & Kameraklicken",
+          "start_sec": 1502,
+          "note": "Hörbare Musik & neue Sounds"
+        },
+        {
+          "id": "s2e1_abendmusik_20261230",
+          "label": "Szene 8 – Sonnenuntergang am Deich: Warme Abendmusik & Möwen",
+          "start_sec": 1711,
+          "note": "Nordsee-Atmosphäre & Abendmusik"
         }
       ]
     },
@@ -2697,6 +2731,26 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1647
         }
+      ],
+      "qa_changes": [
+        {
+          "id": "s2e2_leon_cutoff_20261230",
+          "label": "Szene 5 – Leon (Drehtür / Hornbrille): Abbruch behoben",
+          "start_sec": 955,
+          "note": "Kompletter Satz neu eingesprochen"
+        },
+        {
+          "id": "s2e2_lisa_bestem_20261230",
+          "label": "Szene 6 – Lisa (Apfelstrudel): Wortwiederholung „bestem bestem“ entfernt",
+          "start_sec": 1060,
+          "note": "Sauber neu eingesprochen"
+        },
+        {
+          "id": "s2e2_leonard_oma_20261230",
+          "label": "Szene 8 – Leonard & Oma: Verschluckte Wörter behoben",
+          "start_sec": 1532,
+          "note": "„Laurin! Kinder! Frau Müller!“ & „offenes Herz schlagen“"
+        }
       ]
     },
     {
@@ -2751,6 +2805,38 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1673
         }
+      ],
+      "qa_changes": [
+        {
+          "id": "s2e3_skv_zelt_20261230",
+          "label": "Szene 3 – Spurensuche: Einheitlich S-K-V statt S-K-Z",
+          "start_sec": 508,
+          "note": "Lisa & Oma sagen jetzt S-K-V"
+        },
+        {
+          "id": "s2e3_skv_pedro_20261230",
+          "label": "Szene 4 – Funkhilfe: Pedro sagt jetzt S-K-V",
+          "start_sec": 740,
+          "note": "Einheitliche Abkürzung"
+        },
+        {
+          "id": "s2e3_dackel_20261230",
+          "label": "Szene 5 – Baucontainer: Fröhliches Dackel-Bellen & Nordsee-Sounds",
+          "start_sec": 1110,
+          "note": "Echtes Dackel-Bellen beim Öffnen der Tür"
+        },
+        {
+          "id": "s2e3_kueche_20261230",
+          "label": "Szene 6 – Festküche: Brutzeln der Kartoffelpuffer & Nordsee-Krabben",
+          "start_sec": 1266,
+          "note": "Küchen-Sounds & saubere Aussprache"
+        },
+        {
+          "id": "s2e3_abendmusik_20261230",
+          "label": "Szene 7 – Nachbarschaftsabend: Echte Norddeicher Musikgruppe (Akkordeon & Gitarre)",
+          "start_sec": 1490,
+          "note": "Deutlich hörbare Musik & saubere Aussprache"
+        }
       ]
     },
     {
@@ -2804,6 +2890,32 @@
         {
           "title": "Abspann, Vorschau & Credits",
           "start_sec": 1694
+        }
+      ],
+      "qa_changes": [
+        {
+          "id": "s2e4_baugrube_20261230",
+          "label": "Szene 1 – Baustelle: Baugrube & Fundament-Schalungen statt Wände",
+          "start_sec": 79,
+          "note": "Zeitleiste logisch direkt am Tag nach Folge 3"
+        },
+        {
+          "id": "s2e4_felix_pedro_20261230",
+          "label": "Szene 1 – Felix & Pedro: Anschluss an Folge 3 & Wattwurm-Haufen",
+          "start_sec": 295,
+          "note": "Bezug auf gestrige Suppe, Dackel, Baugrube & Wattwurm-Haufen"
+        },
+        {
+          "id": "s2e4_deich_schilder_20261230",
+          "label": "Szene 1b – Auf dem Deich: Nationalpark-Infotafel, gelbes Warnschild & Funk statt Winken",
+          "start_sec": 460,
+          "note": "Realistische Schilderfarben & kein unmögliches Winken"
+        },
+        {
+          "id": "s2e4_watt_sounds_20261230",
+          "label": "Szene 2 – Wattenmeer: Echte Nordsee-Möwen & schmatzende Watt-Schritte",
+          "start_sec": 603,
+          "note": "Neue Watt-Geräusche"
         }
       ]
     },
@@ -3383,7 +3495,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1274
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e02",
@@ -3445,7 +3558,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 2019
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e03",
@@ -3507,7 +3621,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1278
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e04",
@@ -3573,7 +3688,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1482
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e05",
@@ -3639,7 +3755,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1720
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e06",
@@ -3701,7 +3818,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1321
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e07",
@@ -3763,7 +3881,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1326
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e08",
@@ -3825,7 +3944,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1295
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e09",
@@ -3887,7 +4007,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1229
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e10",
@@ -3949,7 +4070,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1426
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e11",
@@ -4011,7 +4133,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1395
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e12",
@@ -4073,7 +4196,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1268
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e13",
@@ -4135,7 +4259,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 1404
         }
-      ]
+      ],
+      "qa_new": true
     },
     {
       "id": "laurins-hotels-s03e14",
@@ -4205,7 +4330,8 @@
           "title": "Abspann, Hinweis & Lizenz-Credits",
           "start_sec": 2179
         }
-      ]
+      ],
+      "qa_new": true
     }
   ]
 }
